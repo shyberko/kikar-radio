@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T18:05:34.482Z",
+  "updatedAt": "2026-11-28T19:06:55.732Z",
   "lastRun": {
-    "startedAt": "2026-11-28T18:05:33.033Z",
-    "finishedAt": "2026-11-28T18:05:34.482Z",
+    "startedAt": "2026-11-28T19:05:46.100Z",
+    "finishedAt": "2026-11-28T19:06:55.732Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 2,
     "reassigned": 3,
     "itemId": null,
-    "runId": "46173916327",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46173916327"
+    "runId": "46179311946",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46179311946"
   },
   "items": {
     "bd340631d488": {
@@ -1759,6 +1759,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-11-26T22:05:44.522Z"
+    },
+    "f01cfd9a84ba": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 201,
+      "azuraPath": "kikar-auto/vod/f01cfd9a84ba.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-11-28T19:06:55.539Z",
+      "durationSec": 1441,
+      "title": "\"שווה להיות עבריין בישראל\": המתקפה החריפה באולפן וחשש החרדים מממשלת אחדות • צפו",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-11-28T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
