@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T21:00:03.061Z",
+  "updatedAt": "2026-11-28T22:00:02.965Z",
   "active": {
     "key": "2026-11-25-13:00",
     "label": "13:00",
@@ -1142,19 +1142,19 @@
     }
   ],
   "consecutiveFailures": 0,
-  "lastCheck": "2026-11-28T21:00:00.613Z",
+  "lastCheck": "2026-11-28T22:00:00.955Z",
   "note": "source",
   "paused": false,
   "sourcePending": true,
   "pauseRemovalFor": null,
   "alert": null,
   "hour": {
-    "label": "23:00",
-    "start": "2026-11-28T21:00:00.000Z",
-    "expires": "2026-11-28T22:00:00.000Z"
+    "label": "00:00",
+    "start": "2026-11-28T22:00:00.000Z",
+    "expires": "2026-11-28T23:00:00.000Z"
   },
   "failure": null,
-  "sourceMessage": "כיכר עדיין לא פרסמו את מהדורת 23:00. נמשיך לבדוק.",
+  "sourceMessage": "כיכר עדיין לא פרסמו את מהדורת 00:00. נמשיך לבדוק.",
   "slotPending": null,
   "slotFor": "2026-11-25-13:00",
   "playMinute": 2
