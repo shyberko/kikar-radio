@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:00:30.448Z",
+  "updatedAt": "2026-11-29T11:15:31.506Z",
   "items": [
+    {
+      "id": "b43f40684d1c",
+      "feed": "vod",
+      "title": "\"סטירת התעוררות\": איך 2,000 ש\"ח בחודש הופכים למיליון לחתונות",
+      "link": "https://www.kikar.co.il/kesef-mesukan/kesef-mesukan-final-episode-pension-savings",
+      "guid": "https://www.kikar.co.il/kesef-mesukan/kesef-mesukan-final-episode-pension-savings",
+      "pubDate": "2026-11-29T11:00:11.000Z",
+      "description": "בפרק המסכם של הסדרה ב'כיכר השבת', משה טפירו מקבל דוח שמשנה את סדר העדיפויות שלו • דודו פידריס מציג סימולציות מדהימות על הכפלת הפנסיה ללא הגדלת הכנסה | הנוסחה המלאה לחתונות בכבוד (כסף מסוכן)",
+      "poster": "https://i.kikar.co.il/2026/11/26/39659620-e9b4-11f1-a577-d1963366cedb__h1080_w1920.jpg",
+      "seriesSlug": "kesef-mesukan",
+      "seriesName": "כסף מסוכן",
+      "mediaUrl": "https://stream.kikar.co.il/288d9376-e33d-491d-89d9-062995836ab2/play_480p.mp4",
+      "durationSec": 2830,
+      "durationIso": "PT47M10S"
+    },
     {
       "id": "f01cfd9a84ba",
       "feed": "vod",
