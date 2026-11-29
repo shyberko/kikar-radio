@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T16:15:28.106Z",
+  "updatedAt": "2026-11-29T16:30:25.505Z",
   "items": [
+    {
+      "id": "9d5271476b9e",
+      "feed": "vod",
+      "title": "הכתבת הספרדייה הותקפה מול המצלמות | פרוש: איזנקוט לא הציע כלום הכל שקר",
+      "link": "https://www.kikar.co.il/ayom-bakikar/spanish-journalist-attack-jericho",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/spanish-journalist-attack-jericho",
+      "pubDate": "2026-11-29T16:21:38.000Z",
+      "description": "מפתיע? המגעים בין נתניהו לאיזנקוט התפוצצו תוך יממה | ב'ישר' מדווחים על התקדמות עם יהדות התורה פרוש מכחיש | רמלה: 5 פעוטות יצאו ממעון והסתובבו בכביש | יריחו: תיעוד כתבת ספרדייה הותקפה מול המצלמות | ספרד: מיליונים מצביעים בבחירות גורליות | תחזית: עלייה בחום וגשם מקומי בערב | והתיעוד: תאונת דרכים בלתי נתפסת | צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/11/29/39322180-ec0e-11f1-a785-cb05980ae54f__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/c98aee45-d415-4e70-9fd3-966e489f522d/play_480p.mp4",
+      "durationSec": 337,
+      "durationIso": "PT5M37S"
+    },
     {
       "id": "06f0520bf081",
       "feed": "music",
