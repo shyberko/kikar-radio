@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T16:00:31.588Z",
+  "updatedAt": "2026-11-29T16:15:28.106Z",
   "items": [
+    {
+      "id": "06f0520bf081",
+      "feed": "music",
+      "title": "הניגון שיקרב לבבות: מנדי גולדברג משחרר סינגל מרגש מאלבום חדש",
+      "link": "https://www.kikar.co.il/music/mendy-goldberg-modzhitz-wedding-nigun-new-single",
+      "guid": "https://www.kikar.co.il/music/mendy-goldberg-modzhitz-wedding-nigun-new-single",
+      "pubDate": "2026-11-29T16:07:18.000Z",
+      "description": "הזמר משחרר את הסינגל הראשון מאלבומו 'מענדיס הארץ' • ניגון עתיק בלבוש מוזיקלי מחודש | 'התפילה לקרב לבבות בעם ישראל' (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/11/28/49da0810-eb76-11f1-8b15-05931ffb3877__h900_w1600.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/be55fb5d-b255-449b-9776-1e65b530e04f/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
+    },
+    {
+      "id": "1db5f6f89cf4",
+      "feed": "music",
+      "title": "הניגון שהרטיט את ה770 חוזר: חביב חיים בן אריה בגרסה חדשה מרגשת",
+      "link": "https://www.kikar.co.il/music/haviv-haim-ben-arye-nigun-nefashot-tzmeot-new-vers",
+      "guid": "https://www.kikar.co.il/music/haviv-haim-ben-arye-nigun-nefashot-tzmeot-new-vers",
+      "pubDate": "2026-11-29T16:05:39.000Z",
+      "description": "המוזיקאי החב\"די מאילת מגיש ביצוע אקוסטי ל'ניגון הנפשות הצמאות' • הניגון שהתנגן לו בראש ב-2015 והרטיט את 770 בלילה אחד | לכבוד י\"ט בכסלו, ראש השנה לחסידות (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/11/28/cff2cf20-eb55-11f1-8b15-05931ffb3877__h899_w1599.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/7a97e383-dc91-4d60-9e7b-f2b2b4a15973/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
+    },
     {
       "id": "2f69ecedd0f2",
       "feed": "vod",

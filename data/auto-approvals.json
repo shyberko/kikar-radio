@@ -513,6 +513,24 @@
       "windowEnd": "2026-11-29T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-11-29T13:45:22.838Z"
+    },
+    "06f0520bf081": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-11-29T16:15:28.108Z",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-11-29T16:15:28.108Z"
+    },
+    "1db5f6f89cf4": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-11-29T16:15:28.108Z",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-11-29T16:15:28.108Z"
     }
   }
 }
