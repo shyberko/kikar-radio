@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T13:30:35.486Z",
+  "updatedAt": "2026-11-29T13:45:22.835Z",
   "items": [
+    {
+      "id": "2f69ecedd0f2",
+      "feed": "vod",
+      "title": "\"אל תצפו שיתנו לכם לצאת - אחרי שבאתם למקום לא שלכם וצעקתם 'שאבעס'\"",
+      "link": "https://www.kikar.co.il/davar-rishon/shas-deri-political-crisis-haredi-debate",
+      "guid": "https://www.kikar.co.il/davar-rishon/shas-deri-political-crisis-haredi-debate",
+      "pubDate": "2026-11-29T13:36:55.000Z",
+      "description": "היום בתוכנית: האסטרטג שחזה לש\"ס 6 מנדטים מסביר את סדרת הטעויות ושלה ולמה הם ממשיכים עם נתניהו בכל מחיר | האם יהדות התורה טועים כשהם הולכים עם הערבים והאם אפשר לסמוך על מי שלא מגנה את החמאס | החשיפה האישית של המגישים על הבית והילדים | תקרית \"שאבעס\" בספסופה, חוקי הטליבאן | וגם: כתבינו מדווח מההתוועדות חב\"ד לרגל חג הגאולה (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/11/29/da4923d0-ebf4-11f1-a785-cb05980ae54f__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/78a8360e-9574-4c22-a31e-a8f37c2127fe/play_480p.mp4",
+      "durationSec": 2148,
+      "durationIso": "PT35M48S"
+    },
+    {
+      "id": "5875f86d90bb",
+      "feed": "music",
+      "title": "שמוליק ברגר ושרגא פראנק בפרויקט מפתיע: \"ארבע בבות\" בגרסת טכנו",
+      "link": "https://www.kikar.co.il/singles-clips/shmuli-berger-shraga-frank-arba-bavot-techno",
+      "guid": "https://www.kikar.co.il/singles-clips/shmuli-berger-shraga-frank-arba-bavot-techno",
+      "pubDate": "2026-11-29T13:34:59.000Z",
+      "description": "ניגון אדמו\"ר הזקן בעיבוד אלקטרוני עכשווי • שמוליק ברגר ושרגא פראנק בפרויקט מוזיקלי חדשני | כשמסורת פוגשת עתיד (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/11/28/374bea80-eb4c-11f1-94f3-ddc62d2cb79a__h1080_w1920.jpg",
+      "seriesSlug": "singles-clips",
+      "seriesName": "סינגלים וקליפים",
+      "mediaUrl": "https://stream.kikar.co.il/b126d4d1-7dc5-4024-8327-41a1af4e2f94/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
+    },
     {
       "id": "0181c1cb628a",
       "feed": "vod",
