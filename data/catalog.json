@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T12:15:19.310Z",
+  "updatedAt": "2026-11-29T12:30:15.331Z",
   "items": [
+    {
+      "id": "0181c1cb628a",
+      "feed": "vod",
+      "title": "\"בישראל שווה להיות עבריין\" | ומה ההבדל בין רה\"מ לאזרח הפשוט?",
+      "link": "https://www.kikar.co.il/news-interviews/criminal-justice-deterrence-crisis",
+      "guid": "https://www.kikar.co.il/news-interviews/criminal-justice-deterrence-crisis",
+      "pubDate": "2026-11-29T12:21:55.000Z",
+      "description": "בריאיון לאולפן 'כיכר' מנתח עו\"ד שלומי בן דור, מומחה למשפט פלילי ותובע משטרתי בעברו, את המלצת השופטים בתיקי האלפים • לדבריו, אזרח פשוט כבר היה מסיים לרצות את עונשו מזמן • בחצי השני של הריאיון תקף בחריפות את אוזלת היד מול הפשיעה והאלימות הגואה: \"אין ענישה בישראל וההרתעה קרסה לחלוטין – שווה להיות עבריין במדינה הזאת\" • צפו (חדשות בארץ)",
+      "poster": "https://i.kikar.co.il/2026/11/26/a5e441d0-e9b8-11f1-a577-d1963366cedb__h1080_w1920.jpg",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/d3030495-ee2d-4361-bfe2-2e7ff2a4c542/play_480p.mp4",
+      "durationSec": 340,
+      "durationIso": "PT5M40S"
+    },
     {
       "id": "b43f40684d1c",
       "feed": "vod",
@@ -76,6 +91,21 @@
       "mediaUrl": "https://stream.kikar.co.il/faba267b-4dbe-47ee-aff0-404c238cad26/play_480p.mp4",
       "durationSec": 2645,
       "durationIso": "PT44M5S"
+    },
+    {
+      "id": "a6a2ba10a466",
+      "feed": "music",
+      "title": "האחים כליף בביצוע מרגש שיגרום לכם לבכות: 'ואני תפילתי'",
+      "link": "https://www.kikar.co.il/music/achim-kalif-vaani-tefilati-musical-corner",
+      "guid": "https://www.kikar.co.il/music/achim-kalif-vaani-tefilati-musical-corner",
+      "pubDate": "2026-11-26T12:03:22.000Z",
+      "description": "התאומים מציגים קטע נוסף מפרויקט 'פינה מוזיקלית' • ביצוע ללהיט של מרדכי בן דוד בעיבוד נתנאל כליף | ההרמוניה הייחודית שלהם (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/11/26/b2083c90-e991-11f1-a577-d1963366cedb__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/a289517d-e7c7-43d4-b4f6-b1e932c6d627/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
     },
     {
       "id": "a3657aa0def9",
