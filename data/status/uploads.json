@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T18:05:47.218Z",
+  "updatedAt": "2026-11-30T19:06:11.925Z",
   "lastRun": {
-    "startedAt": "2026-11-30T18:05:44.599Z",
-    "finishedAt": "2026-11-30T18:05:47.218Z",
+    "startedAt": "2026-11-30T19:06:01.169Z",
+    "finishedAt": "2026-11-30T19:06:11.925Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 8,
     "itemId": null,
-    "runId": "46480442302",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46480442302"
+    "runId": "46491325506",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46491325506"
   },
   "items": {
     "bd340631d488": {
@@ -1892,6 +1892,23 @@
       "seriesSlug": "davar-rishon",
       "feed": "vod",
       "windowEnd": "2026-11-30T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "dd2a4dae1ad9": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 209,
+      "azuraPath": "kikar-auto/music/dd2a4dae1ad9.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-11-30T19:06:11.772Z",
+      "durationSec": 223,
+      "title": "אריאל קנדאבי ומור דהרי בשיר חדש: 'אובד עצות'",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
