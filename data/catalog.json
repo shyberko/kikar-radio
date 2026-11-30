@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T14:00:13.743Z",
+  "updatedAt": "2026-11-30T14:15:23.228Z",
   "items": [
+    {
+      "id": "6329c9e0f72a",
+      "feed": "vod",
+      "title": "האנשים שלא מכירים שום דרך להרוויח כסף חוץ מתביעות בביטוח לאומי",
+      "link": "https://www.kikar.co.il/davar-rishon/welfare-benefits-abuse-discussion",
+      "guid": "https://www.kikar.co.il/davar-rishon/welfare-benefits-abuse-discussion",
+      "pubDate": "2026-11-30T14:09:58.000Z",
+      "description": "הקלות הבלתי נסבלת של הקומבינות הוויכוח על ניצול ביטוח לאומי ופטור מתור | כשהבינה המלאכותית מדווחת לרשויות: שוקי מזהיר מפני \"הלשנה אלקטרונית\" | התנגדות לנתניהו או דאגה לציבור? העימות החריף סביב חוק הגיוס והתקציבים | \"אתה לא רק כועס, אתה גם שובר\": הוויכוחים, הציניות, והרגע שבו העצבים עולים",
+      "poster": "https://i.kikar.co.il/2026/11/30/ce030890-ecbf-11f1-8b15-05931ffb3877__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/a4249f54-c86b-4c25-8028-4362eff8b26a/play_480p.mp4",
+      "durationSec": 2484,
+      "durationIso": "PT41M24S"
+    },
     {
       "id": "ca36cdc94d6f",
       "feed": "music",
