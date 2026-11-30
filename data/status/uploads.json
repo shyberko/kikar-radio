@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T21:05:41.997Z",
+  "updatedAt": "2026-11-30T22:05:39.392Z",
   "lastRun": {
-    "startedAt": "2026-11-30T21:05:29.116Z",
-    "finishedAt": "2026-11-30T21:05:41.997Z",
+    "startedAt": "2026-11-30T22:05:35.391Z",
+    "finishedAt": "2026-11-30T22:05:39.392Z",
     "ok": true,
-    "uploaded": 1,
+    "uploaded": 0,
     "failed": 0,
-    "removed": 0,
+    "removed": 5,
     "held": 0,
-    "reassigned": 9,
+    "reassigned": 5,
     "itemId": null,
-    "runId": "46512929046",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46512929046"
+    "runId": "46523442443",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46523442443"
   },
   "items": {
     "bd340631d488": {
@@ -84,7 +84,7 @@
       "removedAt": "2026-11-23T22:12:20.162Z"
     },
     "c6dfd167f415": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 43,
       "azuraPath": "kikar-auto/music/c6dfd167f415.mp3",
@@ -98,7 +98,7 @@
       "windowEnd": "2026-11-30T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-11-30T22:05:35.440Z"
     },
     "fcdb6b8ca207": {
       "state": "expired",
@@ -118,7 +118,7 @@
       "removedAt": "2026-11-20T22:05:44.890Z"
     },
     "dba093b1148d": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 49,
       "azuraPath": "kikar-auto/music/dba093b1148d.mp3",
@@ -132,10 +132,10 @@
       "windowEnd": "2026-11-30T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-11-30T22:05:35.817Z"
     },
     "6afe261aa218": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 51,
       "azuraPath": "kikar-auto/music/6afe261aa218.mp3",
@@ -149,7 +149,7 @@
       "windowEnd": "2026-11-30T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-11-30T22:05:36.184Z"
     },
     "30aa9dffa6c7": {
       "state": "expired",
@@ -1880,7 +1880,7 @@
       "removedAt": null
     },
     "6329c9e0f72a": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 208,
       "azuraPath": "kikar-auto/vod/6329c9e0f72a.mp3",
@@ -1894,7 +1894,7 @@
       "windowEnd": "2026-11-30T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-11-30T22:05:38.062Z"
     },
     "dd2a4dae1ad9": {
       "state": "active",
@@ -1914,7 +1914,7 @@
       "removedAt": null
     },
     "0a0f5742f81f": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 210,
       "azuraPath": "kikar-auto/vod/0a0f5742f81f.mp3",
@@ -1928,7 +1928,7 @@
       "windowEnd": "2026-11-30T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-11-30T22:05:38.799Z"
     }
   }
 }
