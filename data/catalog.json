@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T09:45:18.426Z",
+  "updatedAt": "2026-11-30T10:00:18.274Z",
   "items": [
+    {
+      "id": "ca36cdc94d6f",
+      "feed": "music",
+      "title": "נער הפלא אוריאל דויטש בסינגל בכורה מרגש: 'זכיתי לשיר'",
+      "link": "https://www.kikar.co.il/music/uriel-deutsch-zachiti-lashir-debut-single",
+      "guid": "https://www.kikar.co.il/music/uriel-deutsch-zachiti-lashir-debut-single",
+      "pubDate": "2026-11-30T09:46:22.000Z",
+      "description": "נער הפלא משיק סינגל בכורה לרגל בר המצווה • מסר עמוק על כישרון ושליחות | 'כל ילד קיבל מתנה מיוחדת מהקב\"ה' (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/11/29/3ab6c5e0-ec33-11f1-8b15-05931ffb3877__h2160_w3840.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/a9c78911-9334-45ba-8502-518860e855d2/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
+    },
     {
       "id": "9d5271476b9e",
       "feed": "vod",

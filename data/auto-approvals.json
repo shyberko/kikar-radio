@@ -540,6 +540,15 @@
       "windowEnd": "2026-11-29T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-11-29T16:30:25.508Z"
+    },
+    "ca36cdc94d6f": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-11-30T10:00:18.276Z",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-11-30T10:00:18.276Z"
     }
   }
 }
