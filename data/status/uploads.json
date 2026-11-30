@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T09:05:26.891Z",
+  "updatedAt": "2026-11-30T10:05:47.413Z",
   "lastRun": {
-    "startedAt": "2026-11-30T09:05:24.567Z",
-    "finishedAt": "2026-11-30T09:05:26.891Z",
+    "startedAt": "2026-11-30T10:05:32.081Z",
+    "finishedAt": "2026-11-30T10:05:47.413Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 6,
     "itemId": null,
-    "runId": "46387238358",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46387238358"
+    "runId": "46396620202",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46396620202"
   },
   "items": {
     "bd340631d488": {
@@ -1861,6 +1861,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-11-29T22:05:30.666Z"
+    },
+    "ca36cdc94d6f": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 207,
+      "azuraPath": "kikar-auto/music/ca36cdc94d6f.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-11-30T10:05:47.218Z",
+      "durationSec": 219,
+      "title": "נער הפלא אוריאל דויטש בסינגל בכורה מרגש: 'זכיתי לשיר'",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
