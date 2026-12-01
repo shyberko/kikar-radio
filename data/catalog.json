@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T17:30:25.429Z",
+  "updatedAt": "2026-12-01T17:45:24.890Z",
   "items": [
+    {
+      "id": "0765e11d4a34",
+      "feed": "vod",
+      "title": "זה מתחיל: החזאי בתידרוך דרמטי לקראת הסערה הצפויה והמודל שצופה הצפות ענק בבני ברק",
+      "link": "https://www.kikar.co.il/davar-rishon/israel-storm-rain-warning",
+      "guid": "https://www.kikar.co.il/davar-rishon/israel-storm-rain-warning",
+      "pubDate": "2026-12-01T17:40:23.000Z",
+      "description": "הסערה בדרך לישראל: החזאי נחום מליק מסביר איך יודעים כמה גשם ירד ומה הסיכוי לנזק | \"אין שירים חדשים לחנוכה\": ויכוח לוהט סביב המוזיקה של החג | אושפזה עם כאבים ומחנק: משרד הבריאות מזהיר מפני \"דבש הקסם\" להרזיה וסלק טבעי מועשר בתרופות | נדל\"ן מול ביטקוין וזהב עם מנכ\"ל אורנוס | צניעות פעם בשבוע – חיזוק אמיתי או קיצור דרך? (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/01/20ea1230-ed9f-11f1-8900-0715e22e0d65__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/9fe4f7f8-4c10-4e62-811f-7d1396078768/play_480p.mp4",
+      "durationSec": 2283,
+      "durationIso": "PT38M3S"
+    },
+    {
+      "id": "870212c99055",
+      "feed": "vod",
+      "title": "צפי למזג האוויר סוער | איזנקוט קרוב להכריז שעלה בידו • צפו",
+      "link": "https://www.kikar.co.il/ayom-bakikar/eisenkot-coalition-government",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/eisenkot-coalition-government",
+      "pubDate": "2026-12-01T17:39:59.000Z",
+      "description": "גדי איזנקוט סוגר הסכמים קואליציוניים עם כל מפלגות הגוש בדרך להשבעת ממשלה | נשיא ארה\"ב טראמפ מגיב לראשונה לשיחה החמה עם יו\"ר 'ישר' | דיווח דרמטי שישראל הייתה מרחק צעד מתקיפה עצמאית באיראן | גינויים מקיר לקיר בישראל ובארה\"ב בעקבות הצתת הכנסיות ליד רמאללה | תיעוד היסטורי של מחבל חמאס מובל במדים אדומים לאגף נידונים למוות | תחזית מזג האוויר הסוער | והתיעוד היומי של איתני הטבע בפעולה | צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/01/d2e06d70-edab-11f1-8900-0715e22e0d65__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/6a62d7d3-c60d-47bd-b43f-3987ceaa894d/play_480p.mp4",
+      "durationSec": 228,
+      "durationIso": "PT3M48S"
+    },
     {
       "id": "0a0f5742f81f",
       "feed": "vod",
