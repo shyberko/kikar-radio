@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T17:14:27.179Z",
+  "updatedAt": "2026-12-01T18:07:27.463Z",
   "lastRun": {
-    "startedAt": "2026-12-01T17:14:24.433Z",
-    "finishedAt": "2026-12-01T17:14:27.179Z",
+    "startedAt": "2026-12-01T18:05:45.173Z",
+    "finishedAt": "2026-12-01T18:07:27.463Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 5,
     "itemId": null,
-    "runId": "46698953476",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46698953476"
+    "runId": "46710643599",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46710643599"
   },
   "items": {
     "bd340631d488": {
@@ -1929,6 +1929,40 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-11-30T22:05:38.799Z"
+    },
+    "0765e11d4a34": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 211,
+      "azuraPath": "kikar-auto/vod/0765e11d4a34.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-01T18:07:16.410Z",
+      "durationSec": 2283,
+      "title": "זה מתחיל: החזאי בתידרוך דרמטי לקראת הסערה הצפויה והמודל שצופה הצפות ענק בבני ברק",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-01T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "870212c99055": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 212,
+      "azuraPath": "kikar-auto/vod/870212c99055.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-01T18:07:27.248Z",
+      "durationSec": 228,
+      "title": "צפי למזג האוויר סוער | איזנקוט קרוב להכריז שעלה בידו • צפו",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-01T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
