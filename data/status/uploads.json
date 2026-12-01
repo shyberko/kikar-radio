@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T23:06:04.586Z",
+  "updatedAt": "2026-12-01T00:05:44.792Z",
   "lastRun": {
-    "startedAt": "2026-11-30T23:06:02.695Z",
-    "finishedAt": "2026-11-30T23:06:04.586Z",
+    "startedAt": "2026-12-01T00:05:43.070Z",
+    "finishedAt": "2026-12-01T00:05:44.792Z",
     "ok": true,
     "uploaded": 0,
     "failed": 0,
@@ -11,8 +11,8 @@
     "held": 0,
     "reassigned": 5,
     "itemId": null,
-    "runId": "46533333529",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46533333529"
+    "runId": "46542241464",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46542241464"
   },
   "items": {
     "bd340631d488": {
