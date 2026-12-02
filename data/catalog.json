@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:15:27.735Z",
+  "updatedAt": "2026-12-02T14:30:36.249Z",
   "items": [
+    {
+      "id": "b140e871d184",
+      "feed": "vod",
+      "title": "סרטים וסדרות בישיבות? זו המציאות הכואבת - והצלם הוותיק על עולם החתונות",
+      "link": "https://www.kikar.co.il/davar-rishon/yeshiva-students-watch-movies-wedding-photographer",
+      "guid": "https://www.kikar.co.il/davar-rishon/yeshiva-students-watch-movies-wedding-photographer",
+      "pubDate": "2026-12-02T14:17:38.000Z",
+      "description": "היום בתוכנית משה מנס וישראל מאיר עסקו במגוון רחב של נושאים | הגשם החורף וההצפות ותופעת \"תג מחיר\" | האם בחורי ישיבה רואים סדרות ואיך המחנכים מתמודדים עם זה | ראיון מקיף עם הצלם אריאל רבינסקי על מאחורי הקלעים של עולם החתונות והאירועים (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/02/db8dfdb0-ee56-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/78953cbe-e430-4e08-bf7c-d15c63edbdad/play_480p.mp4",
+      "durationSec": 2699,
+      "durationIso": "PT44M59S"
+    },
     {
       "id": "4559cc048269",
       "feed": "music",
