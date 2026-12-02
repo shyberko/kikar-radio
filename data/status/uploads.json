@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:05:47.908Z",
+  "updatedAt": "2026-12-02T11:05:42.697Z",
   "lastRun": {
-    "startedAt": "2026-12-02T10:05:45.534Z",
-    "finishedAt": "2026-12-02T10:05:47.908Z",
+    "startedAt": "2026-12-02T11:05:28.213Z",
+    "finishedAt": "2026-12-02T11:05:42.697Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 5,
     "itemId": null,
-    "runId": "46857578447",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46857578447"
+    "runId": "46867652330",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46867652330"
   },
   "items": {
     "bd340631d488": {
@@ -1963,6 +1963,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-01T22:05:37.154Z"
+    },
+    "4559cc048269": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 213,
+      "azuraPath": "kikar-auto/music/4559cc048269.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-02T11:05:42.530Z",
+      "durationSec": 297,
+      "title": "יאן סונגו בשיר חדש ומרגש: הסוד מאחורי השם 'החיים זה גילה'",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
