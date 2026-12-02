@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:45:36.724Z",
+  "updatedAt": "2026-12-02T16:00:41.027Z",
   "items": [
+    {
+      "id": "32ebcc023132",
+      "feed": "vod",
+      "title": "שר החוץ סער מזהיר: \"משתמשים ביהדות התורה בשביל למנות אנשים שאחר כך ירדפו את עולם התורה\"",
+      "link": "https://www.kikar.co.il/interviews/saar-eisenkot-unity-remarks",
+      "guid": "https://www.kikar.co.il/interviews/saar-eisenkot-unity-remarks",
+      "pubDate": "2026-12-02T16:00:00.000Z",
+      "description": "בריאיון מקיף לישי כהן מזהיר שר החוץ והפנים, גדעון סער, מפני חבירה של המפלגות החרדיות לגוש השינוי, מצביע על המבחן בכנסת סביב 'חוק המעצרים', מודה כי מינוי היועמ\"שית היה \"טעות כואבת\" וקורא לפרקליטות לסגת מכל האישומים בתיקי נתניהו • וגם: המערכת עם איראן, הצתת הכנסיות סמוך לרמאללה ומה היה בפגישה שלו עם האדמו\"ר מצאנז? צפו בריאיון המלא (אקטואליה)",
+      "poster": "https://i.kikar.co.il/2026/12/02/ac729a40-ee42-11f1-a893-75eb304df4f2__h1080_w1920.png",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/5605c69a-4ded-46f9-91df-5707296a2f4f/play_480p.mp4",
+      "durationSec": 1623,
+      "durationIso": "PT27M3S"
+    },
     {
       "id": "b140e871d184",
       "feed": "vod",
