@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:45:35.234Z",
+  "updatedAt": "2026-12-02T11:00:26.556Z",
   "items": [
+    {
+      "id": "4559cc048269",
+      "feed": "music",
+      "title": "יאן סונגו בשיר חדש ומרגש: הסוד מאחורי השם 'החיים זה גילה'",
+      "link": "https://www.kikar.co.il/music/yan-sungo-new-song-hahaim-ze-guila",
+      "guid": "https://www.kikar.co.il/music/yan-sungo-new-song-hahaim-ze-guila",
+      "pubDate": "2026-12-02T08:13:05.000Z",
+      "description": "הזמר והפייטן יאן סונגו יוצא בסינגל חדש • השיר מוקדש לבורא עולם ולזכר אמו ז\"ל | הסיפור המלא (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/02/ab791350-ee27-11f1-ac71-67002d7fbe80__h410_w728.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/79659f3c-66be-4605-950a-360e3aa1c0c8/play_480p.mp4",
+      "durationSec": null,
+      "durationIso": null
+    },
     {
       "id": "2249974d5fae",
       "feed": "vod",
