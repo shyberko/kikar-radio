@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:07:35.856Z",
+  "updatedAt": "2026-12-02T15:07:38.756Z",
   "lastRun": {
-    "startedAt": "2026-12-02T14:07:33.790Z",
-    "finishedAt": "2026-12-02T14:07:35.856Z",
+    "startedAt": "2026-12-02T15:05:50.528Z",
+    "finishedAt": "2026-12-02T15:07:38.756Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 6,
     "itemId": null,
-    "runId": "46898559506",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46898559506"
+    "runId": "46910299496",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/46910299496"
   },
   "items": {
     "bd340631d488": {
@@ -1977,6 +1977,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-04T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "b140e871d184": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 214,
+      "azuraPath": "kikar-auto/vod/b140e871d184.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-02T15:07:38.383Z",
+      "durationSec": 2699,
+      "title": "סרטים וסדרות בישיבות? זו המציאות הכואבת - והצלם הוותיק על עולם החתונות",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-02T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
