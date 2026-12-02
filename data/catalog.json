@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T19:16:25.298Z",
+  "updatedAt": "2026-12-02T19:30:27.939Z",
   "items": [
+    {
+      "id": "9920fb7e5607",
+      "feed": "vod",
+      "title": "חנה ליד ברז כיבוי האש ושילם ביוקר | גדי יחכה עם המשפט 'עלה בידי' • צפו",
+      "link": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-today-bekikar",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-today-bekikar",
+      "pubDate": "2026-12-02T19:17:12.000Z",
+      "description": "מבוי סתום במו\"מ מול החרדים | מסמך העקרונות המשפטי שהוצג בבתי הרבנים רחוק מדרישות יהדות התורה שדורשת מאייזנקוט לבקש הארכת מנדט | וגם, ההצפות שהפכו את ירושלים לוונציה, הסערה בעולם סביב הצתת הכנסיות, בחירת השופט אלרון למבקר המדינה, מעצר מחבלי חמאס ליד בית אל, עתירת טיבי נגד עונש המוות, התחזית, והכבאים בניו יורק ששברו חלונות לנהג שחסם ברז כיבוי • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/02/3b58cee0-ee7b-11f1-8eb3-a51860060cb5__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/f3ce813b-8d8c-4f2b-a144-f10e214f6a96/play_480p.mp4",
+      "durationSec": 224,
+      "durationIso": "PT3M44S"
+    },
     {
       "id": "32ebcc023132",
       "feed": "vod",
