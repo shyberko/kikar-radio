@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:03:35.104Z",
+  "updatedAt": "2026-12-03T17:15:52.962Z",
   "items": [
+    {
+      "id": "19b9b78c1fb0",
+      "feed": "vod",
+      "title": "טלטלה פוליטית | הדרמות במגעים עם יהדות התורה וההדחה של בנט • אולפן ליל שישי במשדר מיוחד",
+      "link": "https://www.kikar.co.il/friday-night-studio/political-turmoil-yahadut-hatorah-talks-bennett",
+      "guid": "https://www.kikar.co.il/friday-night-studio/political-turmoil-yahadut-hatorah-talks-bennett",
+      "pubDate": "2026-12-03T17:13:39.000Z",
+      "description": "סוף שבוע של טלטלות בזירה הפוליטית: בצמרת 'יהדות התורה' נרשמת התקדמות משמעותית במגעים הקואליציוניים, אך מאחורי הקלעים מתנהל ויכוח סוער האם לחתום על חוק גיוס שעלול להיפסל בבג\"ץ; ובגזרתו של נפתלי בנט - הצהרתו נגד פשרות בגיוס ונגד הישענות על המפלגות הערביות הובילה למרד של ששת חבריו למפלגה ולהדחתו • באולפן 'ליל שישי', בהגשת ישי כהן, התכנסו אבי וידרמן, חנני ברייטקופף, עקיבא וייס ואבי גרינצייג לנתח את הד",
+      "poster": "https://i.kikar.co.il/2026/12/03/41e5bf80-ef1a-11f1-957c-8d9e1fda3159__h1080_w1920.png",
+      "seriesSlug": "friday-night-studio",
+      "seriesName": "אולפן ליל שישי",
+      "mediaUrl": "https://stream.kikar.co.il/e8379a2e-70ed-4e20-83f2-eeedffae6d2b/play_480p.mp4",
+      "durationSec": 1821,
+      "durationIso": "PT30M21S"
+    },
     {
       "id": "435cb5b0c859",
       "feed": "vod",
