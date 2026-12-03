@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:06:27.815Z",
+  "updatedAt": "2026-12-03T21:07:51.322Z",
   "lastRun": {
-    "startedAt": "2026-12-03T20:06:24.729Z",
-    "finishedAt": "2026-12-03T20:06:27.815Z",
+    "startedAt": "2026-12-03T21:05:42.578Z",
+    "finishedAt": "2026-12-03T21:07:51.322Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 6,
     "itemId": null,
-    "runId": "47192112458",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47192112458"
+    "runId": "47202876897",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47202876897"
   },
   "items": {
     "bd340631d488": {
@@ -2014,6 +2014,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-02T22:06:16.054Z"
+    },
+    "af157d331764": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 216,
+      "azuraPath": "kikar-auto/vod/af157d331764.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-03T21:07:51.143Z",
+      "durationSec": 3178,
+      "title": "ראש הישיבה מפתיע: תרבות יוון היא לא מי שמתאמן בחדר כושר, היא מי שצופה מהצד",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-03T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
