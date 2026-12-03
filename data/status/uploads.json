@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:07:51.322Z",
+  "updatedAt": "2026-12-03T22:05:38.453Z",
   "lastRun": {
-    "startedAt": "2026-12-03T21:05:42.578Z",
-    "finishedAt": "2026-12-03T21:07:51.322Z",
+    "startedAt": "2026-12-03T22:05:29.232Z",
+    "finishedAt": "2026-12-03T22:05:38.453Z",
     "ok": true,
     "uploaded": 1,
     "failed": 0,
-    "removed": 0,
+    "removed": 1,
     "held": 0,
     "reassigned": 6,
     "itemId": null,
-    "runId": "47202876897",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47202876897"
+    "runId": "47213591468",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47213591468"
   },
   "items": {
     "bd340631d488": {
@@ -2016,7 +2016,7 @@
       "removedAt": "2026-12-02T22:06:16.054Z"
     },
     "af157d331764": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 216,
       "azuraPath": "kikar-auto/vod/af157d331764.mp3",
@@ -2028,6 +2028,23 @@
       "seriesSlug": "davar-rishon",
       "feed": "vod",
       "windowEnd": "2026-12-03T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": "2026-12-03T22:05:31.109Z"
+    },
+    "14ddb7b8f7d8": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 217,
+      "azuraPath": "kikar-auto/music/14ddb7b8f7d8.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-03T22:05:38.270Z",
+      "durationSec": 139,
+      "title": "מנדי גולדברג חושף סינגל מרגש: ניגון עתיק של רבי דוד מלעלוב קם לתחייה לכבוד חנוכה",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
