@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:30:27.758Z",
+  "updatedAt": "2026-12-03T20:45:34.431Z",
   "items": [
     {
       "id": "19b9b78c1fb0",
@@ -46,6 +46,21 @@
       "mediaUrl": "https://stream.kikar.co.il/a29e04f9-be6b-4ad7-a56d-680cbbc25bfc/play_480p.mp4",
       "durationSec": 3168,
       "durationIso": "PT52M48S"
+    },
+    {
+      "id": "af157d331764",
+      "feed": "vod",
+      "title": "ראש הישיבה מפתיע: תרבות יוון היא לא מי שמתאמן בחדר כושר, היא מי שצופה מהצד",
+      "link": "https://www.kikar.co.il/davar-rishon/yeshiva-head-greek-culture-gym-comment",
+      "guid": "https://www.kikar.co.il/davar-rishon/yeshiva-head-greek-culture-gym-comment",
+      "pubDate": "2026-12-03T13:16:58.000Z",
+      "description": "מ-10 אגורות ל-10 שקל בשנייה: קסם שאתם יכולים לעשות במסיבת החנוכה | בין אביו של הרמב\"ן לבגדי לבן וזהב: סגולות נדירות | שמנים, השמנה וצביעות של חג: מדריך הכושר נגד הטפות הסופגניות ונגד מתקני העברית | פינת פנצ'און קטלנית: החדשות מקבלות כיוון חדש | שילוש בגב וכתפיים רחבות: כך תחזקו את הגוף בעבודה בבית (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/03/981a85e0-ef3b-11f1-8eb3-a51860060cb5__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/98428a26-4d06-4b9d-a043-0ddf402f3b64/play_480p.mp4",
+      "durationSec": 3178,
+      "durationIso": "PT52M58S"
     },
     {
       "id": "9920fb7e5607",
