@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T16:30:20.494Z",
+  "updatedAt": "2026-12-03T16:45:20.013Z",
   "items": [
+    {
+      "id": "435cb5b0c859",
+      "feed": "vod",
+      "title": "לפני שאתם מדליקים: הטעויות הנפוצות בהלכות חנוכה ופסקי ההלכה המפתיעים • צפו",
+      "link": "https://www.kikar.co.il/studio-kikar/chanukah-candle-lighting-halacha-guide",
+      "guid": "https://www.kikar.co.il/studio-kikar/chanukah-candle-lighting-halacha-guide",
+      "pubDate": "2026-12-03T16:36:42.000Z",
+      "description": "האם מותר לברך על הדלקת נרות חנוכה עם פנס חשמלי? מתי הדלקה בבית מלון עלולה להיחשב לגזל, מה השיב מרן הגר\"ע יוסף על החומרה בכוסיות הזכוכית, והאם צריך להמתין לאישה גם במחיר של הפסד זמן ההדלקה? | הפוסק הגאון רבי גדעון בן משה בשיחה עם יוסי עבדו בספיישל 'ימי בינה' עם ההלכות, ההידורים, החומרות המיותרות והטעויות הנפוצות שחייבים להכיר לקראת חנוכה • צפו (ימי בינה)",
+      "poster": "https://i.kikar.co.il/2026/12/02/75fc92e0-ee74-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/471ee8d3-1321-4e6d-b27f-e940bb978c47/play_480p.mp4",
+      "durationSec": 3918,
+      "durationIso": "PT1H5M18S"
+    },
     {
       "id": "1328e223987f",
       "feed": "vod",
