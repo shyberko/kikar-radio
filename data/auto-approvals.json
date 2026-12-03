@@ -630,6 +630,15 @@
       "windowEnd": "2026-12-03T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-12-03T20:45:34.433Z"
+    },
+    "14ddb7b8f7d8": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-03T21:30:37.221Z",
+      "windowEnd": "2026-12-04T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-03T21:30:37.221Z"
     }
   }
 }

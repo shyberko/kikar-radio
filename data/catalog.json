@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:15:33.494Z",
+  "updatedAt": "2026-12-03T21:30:37.219Z",
   "items": [
+    {
+      "id": "14ddb7b8f7d8",
+      "feed": "music",
+      "title": "מנדי גולדברג חושף סינגל מרגש: ניגון עתיק של רבי דוד מלעלוב קם לתחייה לכבוד חנוכה",
+      "link": "https://www.kikar.co.il/music/mendy-goldberg-rabbi-david-lelov-nigun-chanukah",
+      "guid": "https://www.kikar.co.il/music/mendy-goldberg-rabbi-david-lelov-nigun-chanukah",
+      "pubDate": "2026-12-03T18:28:54.000Z",
+      "description": "הזמר חושף את הסינגל הרביעי מתוך אלבומו 'מענדיס הארץ' • ניגון עתיק המיוחס לרבי דוד מלעלוב ולחוזה מלובלין | סגירת מעגל אישית עבור גולדברג (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/03/1d3f9a20-ef47-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/bae36d6d-d0aa-49fb-9cc8-2276e18d4d4e/play_480p.mp4",
+      "durationSec": 139,
+      "durationIso": "PT2M19S"
+    },
     {
       "id": "19b9b78c1fb0",
       "feed": "vod",
