@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T22:00:18.956Z",
+  "updatedAt": "2026-12-03T22:15:24.842Z",
   "items": [
+    {
+      "id": "9a5377bea80d",
+      "feed": "vod",
+      "title": "בנט קיבל סטירה רצינית | כך הגיב יו\"ר סיעת ש\"ס להצעה להצטרף לגוש השינוי",
+      "link": "https://www.kikar.co.il/ayom-bakikar/rabbi-nadel-quits-draft-negotiations",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/rabbi-nadel-quits-draft-negotiations",
+      "pubDate": "2026-12-03T18:59:27.000Z",
+      "description": "טלטלה פוליטית במפלגת \"ביחד\" | כל ששת חברי הסיעה נפרדו מנפתלי בנט והודיעו על מו\"מ עצמאי עם איזנקוט להקמת ממשלה, כשברקע שליח הרבנים הרב יחיאל נדל פרש במפתיע משיחות חוק הגיוס | וגם, הפגישה החשאית של נתניהו עם ח\"כ יעקב אשר, התשובה העוקצנית של ש\"ס ל\"יש עתיד\", הגנרל האמריקני שחושף את צעדי הפתיחה של הכוח הבינלאומי ברפיח, התחזית הסוערת לסוף השבוע וסרטון ה-AI שמתאר הכי טוב את הכותרות הבוקר • צפו (היום בכיכ",
+      "poster": "https://i.kikar.co.il/2026/12/03/f1ff7970-ef50-11f1-957c-8d9e1fda3159__h941_w1672.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/34fbff1d-e758-45bd-a732-c0326a54fc26/play_480p.mp4",
+      "durationSec": 222,
+      "durationIso": "PT3M42S"
+    },
     {
       "id": "14ddb7b8f7d8",
       "feed": "music",
