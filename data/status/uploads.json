@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T21:53:24.958Z",
+  "updatedAt": "2026-12-04T22:05:34.460Z",
   "lastRun": {
-    "startedAt": "2026-12-04T21:53:22.016Z",
-    "finishedAt": "2026-12-04T21:53:24.958Z",
+    "startedAt": "2026-12-04T22:05:33.407Z",
+    "finishedAt": "2026-12-04T22:05:34.460Z",
     "ok": true,
     "uploaded": 0,
     "failed": 0,
-    "removed": 0,
-    "held": 0,
-    "reassigned": 7,
+    "removed": 2,
+    "held": 5,
+    "reassigned": 0,
     "itemId": null,
-    "runId": "47432641685",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47432641685"
+    "runId": "47434797483",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47434797483"
   },
   "items": {
     "bd340631d488": {
@@ -1792,7 +1792,8 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "2f69ecedd0f2": {
       "state": "expired",
@@ -1826,7 +1827,8 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "1db5f6f89cf4": {
       "state": "active",
@@ -1843,7 +1845,8 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "9d5271476b9e": {
       "state": "expired",
@@ -1877,7 +1880,8 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "6329c9e0f72a": {
       "state": "expired",
@@ -1911,7 +1915,8 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "0a0f5742f81f": {
       "state": "expired",
@@ -1965,7 +1970,7 @@
       "removedAt": "2026-12-01T22:05:37.154Z"
     },
     "4559cc048269": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 213,
       "azuraPath": "kikar-auto/music/4559cc048269.mp3",
@@ -1979,7 +1984,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-04T22:05:33.461Z"
     },
     "b140e871d184": {
       "state": "expired",
@@ -2033,7 +2038,7 @@
       "removedAt": "2026-12-03T22:05:31.109Z"
     },
     "14ddb7b8f7d8": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 217,
       "azuraPath": "kikar-auto/music/14ddb7b8f7d8.mp3",
@@ -2047,7 +2052,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-04T22:05:33.863Z"
     },
     "9a5377bea80d": {
       "state": "expired",
