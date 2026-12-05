@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T17:45:35.294Z",
+  "updatedAt": "2026-12-05T18:00:37.433Z",
   "items": [
+    {
+      "id": "dc24d3fb7bda",
+      "feed": "vod",
+      "title": "\"נשירה סמויה\": התופעה השקטה שמאיימת על עולם הישיבות | פרק ראשון",
+      "link": "https://www.kikar.co.il/studio-kikar/hidden-dropout-yeshiva-students",
+      "guid": "https://www.kikar.co.il/studio-kikar/hidden-dropout-yeshiva-students",
+      "pubDate": "2026-12-05T18:00:00.000Z",
+      "description": "במבט מבחוץ הכל נראה כשורה: הבחור יושב ולומד, נכנס לסדרים ולשיעורים - אך בפנים מתחוללת סערה של חוסר סיפוק וניתוק • הרב משה יודלוב, בפרק הראשון בעונה השנייה של \"שותף לדף\", מזהיר מפני הסכנה השקטה ומסביר למה \"העתקה\" בלימוד לא תוביל לסיפוק, ומהו הסוד שהופך את הגמרא למקור של כוח? • צפו (שותף לדף)",
+      "poster": "https://i.kikar.co.il/2026/11/16/633b0280-e1c3-11f1-a0b2-8bfb8af89af3__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/0818f73c-f24f-490d-9476-dc7bec3a903a/play_480p.mp4",
+      "durationSec": 140,
+      "durationIso": "PT2M20S"
+    },
     {
       "id": "9a5377bea80d",
       "feed": "vod",
