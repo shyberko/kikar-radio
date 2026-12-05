@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:00:15.402Z",
+  "updatedAt": "2026-12-05T19:15:21.693Z",
   "items": [
+    {
+      "id": "534feeb5faf7",
+      "feed": "vod",
+      "title": "44 פרוטות, שבעה שמות וכוס מים: הסגולות הנסתרות של נרות חנוכה שגילו המקובלים",
+      "link": "https://www.kikar.co.il/studio-kikar/hanukkah-candles-kabbalah-secrets",
+      "guid": "https://www.kikar.co.il/studio-kikar/hanukkah-candles-kabbalah-secrets",
+      "pubDate": "2026-12-05T19:00:00.000Z",
+      "description": "מדוע עדיף שמן פשוט שקניתם מכספכם על פני שמן יוקרתי שקיבלתם במתנה, למה כדאי לנשים לענוד תכשיטי זהב וכיצד ממשיכים את כוח המכבים באמצעות שבעה שמות וכוס מים? וגם: הסגולות לפרנסה, זיווג, זיכרון, שמירה והפסק המפתיע על הדלקת נרות באמצעות זרוע רובוטית והשבב של אילון מאסק | יוסי עבדו מארח את הגאון רבי אברהם מימון, מחבר הספר 'חנוכה שמח', בספיישל 'ימי בינה' ב'כיכר השבת', עם אוצר הסגולות של חנוכה ומדריך מעשי ",
+      "poster": "https://i.kikar.co.il/2026/12/02/58ee1110-ee74-11f1-8eb3-a51860060cb5__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/8b0a7ef0-5c83-49e1-8488-a3e80518797d/play_480p.mp4",
+      "durationSec": 4121,
+      "durationIso": "PT1H8M41S"
+    },
     {
       "id": "dc24d3fb7bda",
       "feed": "vod",
