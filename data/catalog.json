@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:15:25.808Z",
+  "updatedAt": "2026-12-05T20:30:26.068Z",
   "items": [
+    {
+      "id": "173f54651684",
+      "feed": "vod",
+      "title": "​המגיש הסתבך בשידור לאחר שטען ל\"טרור יהודי\"",
+      "link": "https://www.kikar.co.il/kipot-shchorot/jewish-terror-term-debate-studio",
+      "guid": "https://www.kikar.co.il/kipot-shchorot/jewish-terror-term-debate-studio",
+      "pubDate": "2026-12-05T20:27:30.000Z",
+      "description": "בעקבות האירועים הדרמטיים בשבוע החולף: הצתת הכנסיות ליד רמאללה ואלימות המתנחלים כנגד עיתונאית ספרדייה, הדיון הגיע לאולפן \"כיפות שחורות\" – והלהיט את הרוחות: יוסי סרגובסקי המגיש השתמש בביטוי \"טרור יהודי\", ספג מתקפה חריפה מחברי הפאנל שהאשימו אותו בזילות המושג, כך זה נגמר | צפו (מתוך התוכנית 'כיפות שחורות')",
+      "poster": "https://i.kikar.co.il/2026/12/03/f7e14290-ef16-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "kipot-shchorot",
+      "seriesName": "כיפות שחורות",
+      "mediaUrl": "https://stream.kikar.co.il/239475c5-db94-47e6-8f73-0e3191a4b98f/play_480p.mp4",
+      "durationSec": 773,
+      "durationIso": "PT12M53S"
+    },
     {
       "id": "534feeb5faf7",
       "feed": "vod",
