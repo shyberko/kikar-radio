@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:45:30.511Z",
+  "updatedAt": "2026-12-06T15:00:24.755Z",
   "items": [
+    {
+      "id": "2efeb08deda6",
+      "feed": "vod",
+      "title": "'ימי בינה': הקלפים שיצאו מהאוזן והשעון שנעלם מהיד של המגיש | שימי אילוזיני הדהים את ה'אולפן'",
+      "link": "https://www.kikar.co.il/studio-kikar/ai-days-panel-shimi-eluzini",
+      "guid": "https://www.kikar.co.il/studio-kikar/ai-days-panel-shimi-eluzini",
+      "pubDate": "2026-12-06T15:00:00.000Z",
+      "description": "ספיישל חג החנוכה מיוחד לכל המשפחה: יוסי עבדו אירח ב'אולפן כיכר' את אמן החושים והקוסם שימי אילוזיני לתוכנית מרתקת, מפתיעה וסוחפת במיוחד, גדושה בקסמים שישאירו אתכם פעורי פה - והתגובות של הקהל באולפן אמרו הכל • צפו בתוכנית (חנוכה)",
+      "poster": "https://i.kikar.co.il/2026/12/03/6dfd59d0-ef23-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/644ee40d-d7bd-48a1-8470-95e344ae15e5/play_480p.mp4",
+      "durationSec": 3501,
+      "durationIso": "PT58M21S"
+    },
     {
       "id": "26eeef0e3267",
       "feed": "vod",
