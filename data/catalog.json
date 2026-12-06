@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T17:00:22.161Z",
+  "updatedAt": "2026-12-06T17:15:30.872Z",
   "items": [
+    {
+      "id": "2ee50d17383b",
+      "feed": "music",
+      "title": "קרליבך, שיינקר ורוזנבלט \"פוגשים\" את הדור הצעיר: מחרוזת החנוכה שתפתיע אתכם",
+      "link": "https://www.kikar.co.il/music/bayamim-hahem-bazman-hazeh-hanukkah-medley",
+      "guid": "https://www.kikar.co.il/music/bayamim-hahem-bazman-hazeh-hanukkah-medley",
+      "pubDate": "2026-12-06T16:42:12.000Z",
+      "description": "מחרוזת חדשה מחברת בין אגדות הזמר לזמרי ההווה • טכנולוגיית AI מיוחדת שפיתח הרשי סגל | מסע מוזיקלי אל העבר לחנוכה (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/06/7d9b1cc0-f193-11f1-8eb3-a51860060cb5__h480_w855.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/c783cb76-2680-46fb-8479-125a30c87729/play_480p.mp4",
+      "durationSec": 343,
+      "durationIso": "PT5M43S"
+    },
     {
       "id": "dbd221c77d39",
       "feed": "music",
