@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T17:06:16.047Z",
+  "updatedAt": "2026-12-06T18:05:50.102Z",
   "lastRun": {
-    "startedAt": "2026-12-06T17:05:39.469Z",
-    "finishedAt": "2026-12-06T17:06:16.047Z",
+    "startedAt": "2026-12-06T18:05:31.019Z",
+    "finishedAt": "2026-12-06T18:05:50.102Z",
     "ok": true,
-    "uploaded": 3,
+    "uploaded": 1,
     "failed": 0,
-    "removed": 5,
+    "removed": 0,
     "held": 0,
-    "reassigned": 11,
+    "reassigned": 14,
     "itemId": null,
-    "runId": "47676937052",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47676937052"
+    "runId": "47683040325",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47683040325"
   },
   "items": {
     "bd340631d488": {
@@ -2293,6 +2293,23 @@
       "uploadedAt": "2026-12-06T17:06:15.876Z",
       "durationSec": 237,
       "title": "סוף סוף! דודי קאליש חושף אלבום ענק חדש עם 13 שירים – כך הוא נשמע",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "2ee50d17383b": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 232,
+      "azuraPath": "kikar-auto/music/2ee50d17383b.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-06T18:05:49.897Z",
+      "durationSec": 343,
+      "title": "קרליבך, שיינקר ורוזנבלט \"פוגשים\" את הדור הצעיר: מחרוזת החנוכה שתפתיע אתכם",
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
