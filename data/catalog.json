@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:30:28.754Z",
+  "updatedAt": "2026-12-06T15:45:40.949Z",
   "items": [
     {
       "id": "2efeb08deda6",
@@ -31,6 +31,21 @@
       "mediaUrl": "https://stream.kikar.co.il/3c876469-e73d-491e-8875-a4c4a67b3033/play_480p.mp4",
       "durationSec": 787,
       "durationIso": "PT13M7S"
+    },
+    {
+      "id": "614af5d5c46c",
+      "feed": "music",
+      "title": "בצל הפילוג: שוקי סלומון ודניאל אלישע בסינגל חדש שמבקש להזכיר לנו משהו",
+      "link": "https://www.kikar.co.il/music/shuki-solomon-daniel-elisha-nekuda-tova",
+      "guid": "https://www.kikar.co.il/music/shuki-solomon-daniel-elisha-nekuda-tova",
+      "pubDate": "2026-12-05T20:29:43.000Z",
+      "description": "השיר יוצא במלאת שנה לפטירת אביו של סלומון • קליפ AI מרהיב מבית Movid מלווה את היצירה | כי בכל יהודי יש נקודה טובה (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/05/73457da0-f0ef-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/de10571e-6464-4457-8933-ddef84c031e2/play_480p.mp4",
+      "durationSec": 256,
+      "durationIso": "PT4M16S"
     },
     {
       "id": "173f54651684",
@@ -78,6 +93,36 @@
       "durationIso": "PT2M20S"
     },
     {
+      "id": "3b73d6a64de9",
+      "feed": "music",
+      "title": "לקראת חנוכה: הזמר ישעיה זאב טאבק מחיה את תפילת 'הנרות הללו' בסינגל נוגע ללב",
+      "link": "https://www.kikar.co.il/music/yeshaya-zev-tabak-kodesh-hem-chanukah-single",
+      "guid": "https://www.kikar.co.il/music/yeshaya-zev-tabak-kodesh-hem-chanukah-single",
+      "pubDate": "2026-12-03T19:33:03.000Z",
+      "description": "הזמר הצעיר משחרר את 'קודש הם' המבוסס על תפילת הנרות • הסינגל מצטרף לגל יצירות חדשות לקראת החג | כל הקרדיטים (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/03/96df0890-ef4f-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/6b4c43c1-9e6d-43b2-be2f-77ca0c20fb80/play_480p.mp4",
+      "durationSec": 128,
+      "durationIso": "PT2M8S"
+    },
+    {
+      "id": "be7e0ffed154",
+      "feed": "music",
+      "title": "יענקי רוט בסינגל חדש לקראת החנוכה: קאבר לשיר 'מנורה'",
+      "link": "https://www.kikar.co.il/music/yanky-rot-menorah-chanukah-cover",
+      "guid": "https://www.kikar.co.il/music/yanky-rot-menorah-chanukah-cover",
+      "pubDate": "2026-12-03T19:17:30.000Z",
+      "description": "יענקי רוט משיק קאבר לשיר 'מנורה' של מוטי ויזל • לחן בנצי שטיין, עיבוד בנצי קלצקין והפקת יונתן בלוי | לרגל ימי החנוכה (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/03/d2ac3f20-ef4d-11f1-8eb3-a51860060cb5__h854_w480.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/c2508484-2b62-44b3-9474-dab3afcd5127/play_480p.mp4",
+      "durationSec": 61,
+      "durationIso": "PT1M1S"
+    },
+    {
       "id": "9a5377bea80d",
       "feed": "vod",
       "title": "בנט קיבל סטירה רצינית | כך הגיב יו\"ר סיעת ש\"ס להצעה להצטרף לגוש השינוי",
@@ -91,6 +136,21 @@
       "mediaUrl": "https://stream.kikar.co.il/34fbff1d-e758-45bd-a732-c0326a54fc26/play_480p.mp4",
       "durationSec": 222,
       "durationIso": "PT3M42S"
+    },
+    {
+      "id": "ba196c1d9b5c",
+      "feed": "music",
+      "title": "קליפ בכורה לקראת חנוכה: שרולי ווייס חושף שיר שנוגע ללב כל משפחה יהודית",
+      "link": "https://www.kikar.co.il/music/shrulie-weiss-chanukah-clip-lechtige-kinderlach",
+      "guid": "https://www.kikar.co.il/music/shrulie-weiss-chanukah-clip-lechtige-kinderlach",
+      "pubDate": "2026-12-03T18:51:42.000Z",
+      "description": "הזמר שרולי ווייס בקליפ בכורה מרגש לקראת חג החנוכה • השיר עוסק בקשר הנצחי שבין אב לבנו | כל הקרדיטים (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/03/fd5233f0-ef49-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/04d209d5-bcec-4b7f-9c42-e1155acf8d8f/play_480p.mp4",
+      "durationSec": 316,
+      "durationIso": "PT5M16S"
     },
     {
       "id": "14ddb7b8f7d8",
