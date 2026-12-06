@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T16:45:19.973Z",
+  "updatedAt": "2026-12-06T17:00:22.161Z",
   "items": [
+    {
+      "id": "dbd221c77d39",
+      "feed": "music",
+      "title": "הרשי אייזנבך מצית את הבמה: חודשיים אחרי הלהיט - כך נראית גרסת הלייב הסוחפת",
+      "link": "https://www.kikar.co.il/music/hershi-eisenbach-makdim-shalom-live",
+      "guid": "https://www.kikar.co.il/music/hershi-eisenbach-makdim-shalom-live",
+      "pubDate": "2026-12-06T16:34:04.000Z",
+      "description": "חודשיים בלבד אחרי השקת הלהיט, הרשי אייזנבך משחרר גרסת לייב פאנקית • מאות בחורי ישיבות שרים יחד איתו על במת היכל התרבות רמות | הצפו בביצוע המלא (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/06/a4dc3450-f192-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/d209ca2a-ed79-4e07-b1e2-dc88c4db05a4/play_480p.mp4",
+      "durationSec": 206,
+      "durationIso": "PT3M26S"
+    },
+    {
+      "id": "9c6849fda4c4",
+      "feed": "music",
+      "title": "סוף סוף! דודי קאליש חושף אלבום ענק חדש עם 13 שירים – כך הוא נשמע",
+      "link": "https://www.kikar.co.il/music/dudi-kalish-kol-dudi-album",
+      "guid": "https://www.kikar.co.il/music/dudi-kalish-kol-dudi-album",
+      "pubDate": "2026-12-06T16:17:48.000Z",
+      "description": "הזמר והמלחין החסידי משיק אלבום מלא בן 13 שירים חדשים • בניו שמילי ומוישי בין המשתתפים בהפקה | מצורף השיר 'איך האב דיר ליב' (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/06/5f75db20-f190-11f1-957c-8d9e1fda3159__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/047a4e49-e70f-4de8-b4d7-d2047b696afb/play_480p.mp4",
+      "durationSec": 238,
+      "durationIso": "PT3M58S"
+    },
     {
       "id": "a4dda7c2a1f4",
       "feed": "vod",
