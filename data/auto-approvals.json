@@ -684,6 +684,69 @@
       "windowEnd": "2026-12-11T21:59:59.000Z",
       "replacePrevious": false,
       "approvedAt": "2026-12-06T15:45:40.952Z"
+    },
+    "7a1ab15c077a": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "e1a11de56882": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "92ea8804194b": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "1845c90e6b17": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "fbd7979901b1": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "bb903f6cba6c": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
+    },
+    "0380eb3f8b0b": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-06T16:00:34.319Z",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-06T16:00:34.319Z"
     }
   }
 }
