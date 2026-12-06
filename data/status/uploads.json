@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T16:07:36.676Z",
+  "updatedAt": "2026-12-06T17:06:16.047Z",
   "lastRun": {
-    "startedAt": "2026-12-06T16:05:49.813Z",
-    "finishedAt": "2026-12-06T16:07:36.676Z",
+    "startedAt": "2026-12-06T17:05:39.469Z",
+    "finishedAt": "2026-12-06T17:06:16.047Z",
     "ok": true,
-    "uploaded": 11,
+    "uploaded": 3,
     "failed": 0,
-    "removed": 0,
-    "held": 5,
-    "reassigned": 0,
+    "removed": 5,
+    "held": 0,
+    "reassigned": 11,
     "itemId": null,
-    "runId": "47670872799",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47670872799"
+    "runId": "47676937052",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47676937052"
   },
   "items": {
     "bd340631d488": {
@@ -1778,7 +1778,7 @@
       "removedAt": "2026-11-28T22:05:40.737Z"
     },
     "a6a2ba10a466": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 202,
       "azuraPath": "kikar-auto/music/a6a2ba10a466.mp3",
@@ -1792,7 +1792,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-06T17:05:39.778Z",
       "heldForRotation": true
     },
     "2f69ecedd0f2": {
@@ -1813,7 +1813,7 @@
       "removedAt": "2026-11-29T22:05:29.454Z"
     },
     "06f0520bf081": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 204,
       "azuraPath": "kikar-auto/music/06f0520bf081.mp3",
@@ -1827,11 +1827,11 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-06T17:05:40.087Z",
       "heldForRotation": true
     },
     "1db5f6f89cf4": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 205,
       "azuraPath": "kikar-auto/music/1db5f6f89cf4.mp3",
@@ -1845,7 +1845,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-06T17:05:40.378Z",
       "heldForRotation": true
     },
     "9d5271476b9e": {
@@ -1866,7 +1866,7 @@
       "removedAt": "2026-11-29T22:05:30.666Z"
     },
     "ca36cdc94d6f": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 207,
       "azuraPath": "kikar-auto/music/ca36cdc94d6f.mp3",
@@ -1880,7 +1880,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-06T17:05:40.654Z",
       "heldForRotation": true
     },
     "6329c9e0f72a": {
@@ -1901,7 +1901,7 @@
       "removedAt": "2026-11-30T22:05:38.062Z"
     },
     "dd2a4dae1ad9": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 209,
       "azuraPath": "kikar-auto/music/dd2a4dae1ad9.mp3",
@@ -1915,7 +1915,7 @@
       "windowEnd": "2026-12-04T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-06T17:05:40.930Z",
       "heldForRotation": true
     },
     "0a0f5742f81f": {
@@ -2242,6 +2242,57 @@
       "uploadedAt": "2026-12-06T16:07:36.510Z",
       "durationSec": 71,
       "title": "לייזר ברוק בהכרזת חודש מרגשת לקראת שבת מברכים טבת: 'יוונים נקבצו עלי' בלחן רוזנבלט",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "a4dda7c2a1f4": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 229,
+      "azuraPath": "kikar-auto/vod/a4dda7c2a1f4.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-06T17:05:55.950Z",
+      "durationSec": 262,
+      "title": "כך נראית תאונת שרשרת מעיני הנהג | התלבטות הקשה ביהדות התורה",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-06T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "dbd221c77d39": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 230,
+      "azuraPath": "kikar-auto/music/dbd221c77d39.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-06T17:06:05.355Z",
+      "durationSec": 205,
+      "title": "הרשי אייזנבך מצית את הבמה: חודשיים אחרי הלהיט - כך נראית גרסת הלייב הסוחפת",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "9c6849fda4c4": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 231,
+      "azuraPath": "kikar-auto/music/9c6849fda4c4.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-06T17:06:15.876Z",
+      "durationSec": 237,
+      "title": "סוף סוף! דודי קאליש חושף אלבום ענק חדש עם 13 שירים – כך הוא נשמע",
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
