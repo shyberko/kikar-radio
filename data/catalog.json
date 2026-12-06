@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T19:00:30.450Z",
+  "updatedAt": "2026-12-06T19:15:31.292Z",
   "items": [
+    {
+      "id": "3235bb2c6494",
+      "feed": "vod",
+      "title": "\"לא מפחדים מרחפני חיזבאללה, אנחנו מנצחים\": הלוחמים החרדים על חנוכה בלבנון",
+      "link": "https://www.kikar.co.il/news-interviews/haredi-soldiers-lebanon-hanukkah",
+      "guid": "https://www.kikar.co.il/news-interviews/haredi-soldiers-lebanon-hanukkah",
+      "pubDate": "2026-12-06T19:02:02.000Z",
+      "description": "בריאיון מיוחד מלבנון ל'כיכר השבת' לימי החנוכה, מספרים סג\"ם מ', מפקד מחלקת הרחפנים בגדוד יונתן, וסמל י', לוחם בגדוד ותושב ביתר עילית, על המעבר המהיר מההכשרה ללחימה בגזרה הצפונית, העליונות הטכנולוגית מול חיזבאללה, והרגעים המרגשים של שמירת ההווי התורני בתוך הפעילות המבצעית • וגם: מה המסר של הלוחמים מהשטח לציבור בעורף, ואיך נראית שבת חתן בלב המוצב? • צפו",
+      "poster": "https://i.kikar.co.il/2026/12/06/ce100b40-f17d-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/6c87ff0a-144a-45fc-9047-1f7911b3d6c9/play_480p.mp4",
+      "durationSec": 499,
+      "durationIso": "PT8M19S"
+    },
     {
       "id": "2ee50d17383b",
       "feed": "music",
