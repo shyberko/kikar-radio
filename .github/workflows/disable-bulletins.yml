@@ -1,8 +1,5 @@
 name: כיבוי מבזק
 on:
-  push:
-    branches: [cursor/disable-bulletin-fbe0]
-    paths: [scripts/disable-bulletins.js]
   workflow_dispatch:
 permissions:
   contents: read
