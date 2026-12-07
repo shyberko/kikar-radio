@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:00:44.127Z",
+  "updatedAt": "2026-12-07T15:15:35.112Z",
   "items": [
+    {
+      "id": "a4049c748502",
+      "feed": "music",
+      "title": "זלמן שטוב מספר איך הפסיק לעשן ברגע, למה הוא מדבר עם חיות ואיך רבים עם האישה",
+      "link": "https://www.kikar.co.il/kikarfm/zalman-shtub-how-he-quit-smoking",
+      "guid": "https://www.kikar.co.il/kikarfm/zalman-shtub-how-he-quit-smoking",
+      "pubDate": "2026-12-07T15:00:00.000Z",
+      "description": "למה זלמן שטוב מרגיש שהוא \"למבוגרים בלבד\" ואיך הוא מנסה לנפץ את האליל שבנה סביב עצמו? מה קרה בלילה ההוא בישיבה שפצע את נפשו לשנים ארוכות, וכיצד פגש את הילד ההוא מחדש באמצע הערבה? איך בדיקת אולטרסאונד מאיימת גרמה לו לאבד שליטה מבכי באמצע נסיעה על אופנוע בירושלים, מה קרה בטיול האקסטרים המטורף עם אשתו בהרי ההימלאיה, ואיך טרמפ בלתי אפשרי מסיני הנחית אותו בפתח הבית רגע לפני שבת? | בריאיון מרתק בפודקאסט ",
+      "poster": "https://i.kikar.co.il/2026/11/26/594ced60-e9a7-11f1-a577-d1963366cedb__h1080_w1920.jpg",
+      "seriesSlug": "kikarfm",
+      "seriesName": "כיכר FM",
+      "mediaUrl": "https://stream.kikar.co.il/26bb2870-594a-4828-9651-effbc6c0f202/play_480p.mp4",
+      "durationSec": 13563,
+      "durationIso": "PT3H46M3S"
+    },
     {
       "id": "3235bb2c6494",
       "feed": "vod",
