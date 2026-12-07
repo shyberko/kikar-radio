@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T18:00:30.334Z",
+  "updatedAt": "2026-12-07T18:15:31.476Z",
   "items": [
+    {
+      "id": "713d26d622e2",
+      "feed": "vod",
+      "title": "תעלומה בת 2,000 | בחור ישיבה, שייח' מוסלמי ושבע פירמידות: מי באמת קבור בקבר מתתיהו?",
+      "link": "https://www.kikar.co.il/studio-kikar/mattathias-tomb-maccabees-mystery",
+      "guid": "https://www.kikar.co.il/studio-kikar/mattathias-tomb-maccabees-mystery",
+      "pubDate": "2026-12-07T18:00:00.000Z",
+      "description": "בחור ישיבה שהקים את המצבה, שייח' מוסלמי, חוקרים צרפתים שחיפשו את קברי המכבים וספר טיולים ישן שמערער את הטענות | האם ההמונים הנוהרים בחנוכה לקבר מתתיהו טועים? מה גילו הארכאולוגים, מדוע הנוצרים והציונים חיפשו את קברי המכבים, ומי קבור בקברי צדיקים מוכרים לפי המוסלמים? | יוסי עבדו מארח את ההיסטוריון ישראל שפירא למסע היסטורי מרתק • צפו (ימי בינה)",
+      "poster": "https://i.kikar.co.il/2026/12/02/194b7a70-ee74-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/4576721f-59e4-4b4c-a48a-ea077e4de0a5/play_480p.mp4",
+      "durationSec": 2518,
+      "durationIso": "PT41M58S"
+    },
     {
       "id": "1cb5fbca9558",
       "feed": "vod",
