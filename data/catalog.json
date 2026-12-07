@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:15:19.409Z",
+  "updatedAt": "2026-12-07T16:30:27.001Z",
   "items": [
+    {
+      "id": "5655d8990132",
+      "feed": "music",
+      "title": "נדיר ונשכח: לייזר ברוק מחיה לחן 'מעוז צור' בן כמעט 100 שנה של החזן פינצ'יק",
+      "link": "https://www.kikar.co.il/music/layzer-brook-maoz-tzur-pinchik-melody",
+      "guid": "https://www.kikar.co.il/music/layzer-brook-maoz-tzur-pinchik-melody",
+      "pubDate": "2026-12-07T15:46:36.000Z",
+      "description": "החזן לייזר ברוק מבצע מחדש את 'מעוז צור' בלחנו הנדיר של החזן פנחס פינצ'יק • ההקלטה המקורית נעשתה ב-1930 וכמעט לא בוצעה מאז | קונצרט מיוחד ברמת גן (חזנות)",
+      "poster": "https://i.kikar.co.il/2026/12/07/abbc3910-f254-11f1-9ad7-cb4e0c41ba59__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/30323311-38ae-4c3f-a639-838a85b7b39a/play_480p.mp4",
+      "durationSec": 363,
+      "durationIso": "PT6M3S"
+    },
     {
       "id": "a4049c748502",
       "feed": "music",
