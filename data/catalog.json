@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:00:27.722Z",
+  "updatedAt": "2026-12-07T12:15:31.385Z",
   "items": [
     {
       "id": "3235bb2c6494",
@@ -16,6 +16,21 @@
       "mediaUrl": "https://stream.kikar.co.il/6c87ff0a-144a-45fc-9047-1f7911b3d6c9/play_480p.mp4",
       "durationSec": 499,
       "durationIso": "PT8M19S"
+    },
+    {
+      "id": "37b4d7a05fa4",
+      "feed": "music",
+      "title": "מנדי גולדברג חוזר עם ניגון עתיק של ר' מרדכי'לה מנדבורנא לכבוד ימי החנוכה",
+      "link": "https://www.kikar.co.il/music/mendy-goldberg-nadvorna-nigun-chanukah",
+      "guid": "https://www.kikar.co.il/music/mendy-goldberg-nadvorna-nigun-chanukah",
+      "pubDate": "2026-12-06T17:25:09.000Z",
+      "description": "הזמר חושף את הסינגל החמישי מתוך אלבומו 'מענדיס הארץ' • ניגון עתיק ומלא כיסופים המיוחס לר' מרדכי'לה מנדבורנא | 'תנו לניגון לדבר במקומכם' (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/06/875b1660-f199-11f1-8eb3-a51860060cb5__h720_w1280.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/a2b7221f-d572-4d40-a162-162a8a5ba0e2/play_480p.mp4",
+      "durationSec": 158,
+      "durationIso": "PT2M38S"
     },
     {
       "id": "27b3d28aea51",
