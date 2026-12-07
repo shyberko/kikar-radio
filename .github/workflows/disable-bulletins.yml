@@ -1,0 +1,21 @@
+name: כיבוי מבזק
+on:
+  push:
+    branches: [cursor/disable-bulletin-fbe0]
+    paths: [scripts/disable-bulletins.js]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: כיבוי הפלייליסט
+        env:
+          RADIOCAST_API_KEY: ${{ secrets.RADIOCAST_API_KEY }}
+        run: node scripts/disable-bulletins.js
