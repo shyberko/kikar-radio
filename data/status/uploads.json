@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:05:33.921Z",
+  "updatedAt": "2026-12-07T17:07:21.226Z",
   "lastRun": {
-    "startedAt": "2026-12-07T16:05:28.736Z",
-    "finishedAt": "2026-12-07T16:05:33.921Z",
+    "startedAt": "2026-12-07T17:05:37.353Z",
+    "finishedAt": "2026-12-07T17:07:21.226Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 17,
     "itemId": null,
-    "runId": "47861980778",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47861980778"
+    "runId": "47874414431",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/47874414431"
   },
   "items": {
     "bd340631d488": {
@@ -2364,6 +2364,40 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "5655d8990132": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 236,
+      "azuraPath": "kikar-auto/music/5655d8990132.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-07T17:05:59.664Z",
+      "durationSec": 362,
+      "title": "נדיר ונשכח: לייזר ברוק מחיה לחן 'מעוז צור' בן כמעט 100 שנה של החזן פינצ'יק",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "d8bb3e2fa182": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 237,
+      "azuraPath": "kikar-auto/vod/d8bb3e2fa182.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-07T17:07:21.033Z",
+      "durationSec": 2041,
+      "title": "תה שהופך שומן לכוח? סרגובסקי ומנס חייגו לבדוק את המודעה בשידור חי",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-07T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
