@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:00:24.378Z",
+  "updatedAt": "2026-12-07T11:15:29.619Z",
   "items": [
     {
       "id": "3235bb2c6494",
@@ -16,6 +16,21 @@
       "mediaUrl": "https://stream.kikar.co.il/6c87ff0a-144a-45fc-9047-1f7911b3d6c9/play_480p.mp4",
       "durationSec": 499,
       "durationIso": "PT8M19S"
+    },
+    {
+      "id": "27b3d28aea51",
+      "feed": "music",
+      "title": "'חנוכה ברגאיי': משה רדנר וצביקי נוילנדר בשילוב מקצבים סוחף לכבוד החג",
+      "link": "https://www.kikar.co.il/music/hanukkah-reggae-redner-neulander",
+      "guid": "https://www.kikar.co.il/music/hanukkah-reggae-redner-neulander",
+      "pubDate": "2026-12-06T17:03:47.000Z",
+      "description": "מחרוזת חג חדשה המשלבת ניגוני חנוכה עם מקצבי רגאיי • הקליפ צולם בבית הכנסת 'בית השם' בשיעורו של מוישלה כהן | שמחה והתוועדות בין החברים (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/06/c5a0e380-f196-11f1-8eb3-a51860060cb5__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/e07fb6ee-95c6-47ea-9194-8ae35176438c/play_480p.mp4",
+      "durationSec": 307,
+      "durationIso": "PT5M7S"
     },
     {
       "id": "2ee50d17383b",
