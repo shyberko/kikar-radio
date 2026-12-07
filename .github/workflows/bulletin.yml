@@ -1,11 +1,7 @@
 name: מבזק שעתי
 on:
-  schedule:
-    # Valid UTC cron, registered from the default branch only.
-    # :50 arms the hour; :00 and :05 are backstops if the early run was missed.
-    # The in-repo מתזמן is the clock that actually starts this workflow.
-    - cron: "50 * * * *"
-    - cron: "0,5 * * * *"
+  # No schedule. Hourly bulletins stay off unless data/bulletins.json enabled is true.
+  # A manual or scheduler dispatch still runs, and the script refuses to turn the playlist back on.
   workflow_dispatch:
   repository_dispatch:
     types: [kikar-bulletin]
@@ -25,13 +21,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: מתזמן גיבוי
-        if: github.event_name == 'schedule'
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: node scripts/scheduler.js --poke
       - name: ffmpeg
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi

@@ -1,7 +1,16 @@
 /** Long-running clock. Dispatches bulletin, upload, and scan, then starts the next copy. */
 
-import { jerusalemParts } from "../site/js/pure.js";
+import { readFileSync } from "node:fs";
+import { bulletinsEnabled, jerusalemParts } from "../site/js/pure.js";
 import { SCHEDULER_RUN_MINUTES, applySchedulerAction, schedulerTick } from "./scheduler-plan.js";
+
+function bulletinsOn() {
+  try {
+    return bulletinsEnabled(JSON.parse(readFileSync(new URL("../data/bulletins.json", import.meta.url), "utf8")));
+  } catch {
+    return false;
+  }
+}
 
 const repo = process.env.GITHUB_REPOSITORY || "shyberko/kikar-radio";
 const runId = String(process.env.GITHUB_RUN_ID || "");
@@ -153,8 +162,9 @@ async function main() {
   console.log(`חלון ריצה: ${SCHEDULER_RUN_MINUTES} דקות. אחר כך מופעל עותק חדש.`);
   while (Date.now() - started < limit) {
     const parts = jerusalemParts(new Date());
-    const plan = schedulerTick(parts, state);
+    const plan = schedulerTick(parts, state, { bulletins: bulletinsOn() });
     for (const action of plan.actions) {
+      if (action.kind === "bulletin" && !bulletinsOn()) continue;
       try {
         const how = await send(action.kind);
         state = applySchedulerAction(state, action);

@@ -24,11 +24,11 @@ export function nextHourKey(parts) {
  * Upload: once an hour from minute 5.
  * Scan: once per 15-minute slot, caught up to 5 minutes late.
  */
-export function schedulerTick(parts, state = {}) {
+export function schedulerTick(parts, state = {}, options = {}) {
   const current = hourKey(parts);
   const minute = Number(parts.minute) || 0;
   const actions = [];
-  const inBulletinWindow = minute >= BULLETIN_ARM_MINUTE || minute <= BULLETIN_POLL_UNTIL;
+  const inBulletinWindow = options.bulletins !== false && (minute >= BULLETIN_ARM_MINUTE || minute <= BULLETIN_POLL_UNTIL);
   if (inBulletinWindow) {
     const key = minute >= BULLETIN_ARM_MINUTE ? nextHourKey(parts) : current;
     if (state.bulletinKey !== key) actions.push({ kind: "bulletin", key });

@@ -1,7 +1,16 @@
-import { PLAYLISTS, MANAGED_MARKER, isProtectedName, isSweeperPlaylist } from "../../site/js/pure.js";
+import { readFileSync } from "node:fs";
+import { PLAYLISTS, MANAGED_MARKER, isProtectedName, isSweeperPlaylist, bulletinsEnabled } from "../../site/js/pure.js";
 import { createPlaylist, listPlaylists, patchPlaylist } from "./azura.js";
 import { log } from "./io.js";
 import { PipelineError } from "./errors.js";
+
+function bulletinsOn() {
+  try {
+    return bulletinsEnabled(JSON.parse(readFileSync(new URL("../../data/bulletins.json", import.meta.url), "utf8")));
+  } catch {
+    return false;
+  }
+}
 
 const CORE = {
   shows: {
@@ -111,6 +120,10 @@ export async function ensureCorePlaylists(key, system, keys) {
   }
   let changed = false;
   for (const keyName of keys) {
+    if (keyName === "bulletin" && !bulletinsOn()) {
+      log("bulletins disabled; not creating or enabling the hourly bulletin");
+      continue;
+    }
     const def = PLAYLISTS[keyName];
     const extra = CORE[keyName];
     const description = `${MANAGED_MARKER} key:${keyName}`;

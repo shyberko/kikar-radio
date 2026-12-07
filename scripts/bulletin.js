@@ -18,10 +18,12 @@ import {
   formatShortDate,
   isProtectedName,
   isSweeperPlaylist,
+  bulletinsEnabled,
   jerusalemParts,
   MANAGED_PREFIX,
   shouldRetireBulletin,
 } from "../site/js/pure.js";
+import { disableBulletins } from "./disable-bulletins.js";
 import { spawnSync } from "node:child_process";
 
 const FEED = "https://www.kikar.co.il/category/kikar-scoop-news/feed";
@@ -447,6 +449,13 @@ async function watch() {
 }
 
 const entry = async () => {
+  const config = readJson(path.join(DATA, "bulletins.json"), { enabled: false });
+  if (!bulletinsEnabled(config)) {
+    log("bulletins disabled; not uploading and not re-enabling the playlist");
+    await disableBulletins();
+    finish({ uploaded: false, failed: false, note: "bulletins disabled" });
+    return;
+  }
   if (process.env.BULLETIN_WATCH === "1") finish(await watch());
   else finish(await runOnce());
 };

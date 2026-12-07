@@ -40,6 +40,7 @@ import {
   projectSchedule,
   capDayRule,
   dayRuleFor,
+  bulletinsEnabled,
 } from "../site/js/pure.js";
 import { planGithubResponse, planGithubPermissions, planAzuraError, bulletinOffAirAt, githubSetupMessage, mergeJsonDocs, coalesceWrites } from "../site/js/policy.js";
 import { readFileSync } from "node:fs";
@@ -343,8 +344,6 @@ assert.equal(cronOk("15 */6 * * *"), true);
 assert.equal(cronOk("60 * * * *"), false);
 assert.equal(cronOk("* * *"), false);
 for (const [file, expr] of [
-  ["bulletin.yml", "50 * * * *"],
-  ["bulletin.yml", "0,5 * * * *"],
   ["upload.yml", "5 * * * *"],
   ["scan.yml", "*/15 * * * *"],
   ["scheduler.yml", "15 */6 * * *"],
@@ -353,6 +352,9 @@ for (const [file, expr] of [
   assert.equal(yml.includes(`cron: "${expr}"`), true, file);
   assert.equal(cronOk(expr), true);
 }
+const bulletinYml = readFileSync(new URL("../.github/workflows/bulletin.yml", import.meta.url), "utf8");
+assert.equal(bulletinYml.includes("schedule:"), false);
+assert.equal(bulletinYml.includes("cron:"), false);
 const clock = { year: 2026, month: 11, day: 16, hour: 18, minute: 0, second: 0 };
 let slot = {};
 const fired = [];
@@ -378,6 +380,12 @@ for (const minute of [0, 5, 10]) {
   for (const action of plan.actions) mid = applySchedulerAction(mid, action);
 }
 assert.equal(schedulerTick({ ...clock, minute: 12 }, mid).actions.length, 0);
+const bulletinOff = schedulerTick({ ...clock, minute: 0 }, {}, { bulletins: false });
+assert.equal(bulletinOff.actions.some((row) => row.kind === "bulletin"), false);
+assert.equal(bulletinOff.actions.some((row) => row.kind === "scan"), true);
+assert.equal(bulletinsEnabled({ enabled: false }), false);
+assert.equal(bulletinsEnabled({}), false);
+assert.equal(bulletinsEnabled({ enabled: true }), true);
 
 assert.equal(ROTATION_PATCH.shows.type, "once_per_x_songs");
 assert.equal(ROTATION_PATCH.shows.play_per_songs, 4);

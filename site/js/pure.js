@@ -76,6 +76,11 @@ export function defaultPlaylistKey(item, seriesMap) {
 
 export const MANAGED_PREFIX = "כיכר אוטו";
 export const MANAGED_MARKER = "managed-by:kikar-radio";
+
+/** Hourly news stays off unless this flag is explicitly true. A missing file stays off. */
+export function bulletinsEnabled(doc) {
+  return doc?.enabled === true;
+}
 export const PROTECTED_PLAYLIST = "election";
 
 export const ERROR_TEXT = {
@@ -598,8 +603,10 @@ export function projectSchedule({ now = new Date(), playlists = [], campaigns = 
   const minute = bulletinMinute(playlists);
   const start = jerusalemParts(at);
   const hour0 = jerusalemToUtc(start.year, start.month, start.day, start.hour, 0, 0);
+  const bulletinPlaylist = (playlists || []).find((row) => Number(row?.id) === 6);
+  const bulletinOn = !bulletinPlaylist || bulletinPlaylist.is_enabled !== false;
 
-  for (let i = 0; i < 25; i++) {
+  if (bulletinOn) for (let i = 0; i < 25; i++) {
     const hour = jerusalemParts(new Date(hour0.getTime() + i * 60 * 60 * 1000));
     const slot = jerusalemToUtc(hour.year, hour.month, hour.day, hour.hour, minute, 0).getTime();
     if (slot <= at.getTime() || slot > until) continue;

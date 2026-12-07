@@ -35,6 +35,7 @@ import {
   groupPlays,
   projectSchedule,
   capDayRule,
+  bulletinsEnabled,
   hePlural,
   hebrewWeekday,
   inboxRangeStart,
@@ -79,6 +80,7 @@ const state = {
   uploads: { items: {}, lastRun: null },
   runs: { runs: [] },
   bulletin: {},
+  bulletins: { enabled: false },
   control: { paused: false },
   ads: emptyAds(),
   system: { playlists: {} },
@@ -668,7 +670,14 @@ async function dispatchUpload(itemId, opts = {}) {
     }
   }
 }
+function bulletinsAreOn() {
+  return bulletinsEnabled(state.bulletins);
+}
 async function dispatchBulletin() {
+  if (!bulletinsAreOn()) {
+    toast("המבזק השעתי כבוי ולא יופעל שוב מעצמו");
+    return;
+  }
   try {
     await gh.dispatch("bulletin.yml", {});
     toast("בדיקת המבזק התחילה");
@@ -720,6 +729,7 @@ async function loadAll() {
     ["uploads", "data/status/uploads.json", { items: {}, lastRun: null }],
     ["runs", "data/status/runs.json", { runs: [] }],
     ["bulletin", "data/status/bulletin.json", {}],
+    ["bulletins", "data/bulletins.json", { enabled: false }],
     ["control", "data/bulletin-control.json", { paused: false }],
     ["ads", "data/ads.json", emptyAds()],
     ["system", "data/system.json", { playlists: {} }],
@@ -1191,6 +1201,12 @@ function renderBulletinCard() {
   const active = b.active;
   const hour = b.hour || {};
   const paused = isPaused();
+  if (!bulletinsAreOn()) {
+    return `<article class="panel stack" id="bulletin-card">
+      <h2>מבזק חדשות שעתי</h2>
+      <p>כבוי. המבזק לא עולה אוטומטית ולא יחזור לשידור מעצמו.</p>
+    </article>`;
+  }
   let stateLine = "פעיל. עולה אוטומטית כל שעה לפלייליסט ״מבזק שעתי״.";
   if (paused) stateLine = "מושהה";
   else if (b.note === "failed") stateLine = `מהדורת ${b.failure?.label || hour.label || ""} נכשלה בהעלאה`;
@@ -1423,8 +1439,8 @@ function renderRules() {
   const editing = state.ui.ruleEdit;
   const hasRules = (state.rules.rules || []).length > 0;
   return `<section class="stack"><div class="spread"><h1>כללים</h1>${hasRules ? `<button class="btn primary" type="button" data-act="rule-new">כלל חדש</button>` : ""}</div>
-    <article class="rule locked"><h2>כלל מערכת</h2><p>כשמתפרסם מבזק חדשות שעתי → העלה אוטומטית → הוסף לפלייליסט ״מבזק שעתי״ → למשך 60 דקות מהשעה העגולה. אי אפשר למחוק או לערוך את הכלל. הפלייליסט נקבע אוטומטית.</p>
-      <label class="toggle"><span>העלאה אוטומטית</span><button class="switch" type="button" role="switch" aria-pressed="${isPaused() ? "false" : "true"}" data-act="bulletin-switch"><i></i></button></label>
+    <article class="rule locked"><h2>כלל מערכת</h2>${bulletinsAreOn() ? `<p>כשמתפרסם מבזק חדשות שעתי → העלה אוטומטית → הוסף לפלייליסט ״מבזק שעתי״ → למשך 60 דקות מהשעה העגולה. אי אפשר למחוק או לערוך את הכלל. הפלייליסט נקבע אוטומטית.</p>
+      <label class="toggle"><span>העלאה אוטומטית</span><button class="switch" type="button" role="switch" aria-pressed="${isPaused() ? "false" : "true"}" data-act="bulletin-switch"><i></i></button></label>` : `<p>המבזק השעתי כבוי. הוא לא עולה אוטומטית ולא חוזר לשידור מעצמו.</p>`}
     </article>
     ${(state.rules.rules || []).length ? state.rules.rules.map(renderRule).join("") : `<div class="notice"><h2>עדיין אין כללים</h2><p>כלל מאשר פרקים חדשים מסדרה בלי שתצטרך לעשות כלום.</p><button class="btn primary" type="button" data-act="rule-new">צור כלל ראשון</button></div>`}
     ${editing ? renderRuleForm(editing) : ""}
@@ -1869,6 +1885,10 @@ function onClick(event) {
   else if (act === "rule-save") saveRule(button.dataset.enabled === "1");
   else if (act === "rule-apply-waiting") applyRuleWaiting();
   else if (act === "bulletin-switch") {
+    if (!bulletinsAreOn()) {
+      toast("המבזק השעתי כבוי ולא יופעל שוב מעצמו");
+      return;
+    }
     if (isPaused()) resumeBulletin();
     else state.ui.pauseChooser = !state.ui.pauseChooser;
   } else if (act === "pause-for") pauseBulletin(button.dataset.mode);
@@ -2135,6 +2155,10 @@ function disconnect() {
 
 async function togglePlaylist(id, force) {
   const pl = state.playlists.find((row) => String(row.id) === String(id));
+  if (Number(id) === 6 && pl?.is_enabled === false && !bulletinsAreOn()) {
+    toast("המבזק השעתי כבוי ולא יופעל שוב מעצמו");
+    return;
+  }
   if (!pl || !radio.canTouch(pl, knownIds())) {
     toast("הפלייליסט לא מנוהל על ידי המערכת");
     return;
@@ -2243,6 +2267,10 @@ function pauseBulletin(mode) {
   persistControl();
 }
 function resumeBulletin() {
+  if (!bulletinsAreOn()) {
+    toast("המבזק השעתי כבוי ולא יופעל שוב מעצמו");
+    return;
+  }
   state.control = { ...state.control, paused: false, pauseUntil: null, pauseMode: null, removeCurrent: false };
   state.ui.pauseChooser = false;
   persistControl();

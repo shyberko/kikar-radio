@@ -1,5 +1,5 @@
 /**
- * Turn the hourly bulletin off. Partial playlist updates only.
+ * Turn the hourly bulletin off. Partial playlist updates only. Safe to run again.
  * Playlists 1, 2, 3 and 5 are never written. Files stay on the server.
  * Does not print the API key.
  */

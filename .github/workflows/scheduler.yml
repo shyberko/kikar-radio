@@ -26,6 +26,7 @@ jobs:
         with:
           node-version: "22"
       - name: לוח זמנים
+        # Bulletin dispatch is skipped while data/bulletins.json has enabled: false.
         env:
           GITHUB_TOKEN: ${{ github.token }}
           SCHEDULER_PAT: ${{ secrets.SCHEDULER_PAT }}
