@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T12:15:31.385Z",
+  "updatedAt": "2026-12-07T12:30:31.706Z",
   "items": [
     {
       "id": "3235bb2c6494",
@@ -16,6 +16,21 @@
       "mediaUrl": "https://stream.kikar.co.il/6c87ff0a-144a-45fc-9047-1f7911b3d6c9/play_480p.mp4",
       "durationSec": 499,
       "durationIso": "PT8M19S"
+    },
+    {
+      "id": "ff38c747c89c",
+      "feed": "music",
+      "title": "מדליקים את חנוכה: שרוליק לדרמן ומיילך הגר בקליפ חדש ותוסס לכבוד החג",
+      "link": "https://www.kikar.co.il/music/lederman-herz-hanukkah-clip-ki-leolam-chasdo",
+      "guid": "https://www.kikar.co.il/music/lederman-herz-hanukkah-clip-ki-leolam-chasdo",
+      "pubDate": "2026-12-06T17:36:47.000Z",
+      "description": "שרוליק לדרמן ומיילך הגר מתכנסים לקליפ חגיגי על מילות ההלל • העיבוד וההפקה המוזיקלית בידי הגר עצמו | סנונית נוספת לקראת פרויקטים חדשים (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/06/58f0ff90-f19b-11f1-8eb3-a51860060cb5__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/0453bc52-fbb5-4654-b2a5-21309def90a9/play_480p.mp4",
+      "durationSec": 202,
+      "durationIso": "PT3M22S"
     },
     {
       "id": "37b4d7a05fa4",
