@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:45:22.557Z",
+  "updatedAt": "2026-12-07T17:00:24.268Z",
   "items": [
+    {
+      "id": "d8bb3e2fa182",
+      "feed": "vod",
+      "title": "תה שהופך שומן לכוח? סרגובסקי ומנס חייגו לבדוק את המודעה בשידור חי",
+      "link": "https://www.kikar.co.il/davar-rishon/dvar-rishon-daily-show",
+      "guid": "https://www.kikar.co.il/davar-rishon/dvar-rishon-daily-show",
+      "pubDate": "2026-12-07T16:45:22.000Z",
+      "description": "היום בתוכנית: אמבטיית קרח בגשם, צעקות בפקק ותחרות נושאת פרסים | הבדיקה בדיקה שאין כזה פרופסור בהדסה וכך הבינו שמדובר במוצר שקר | מה החרדים מקבלים ומה הם משלמים, בממשלת איזנקוט | הנוסע שזעק באוטובוס הצית ויכוח פיצוצים | וגם נס חנוכה: תינוקת שנולדה במשקל של פחות משקית סוכר משתחררת הביתה (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/07/c67c0230-f24f-11f1-936d-a3eed3b920ed__h768_w1376.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/0a3a6289-d266-404b-b413-a10ab75fe78e/play_480p.mp4",
+      "durationSec": 2041,
+      "durationIso": "PT34M1S"
+    },
     {
       "id": "5655d8990132",
       "feed": "music",
