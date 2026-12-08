@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:45:32.479Z",
+  "updatedAt": "2026-12-08T11:00:25.974Z",
   "items": [
     {
       "id": "713d26d622e2",
@@ -33,6 +33,21 @@
       "durationIso": "PT6M6S"
     },
     {
+      "id": "72897b3893f8",
+      "feed": "music",
+      "title": "ניגון ברסלבי עתיק מתעורר לחיים: נותי פוקס ולהקת יבאביי ב'מעוז צור' מחודש לחנוכה",
+      "link": "https://www.kikar.co.il/music/noti-fox-yevavai-maoz-tzur-breslov",
+      "guid": "https://www.kikar.co.il/music/noti-fox-yevavai-maoz-tzur-breslov",
+      "pubDate": "2026-12-07T16:54:27.000Z",
+      "description": "הזמר ולהקת יבאביי מגישים גרסה מושקעת לפיוט החנוכה האהוב • ניגון ברסלבי עתיק בהפקת אלי פרוכטר | צפו בקליפ החדש (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/07/33d041d0-f25e-11f1-9ad7-cb4e0c41ba59__h1024_w576.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/6f2d1142-18e0-4db1-8323-07ac67a41d16/play_480p.mp4",
+      "durationSec": 90,
+      "durationIso": "PT1M30S"
+    },
+    {
       "id": "d8bb3e2fa182",
       "feed": "vod",
       "title": "תה שהופך שומן לכוח? סרגובסקי ומנס חייגו לבדוק את המודעה בשידור חי",
@@ -48,6 +63,21 @@
       "durationIso": "PT34M1S"
     },
     {
+      "id": "b5df104668ec",
+      "feed": "music",
+      "title": "ארבע שנים חיכה לרגע הזה: שימי וייס משחרר את \"חדש בקרבי\"",
+      "link": "https://www.kikar.co.il/music/shimi-weiss-chadash-bekirbi-single",
+      "guid": "https://www.kikar.co.il/music/shimi-weiss-chadash-bekirbi-single",
+      "pubDate": "2026-12-07T16:45:15.000Z",
+      "description": "שימי וייס משיק סינגל קליפ חדש בשם \"חדש בקרבי\" • הסקיצה שנולדה לפני ארבע שנים באולפן עם אבי שפרונג יוצאת סוף סוף לאור | הצצה לקליפ ולסיפור שמאחוריו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/07/4ab08a00-f25d-11f1-9ad7-cb4e0c41ba59__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/3cd8b54c-d8e3-4345-aa9f-199bb1d553a5/play_480p.mp4",
+      "durationSec": 202,
+      "durationIso": "PT3M22S"
+    },
+    {
       "id": "5655d8990132",
       "feed": "music",
       "title": "נדיר ונשכח: לייזר ברוק מחיה לחן 'מעוז צור' בן כמעט 100 שנה של החזן פינצ'יק",
@@ -61,6 +91,21 @@
       "mediaUrl": "https://stream.kikar.co.il/30323311-38ae-4c3f-a639-838a85b7b39a/play_480p.mp4",
       "durationSec": 363,
       "durationIso": "PT6M3S"
+    },
+    {
+      "id": "659c21266fa8",
+      "feed": "music",
+      "title": "הקומזיצער איצ'ה גרובייס בגרסה עברית מרגשת לשיר הנצחי: 'יש בורא לעולם'",
+      "link": "https://www.kikar.co.il/music/itche-grubais-yesh-bore-laolam",
+      "guid": "https://www.kikar.co.il/music/itche-grubais-yesh-bore-laolam",
+      "pubDate": "2026-12-07T15:14:06.000Z",
+      "description": "הקומזיצער איצ'ה גרובייס יוצא בסינגל חדש ומרגש • יונתן בלוי בעיבוד ובהפקה המוזיקלית | צפו בקליפ המלא (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/07/957a4600-f250-11f1-9ad7-cb4e0c41ba59__h720_w1280.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/a57b5423-9445-4717-a530-c7c4228ef498/play_480p.mp4",
+      "durationSec": 113,
+      "durationIso": "PT1M53S"
     },
     {
       "id": "a4049c748502",
