@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:15:29.265Z",
+  "updatedAt": "2026-12-08T12:30:32.358Z",
   "items": [
     {
       "id": "9c7bb6af4f91",
@@ -16,6 +16,36 @@
       "mediaUrl": "https://stream.kikar.co.il/a8e4e1b3-f160-440c-b503-548670b2ac12/play_480p.mp4",
       "durationSec": 655,
       "durationIso": "PT10M55S"
+    },
+    {
+      "id": "47e8e755cec5",
+      "feed": "music",
+      "title": "אחרי \"תמיד\": ישעי לברון חוזר עם קליפ שני לקראת חנוכה",
+      "link": "https://www.kikar.co.il/music/lebron-hershkowitz-chanukah-renanu-clip",
+      "guid": "https://www.kikar.co.il/music/lebron-hershkowitz-chanukah-renanu-clip",
+      "pubDate": "2026-12-07T21:05:27.000Z",
+      "description": "ניגון עתיק מחסידות מעליץ ששר גם בחצר בעלז • ישעי לברון, מנדי הרשקוביץ ומקהלת שירה בביצוע חדש לחנוכה | צפו בקליפ המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/07/aed9d350-f281-11f1-936d-a3eed3b920ed__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/670f1697-2411-4533-aaa1-01e4e989ac3f/play_480p.mp4",
+      "durationSec": 588,
+      "durationIso": "PT9M48S"
+    },
+    {
+      "id": "9910c6a0584f",
+      "feed": "music",
+      "title": "קליפ חדש מהמופע לזכר מיכאל שניצלער: וייסמאנדל שר את \"בני מצא אותי\"",
+      "link": "https://www.kikar.co.il/music/moshe-david-weissmandl-mein-kind-tref-mich",
+      "guid": "https://www.kikar.co.il/music/moshe-david-weissmandl-mein-kind-tref-mich",
+      "pubDate": "2026-12-07T18:46:22.000Z",
+      "description": "משה דוד וייסמאנדל מבצע מחדש את יצירת המופת של ר' מיכאל שניצלער ז\"ל • לחנו של פינקי וובר עם מקהלת קאפלה ותזמורתו של יענקי לנדאו | צפו בקליפ (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/07/42b8aec0-f26e-11f1-9ad7-cb4e0c41ba59__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/9772c257-58c5-4222-a4bc-dcfe3b9865a5/play_480p.mp4",
+      "durationSec": 557,
+      "durationIso": "PT9M17S"
     },
     {
       "id": "713d26d622e2",
