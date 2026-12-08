@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:45:34.123Z",
+  "updatedAt": "2026-12-08T17:48:24.734Z",
   "items": [
+    {
+      "id": "dd1fffe617d8",
+      "feed": "vod",
+      "title": "\"אין סופגניות אל תבנו על זה\": שרפר סוגר חשבון עם \"המתנשאים\" של חנוכה",
+      "link": "https://www.kikar.co.il/davar-rishon/shrifer-slams-hanukkah-donut-snobs",
+      "guid": "https://www.kikar.co.il/davar-rishon/shrifer-slams-hanukkah-donut-snobs",
+      "pubDate": "2026-12-08T17:44:42.000Z",
+      "description": "בין חולצה שמזהירה מפני סופגניות, שמונה ימים של \"חדוות החג\" וקלוריות מיותרות, לבין תיקונים חדים בעברית תקינה: אריאל שרפר מדבר עם משה מנס על בריאות, שמחת חג, ולמה \"לצומת הבאה\" זה בכלל לא \"בצומת הבאה\" (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/03/38446a40-ef3c-11f1-8eb3-a51860060cb5__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/6030b5d8-9d95-4e6c-8eb4-1100abc7f5a3/play_480p.mp4",
+      "durationSec": 377,
+      "durationIso": "PT6M17S"
+    },
+    {
+      "id": "f5cbaa833736",
+      "feed": "vod",
+      "title": "ב\"דגל\" דוהרים לממשלת שמאל | הצעצועים של ילדי החות'ים בתימן",
+      "link": "https://www.kikar.co.il/ayom-bakikar/degel-hatorah-coalition-crisis",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/degel-hatorah-coalition-crisis",
+      "pubDate": "2026-12-08T17:44:06.000Z",
+      "description": "הדרמה בצמרת 'דגל התורה' – ראש הישיבה הגרמ\"ה הירש משך את ידיו מההכרעה והגר\"ד לנדו הורה להתקדם במשא ומתן | מרתון הדיונים בין ח\"כ יעקב אשר לגדי איזנקוט לקראת חתימה הלילה, חלוקת התפקידים המסתמנת לבכירי יהדות התורה, הקריאה הצפויה של גדולי ישראל על דיחוי \"תורתו אומנותו\" וההכרעה הצפויה של ש\"ס נגד הצטרפות לממשלה | וגם: לוחמי מג\"ב איתרו בבילעין אופנוע גנוב בשווי 290 אלף שקלים, החרמון שנצבע בלבן, התחזית למח",
+      "poster": "https://i.kikar.co.il/2026/12/08/da3435b0-f31a-11f1-aec5-d31f7fbcf414__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/d3f76de0-edc1-45a6-80a7-44838648a18a/play_480p.mp4",
+      "durationSec": 226,
+      "durationIso": "PT3M46S"
+    },
     {
       "id": "a449ebe7cd47",
       "feed": "vod",

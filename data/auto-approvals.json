@@ -900,6 +900,24 @@
       "windowEnd": "2026-12-11T21:59:59.000Z",
       "replacePrevious": false,
       "approvedAt": "2026-12-08T16:45:28.659Z"
+    },
+    "dd1fffe617d8": {
+      "ruleId": "auto-davar-rishon",
+      "playlistKey": "shows",
+      "window": "day",
+      "windowStart": "2026-12-08T17:48:24.737Z",
+      "windowEnd": "2026-12-08T21:59:59.000Z",
+      "replacePrevious": true,
+      "approvedAt": "2026-12-08T17:48:24.737Z"
+    },
+    "f5cbaa833736": {
+      "ruleId": "auto-ayom-bakikar",
+      "playlistKey": "shows",
+      "window": "day",
+      "windowStart": "2026-12-08T17:48:24.737Z",
+      "windowEnd": "2026-12-08T21:59:59.000Z",
+      "replacePrevious": true,
+      "approvedAt": "2026-12-08T17:48:24.737Z"
     }
   }
 }
