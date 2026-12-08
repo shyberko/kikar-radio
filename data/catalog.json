@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:15:40.984Z",
+  "updatedAt": "2026-12-08T23:30:33.909Z",
   "items": [
+    {
+      "id": "6050b807e492",
+      "feed": "vod",
+      "title": "\"אי אפשר לתקוף באיראן לבד\" | ולמה איזנקוט מסוגל לקיים מה שנתניהו לא",
+      "link": "https://www.kikar.co.il/news-interviews/ram-aminach",
+      "guid": "https://www.kikar.co.il/news-interviews/ram-aminach",
+      "pubDate": "2026-12-08T19:52:01.000Z",
+      "description": "תא\"ל (מיל') רו\"ח ראם עמינח – לשעבר היועץ הכספי לרמטכ\"ל וראש אגף התקציבים במשרד הביטחון – בריאיון מקיף המחולק לשני חלקים: בחלק הראשון הוא מנתח את האור הירוק של הרב לנדו ליעקב אשר ומסביר למה איזנקוט עשוי לקבל מבג\"ץ את הקרדיט שנתניהו לא קיבל; ובחלק השני הוא מפרק את הבטחת \"רשת הביטחון\" של ישראל כץ וקובע כי ישראל לא יכולה לתקוף באיראן לבדה – וכי הסכנה האמיתית היא הסרת הסנקציות והאובססיה לירושלים | צפו ",
+      "poster": "https://i.kikar.co.il/2026/12/08/0ecfc1a0-f2f2-11f1-aec5-d31f7fbcf414__h1080_w1920.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/b198b877-1ab2-49d7-a60e-59dff545beca/play_480p.mp4",
+      "durationSec": 666,
+      "durationIso": "PT11M6S"
+    },
     {
       "id": "dd1fffe617d8",
       "feed": "vod",
