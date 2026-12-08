@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:00:27.617Z",
+  "updatedAt": "2026-12-08T15:15:27.669Z",
   "items": [
+    {
+      "id": "a449ebe7cd47",
+      "feed": "vod",
+      "title": "שמונה חנוכיות בשדה התעופה, בלי חשמל ומים וללא אנטישמיות | חנוכה בניגריה",
+      "link": "https://www.kikar.co.il/news-interviews/nigeria",
+      "guid": "https://www.kikar.co.il/news-interviews/nigeria",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "description": "הרב הראשי ללאגוס ושליח חב\"ד בניגריה, הרב מנדי שטרנבוך, חושף בריאיון מיוחד את מציאות החיים המורכבת באפריקה | איך מתנהלים מול הפסקות חשמל ומים לצד יחס חם ונטול אנטישמיות, כיצד נערכו להפצת 500 חנוכיות בדרום ניגריה והצבה של שמונה חנוכיות בשדה התעופה הבינלאומי, ואיזו שיעור שמחה ואופטימיות מעניקה האוכלוסייה המקומית? • צפו בריאיון (אולפן כיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/07/c02a9f40-f245-11f1-9ad7-cb4e0c41ba59__h1080_w1918.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/a1d1b51d-764a-4faf-8bed-29b1e046a49d/play_480p.mp4",
+      "durationSec": 668,
+      "durationIso": "PT11M8S"
+    },
     {
       "id": "5f3cdf9a1cf0",
       "feed": "vod",
