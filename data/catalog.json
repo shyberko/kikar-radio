@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:30:30.792Z",
+  "updatedAt": "2026-12-08T16:45:28.654Z",
   "items": [
     {
       "id": "a449ebe7cd47",
@@ -31,6 +31,21 @@
       "mediaUrl": "https://stream.kikar.co.il/5d413530-31c8-4a89-920e-dee4bcc60280/play_480p.mp4",
       "durationSec": 2518,
       "durationIso": "PT41M58S"
+    },
+    {
+      "id": "01f6cece2e7b",
+      "feed": "music",
+      "title": "מאיר חג'בי בסינגל חדש ומרגש בתימנית: \"חיא וקוא\" – שיר תפילה שמחבר לבורא עולם",
+      "link": "https://www.kikar.co.il/music/meir-chagbi-chai-vekayam-yemenite-single",
+      "guid": "https://www.kikar.co.il/music/meir-chagbi-chai-vekayam-yemenite-single",
+      "pubDate": "2026-12-08T13:55:59.000Z",
+      "description": "הזמר ויוצר מאיר חג'בי משחרר סינגל חדש בשפה התימנית • שיר תפילה המשלב מסורת עתיקה בעיבוד עדכני | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/08/dd0637e0-f30e-11f1-9ad7-cb4e0c41ba59__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/f589e329-169b-41ef-a0e0-6a8723bb5ecc/play_480p.mp4",
+      "durationSec": 193,
+      "durationIso": "PT3M13S"
     },
     {
       "id": "9c7bb6af4f91",
