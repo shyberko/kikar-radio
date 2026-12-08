@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:45:25.614Z",
+  "updatedAt": "2026-12-08T14:00:27.394Z",
   "items": [
+    {
+      "id": "5f3cdf9a1cf0",
+      "feed": "vod",
+      "title": "איש הנדל\"ן מזהיר: \"מאות מחזירים דירות, הקבלנים בקריסה\" | האם צריך מחיצה במסיבה המשפחתית?",
+      "link": "https://www.kikar.co.il/davar-rishon/davar-rishon-2",
+      "guid": "https://www.kikar.co.il/davar-rishon/davar-rishon-2",
+      "pubDate": "2026-12-08T13:58:07.000Z",
+      "description": "התרסקות מחירי הדירות והטלטלה בשוק הנדל\"ן שנגרמה גם בגלל מבצעי ה-20/80 | מחיצה בשולחן חנוכה המשפחתי? צניעות או קיצוניות | \"הקבלנים בקריסה, מס הרכישה מטורף והמדינה חונקת\" | משה מנס ושוקי סלומון בתוכנית שעוסקת בכל מה שבוער במגזר | צפו בתוכנית המלאה והמרתקת (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/08/00dbaa80-f308-11f1-aec5-d31f7fbcf414__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/5d413530-31c8-4a89-920e-dee4bcc60280/play_480p.mp4",
+      "durationSec": 2518,
+      "durationIso": "PT41M58S"
+    },
     {
       "id": "9c7bb6af4f91",
       "feed": "vod",
