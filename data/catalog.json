@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:15:26.028Z",
+  "updatedAt": "2026-12-08T11:30:28.757Z",
   "items": [
+    {
+      "id": "9c7bb6af4f91",
+      "feed": "vod",
+      "title": "הסכר נפרץ: יהדות התורה בדרך לממשלת שמאל – ו\"גט הכריתות\" מגוש הימין | פרשן 'כיכר' עושה סדר",
+      "link": "https://www.kikar.co.il/news-interviews/yishai-0812",
+      "guid": "https://www.kikar.co.il/news-interviews/yishai-0812",
+      "pubDate": "2026-12-08T11:24:50.000Z",
+      "description": "אחרי ימים של התלבטויות, לחצים וחששות כבדים בהנהגה הרוחנית: החליט ראש הישיבה הגר\"ד לנדו להורות לח\"כ יעקב אשר להתקדם במו\"מ | במקביל, מאמר מערכת חריף ב'יתד נאמן' מסמן פרידה פומבית מגוש הימין, בעוד ביהדות התורה נותרו סימני שאלה סביב חוק הגיוס, תקציבי החינוך, הסטטוס-קוו ועמדת ח\"כ פרוש | צפו בפרשנות המלאה על הדרמה הפוליטית (חדשות בארץ)",
+      "poster": "https://i.kikar.co.il/2026/12/08/eaad4f30-f2f2-11f1-aec5-d31f7fbcf414__h756_w1344.webp",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/a8e4e1b3-f160-440c-b503-548670b2ac12/play_480p.mp4",
+      "durationSec": 655,
+      "durationIso": "PT10M55S"
+    },
     {
       "id": "713d26d622e2",
       "feed": "vod",
