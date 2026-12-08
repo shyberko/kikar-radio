@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:49:25.272Z",
+  "updatedAt": "2026-12-08T18:06:18.154Z",
   "lastRun": {
-    "startedAt": "2026-12-08T17:49:15.145Z",
-    "finishedAt": "2026-12-08T17:49:25.272Z",
+    "startedAt": "2026-12-08T18:05:40.170Z",
+    "finishedAt": "2026-12-08T18:06:18.154Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 25,
     "itemId": null,
-    "runId": "48122637568",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48122637568"
+    "runId": "48125991428",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48125991428"
   },
   "items": {
     "bd340631d488": {
@@ -2505,7 +2505,7 @@
       "removedAt": null
     },
     "5f3cdf9a1cf0": {
-      "state": "active",
+      "state": "replaced",
       "attempts": 1,
       "azuraFileId": 244,
       "azuraPath": "kikar-auto/vod/5f3cdf9a1cf0.mp3",
@@ -2519,7 +2519,7 @@
       "windowEnd": "2026-12-08T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-08T18:06:06.389Z"
     },
     "01f6cece2e7b": {
       "state": "active",
@@ -2534,6 +2534,40 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "dd1fffe617d8": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 246,
+      "azuraPath": "kikar-auto/vod/dd1fffe617d8.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-08T18:06:05.991Z",
+      "durationSec": 377,
+      "title": "\"אין סופגניות אל תבנו על זה\": שרפר סוגר חשבון עם \"המתנשאים\" של חנוכה",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-08T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "f5cbaa833736": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 247,
+      "azuraPath": "kikar-auto/vod/f5cbaa833736.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-08T18:06:17.922Z",
+      "durationSec": 225,
+      "title": "ב\"דגל\" דוהרים לממשלת שמאל | הצעצועים של ילדי החות'ים בתימן",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-08T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
