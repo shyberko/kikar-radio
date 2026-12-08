@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:05:59.332Z",
+  "updatedAt": "2026-12-08T14:07:51.784Z",
   "lastRun": {
-    "startedAt": "2026-12-08T13:05:49.975Z",
-    "finishedAt": "2026-12-08T13:05:59.332Z",
+    "startedAt": "2026-12-08T14:06:16.807Z",
+    "finishedAt": "2026-12-08T14:07:51.784Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 23,
     "itemId": null,
-    "runId": "48066360007",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48066360007"
+    "runId": "48077264522",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48077264522"
   },
   "items": {
     "bd340631d488": {
@@ -2500,6 +2500,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "5f3cdf9a1cf0": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 244,
+      "azuraPath": "kikar-auto/vod/5f3cdf9a1cf0.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-08T14:07:51.592Z",
+      "durationSec": 2518,
+      "title": "איש הנדל\"ן מזהיר: \"מאות מחזירים דירות, הקבלנים בקריסה\" | האם צריך מחיצה במסיבה המשפחתית?",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-08T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
