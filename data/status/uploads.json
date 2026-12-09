@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:07:00.388Z",
+  "updatedAt": "2026-12-09T14:07:18.882Z",
   "lastRun": {
-    "startedAt": "2026-12-09T13:05:54.100Z",
-    "finishedAt": "2026-12-09T13:07:00.388Z",
+    "startedAt": "2026-12-09T14:05:36.629Z",
+    "finishedAt": "2026-12-09T14:07:18.882Z",
     "ok": true,
-    "uploaded": 3,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
-    "reassigned": 26,
+    "reassigned": 29,
     "itemId": null,
-    "runId": "48308458692",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48308458692"
+    "runId": "48319603460",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48319603460"
   },
   "items": {
     "bd340631d488": {
@@ -2653,6 +2653,40 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "b90a78f796a0": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 253,
+      "azuraPath": "kikar-auto/music/b90a78f796a0.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-09T14:06:08.649Z",
+      "durationSec": 635,
+      "title": "נפתלי וייסמנדל חושף קליפ בכורה מפתיע ימים לפני המופע הגדול בבנייני האומה",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "3384e762bb44": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 254,
+      "azuraPath": "kikar-auto/vod/3384e762bb44.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-09T14:07:18.634Z",
+      "durationSec": 1710,
+      "title": "הצביעות של השמאל נחשפה דרך... הגר\"ד לנדו - ונתון מטלטל על הפשיעה | צפו",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-09T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
