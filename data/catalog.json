@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:02:43.584Z",
+  "updatedAt": "2026-12-09T15:15:29.278Z",
   "items": [
+    {
+      "id": "6a4aba75296b",
+      "feed": "vod",
+      "title": "יהדות התורה חתמה עם איזנקוט | והאיש הכי קיצוני במדינה מגיע לכיכר השבת",
+      "link": "https://www.kikar.co.il/ayom-bakikar/today-in-the-square",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/today-in-the-square",
+      "pubDate": "2026-12-09T15:11:32.000Z",
+      "description": "יהדות התורה חתמה על ההסכם הקואליציוני עם מפלגת “ישר” בראשות גדי איזנקוט בהוראת גדולי ישראל | יו”ר הכנסת מתן כהנא זימן את המליאה להשבעה מחר ב-14:00, יעקב אשר צפוי לשר הפנים, ש”ס טרם הצטרפה | וגם: ביטול חוק הוועדה לבחירת שופטים, יום השבתה באיראן, פגיעת חות’ים בריאד, שלג בחרמון והפודקאסט עם אמיר חצרוני – האיש הכי קיצוני במדינה • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/09/d927d610-f3db-11f1-9ad7-cb4e0c41ba59__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/6734c0b3-f8dc-4068-9fa1-935ab9a97712/play_480p.mp4",
+      "durationSec": 241,
+      "durationIso": "PT4M1S"
+    },
     {
       "id": "11d8491e7f53",
       "feed": "vod",
