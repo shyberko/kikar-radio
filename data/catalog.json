@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:00:37.449Z",
+  "updatedAt": "2026-12-09T13:15:17.276Z",
   "items": [
     {
       "id": "ccf6cbcc36d7",
@@ -2926,81 +2926,6 @@
       "mediaUrl": "https://stream.kikar.co.il/d2173c29-d07b-4fe6-96e8-855f5056cb18/play_480p.mp4",
       "durationSec": 1636,
       "durationIso": "PT27M16S"
-    },
-    {
-      "id": "1ae0660df42f",
-      "feed": "music",
-      "title": "מוישי באדנסקי בפרק שלישי מרטיט: 'הנני' - פרשה זינג חוזר בעוצמה",
-      "link": "https://www.kikar.co.il/music/moishy-badansky-hineni-parsha-zing-episode-3",
-      "guid": "https://www.kikar.co.il/music/moishy-badansky-hineni-parsha-zing-episode-3",
-      "pubDate": "2026-10-25T13:12:27.000Z",
-      "description": "הזמר משיק פרק חדש בפרויקט המוזיקלי המיוחד • לחן של פינקי וועבער בביצוע סוחף | 'מנגיש את פרשת השבוע בצורה מוזיקלית עמוקה' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/10/25/83824620-d075-11f1-8368-85bdcdc8059d__h2790_w4961.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/72ded986-abcc-4eb8-ae8c-2effc813c7fc/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "2273e6bb5f89",
-      "feed": "music",
-      "title": "מיכאל שניצלר ז\"ל חזר לבמה: הופיע בהולוגרמה בביצוע מטלטל של 'מאמע'",
-      "link": "https://www.kikar.co.il/music/michael-schnitzler-hologram-mame-rachel-tomb",
-      "guid": "https://www.kikar.co.il/music/michael-schnitzler-hologram-mame-rachel-tomb",
-      "pubDate": "2026-10-25T13:08:53.000Z",
-      "description": "באירוע מיוחד סמוך לקבר רחל אמנו • מוטי ויזל ומקהלת 'מלכות' ביצעו את השיר | דמותו של ר' מיכאל הופיעה בהולוגרמה עם קטעי AI (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/10/25/0f698280-d075-11f1-98b9-73b90ea12c20__h1440_w2560.jpeg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/e3d0d103-74d1-4842-9153-93ea4033878d/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "12c2897e6293",
-      "feed": "music",
-      "title": "הציצית שהציל את הילד: ישראל גולדרייך בסינגל מרגש שנולד בחדר ניתוח",
-      "link": "https://www.kikar.co.il/music/yisrael-goldreich-knesher-new-single",
-      "guid": "https://www.kikar.co.il/music/yisrael-goldreich-knesher-new-single",
-      "pubDate": "2026-10-25T13:06:02.000Z",
-      "description": "בגיל 7.5 סירב להסיר את הציצית לפני ניתוח חירום • השיר שליווה את ההחלמה הפך לסינגל מושקע | 'השם אחד - הכול לטובה' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/10/25/9d7c9f90-d074-11f1-8368-85bdcdc8059d__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/2f95e15c-0401-4009-b117-a34001f31178/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "f69914faa51e",
-      "feed": "music",
-      "title": "חיים הורוויץ ויצחק האניג בדואט שישבור לכם את הלב: 'מאמא בעהט'",
-      "link": "https://www.kikar.co.il/music/chaim-horowitz-yitzchak-honig-mama-beht-rachel-sin",
-      "guid": "https://www.kikar.co.il/music/chaim-horowitz-yitzchak-honig-mama-beht-rachel-sin",
-      "pubDate": "2026-10-25T13:04:32.000Z",
-      "description": "הזמר משיק שיר חדש לכבוד י\"א בחשוון • יצחק האניג הלחין והפיק | 'מאמא רחל, התפללי עבורנו' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/10/25/77ec61c0-d074-11f1-98b9-73b90ea12c20__h3375_w6000.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/78123f98-ead6-4ba0-90de-0772293fbe35/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "49988bca945a",
-      "feed": "music",
-      "title": "זאנוויל, וייסמנדל ומלכות במחרוזת שתשבור לכם את הלב: 'רחל Live'",
-      "link": "https://www.kikar.co.il/music/zanvil-weismandel-malchut-rachel-medley-live",
-      "guid": "https://www.kikar.co.il/music/zanvil-weismandel-malchut-rachel-medley-live",
-      "pubDate": "2026-10-25T13:03:33.000Z",
-      "description": "במעמד 'ריתחא דאורייתא' בבית שמש בראשות מרן הגר\"ד לנדו • גדולי הזמר ומקהלת 'מלכות' במחרוזת מיוחדת | לקראת יום ההילולא (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/10/25/4f523f50-d074-11f1-8368-85bdcdc8059d__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/37bb5734-81b6-4583-b67a-dd5cfc895fc4/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
