@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:00:27.733Z",
+  "updatedAt": "2026-12-09T12:15:31.495Z",
   "items": [
+    {
+      "id": "ccf6cbcc36d7",
+      "feed": "music",
+      "title": "שיעה פרידמן חושף מחרוזת חנוכה לייב מחתונה יוקרתית - צפו בביצוע",
+      "link": "https://www.kikar.co.il/music/shiya-friedman-chanukah-medley-live",
+      "guid": "https://www.kikar.co.il/music/shiya-friedman-chanukah-medley-live",
+      "pubDate": "2026-12-09T11:27:20.000Z",
+      "description": "הקלידן והמעבד השיק מחרוזת חנוכה שהוקלטה לייב בחתונה • מקהלת מלכות ומוטי ויזל הצטרפו לתזמורת | צפו בביצוע המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/09/42631cc0-f3c3-11f1-9ad7-cb4e0c41ba59__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/1473dc87-b403-42ff-ae94-7297954b0fce/play_480p.mp4",
+      "durationSec": 823,
+      "durationIso": "PT13M43S"
+    },
+    {
+      "id": "632de4975fea",
+      "feed": "music",
+      "title": "התבקש ללגלג על \"שמע ישראל\" - ובמקום זה שינה את חייו",
+      "link": "https://www.kikar.co.il/music/mendy-goldberg-niggun-poltava-mendis-haaretz",
+      "guid": "https://www.kikar.co.il/music/mendy-goldberg-niggun-poltava-mendis-haaretz",
+      "pubDate": "2026-12-09T10:27:00.000Z",
+      "description": "מנדי גולדברג משחרר ביצוע מרגש לניגון פולטובה מתוך אלבומו החדש • הניגון נולד מסיפורו של 'העילוי מפולטובה' שחזר בתשובה על במת תיאטרון | הקשיבו לביצוע המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/09/3f9a75f0-f3ba-11f1-9ad7-cb4e0c41ba59__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/3966a76c-d384-4291-8a49-cfd8f7db95a9/play_480p.mp4",
+      "durationSec": 170,
+      "durationIso": "PT2M50S"
+    },
     {
       "id": "f54402ff9afc",
       "feed": "vod",
@@ -16,6 +46,21 @@
       "mediaUrl": "https://stream.kikar.co.il/ebfa41a2-6e71-4385-a408-42ef3b835d56/play_480p.mp4",
       "durationSec": 689,
       "durationIso": "PT11M29S"
+    },
+    {
+      "id": "a23ba748c641",
+      "feed": "music",
+      "title": "חיים פרוינד חוזר עם סינגל חדש ומפתיע: שלוש שפות באותו שיר",
+      "link": "https://www.kikar.co.il/music/chaim-freund-bren-lichtelech-chanukah-single",
+      "guid": "https://www.kikar.co.il/music/chaim-freund-bren-lichtelech-chanukah-single",
+      "pubDate": "2026-12-08T22:10:34.000Z",
+      "description": "הזמר חיים פרוינד יוצא בסינגל חנוכה חדש בשלוש שפות • קטע חזנות מרגש עם יותם סגל | קליפ אנימציה חם מאת לביא קליין (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/08/f66a41f0-f353-11f1-aec5-d31f7fbcf414__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/f8ade80f-e37f-4b3d-8066-520d96c10335/play_480p.mp4",
+      "durationSec": 272,
+      "durationIso": "PT4M32S"
     },
     {
       "id": "417e7c75df06",
