@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:45:19.572Z",
+  "updatedAt": "2026-12-09T14:00:21.145Z",
   "items": [
+    {
+      "id": "7fb1b953c746",
+      "feed": "vod",
+      "title": "אור החנוכה על סיפון אונייה באנטארקטיקה | כך נראית השליחות בברילוצ'ה",
+      "link": "https://www.kikar.co.il/news-interviews/argentina",
+      "guid": "https://www.kikar.co.il/news-interviews/argentina",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "description": "איך נראה חנוכה בנקודה היהודית הדרומית ביותר ביבשת במרחק של כמעט 20 שעות טיסה מישראל, ומה קורה כשאב מישראל מבקש עזרה למרחק של אלפי קילומטרים? • בראיון מיוחד ליוסי סרגובסקי, מספר שליח חב\"ד בברילוצ'ה, הרב בועז קליין, על הליווי של עשרות אלפי חיילים משוחררים, החיים בשליחות הרחק מהבית והחנוכייה שהגיעה עד לאנטארקטיקה • צפו (אולפן כיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/07/b02d15d0-f256-11f1-936d-a3eed3b920ed__h768_w1376.webp",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/9771f29c-c3fd-4d50-b1bf-18af29102443/play_480p.mp4",
+      "durationSec": 571,
+      "durationIso": "PT9M31S"
+    },
+    {
+      "id": "3384e762bb44",
+      "feed": "vod",
+      "title": "הצביעות של השמאל נחשפה דרך... הגר\"ד לנדו - ונתון מטלטל על הפשיעה | צפו",
+      "link": "https://www.kikar.co.il/davar-rishon/davar-rishon-show-hanukkah-episode",
+      "guid": "https://www.kikar.co.il/davar-rishon/davar-rishon-show-hanukkah-episode",
+      "pubDate": "2026-12-09T13:56:51.000Z",
+      "description": "נר חמישי של חנוכה בתוכנית \"דבר ראשון\" עם ישראל מאיר וולקן ויונתן לוי: מהאכזבה מסיפורי הצדיקים בוואטסאפ והריאיון הקורע עם ירין מכוכבי סרטון הסופגניות הוויראלי, דרך הצביעות של גוש השמאל – ועד הנתון המטלטל על הפשיעה במגזר והתובנה המפתיעה מהגמרא על ערי מקלט | צפו בתוכנית (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/09/e48a08a0-f3ce-11f1-9ad7-cb4e0c41ba59__h756_w1344.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/c9e41175-cd7f-4580-be6e-7918276b4c71/play_480p.mp4",
+      "durationSec": 1711,
+      "durationIso": "PT28M31S"
+    },
     {
       "id": "b90a78f796a0",
       "feed": "music",
