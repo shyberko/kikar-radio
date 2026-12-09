@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:45:20.661Z",
+  "updatedAt": "2026-12-09T10:00:22.637Z",
   "items": [
+    {
+      "id": "f54402ff9afc",
+      "feed": "vod",
+      "title": "חברי הכנסת חושפים את המנהג משפחתי והדמעה על אמא בנר הראשון • ספיישל חנוכה בכנסת",
+      "link": "https://www.kikar.co.il/studio-kikar/hanukkah-special-knesset-yossi-abadi",
+      "guid": "https://www.kikar.co.il/studio-kikar/hanukkah-special-knesset-yossi-abadi",
+      "pubDate": "2026-12-09T10:00:00.000Z",
+      "description": "בצל האזהרות מפני \"ממשלה שבורה\", הקרבות סביב חוק הגיוס והוויכוחים על אור מול חושך: יוסי עבדו יצא לסבב ראיונות חגיגי וצבעוני במסדרונות משכן הכנסת, ושמע את מי צריך \"לסובב\" כמו סביבון, מי תומך ב'מבצע' ממתקים מיוחד לילדים ומי סיפר בדמעות על הפרידה מאמו | צפו בספיישל חנוכה (פוליטיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/09/fbfcb780-f3a6-11f1-aec5-d31f7fbcf414__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/ebfa41a2-6e71-4385-a408-42ef3b835d56/play_480p.mp4",
+      "durationSec": 689,
+      "durationIso": "PT11M29S"
+    },
+    {
+      "id": "417e7c75df06",
+      "feed": "music",
+      "title": "שמוליק סאפרין בבכורה מרגשת: 13 דקות של מחרוזת נחת מהילדים לחנוכה",
+      "link": "https://www.kikar.co.il/music/shmulik-safrin-lechtige-nachas-chanukah",
+      "guid": "https://www.kikar.co.il/music/shmulik-safrin-lechtige-nachas-chanukah",
+      "pubDate": "2026-12-08T20:29:11.000Z",
+      "description": "זמר חדש פורץ עם מחרוזת נחת בת 13 דקות • מקהלות מלכות וחסידימלך ביצירה משותפת | צפו בקליפ המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/08/ba1c35e0-f345-11f1-aec5-d31f7fbcf414__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/024275be-9212-4668-aa18-b4d1ea651a6c/play_480p.mp4",
+      "durationSec": 810,
+      "durationIso": "PT13M30S"
+    },
     {
       "id": "6050b807e492",
       "feed": "vod",
@@ -61,6 +91,21 @@
       "mediaUrl": "https://stream.kikar.co.il/a1d1b51d-764a-4faf-8bed-29b1e046a49d/play_480p.mp4",
       "durationSec": 668,
       "durationIso": "PT11M8S"
+    },
+    {
+      "id": "066e5ddadf20",
+      "feed": "music",
+      "title": "קליפ חדש לקראת החג: הסיפור מאחורי \"איין פינקל\"",
+      "link": "https://www.kikar.co.il/music/haberfeld-vizel-ein-finkel-chanukah",
+      "guid": "https://www.kikar.co.il/music/haberfeld-vizel-ein-finkel-chanukah",
+      "pubDate": "2026-12-08T14:58:17.000Z",
+      "description": "מענדי הברפלד ומענדי ויזל משיקים את \"איין פינקל\" לקראת חנוכה • קליפ עלילתי מרגש על בחור שמוצא את האור בחושך | צפו ואזינו (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/08/538d42c0-f317-11f1-aec5-d31f7fbcf414__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/6ae1b554-915d-4383-ad41-549a64ecf8de/play_480p.mp4",
+      "durationSec": 240,
+      "durationIso": "PT4M"
     },
     {
       "id": "5f3cdf9a1cf0",
