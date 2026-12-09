@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:18:06.133Z",
+  "updatedAt": "2026-12-09T10:06:39.394Z",
   "lastRun": {
-    "startedAt": "2026-12-09T09:17:55.943Z",
-    "finishedAt": "2026-12-09T09:18:06.133Z",
+    "startedAt": "2026-12-09T10:05:34.446Z",
+    "finishedAt": "2026-12-09T10:06:39.394Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 24,
     "itemId": null,
-    "runId": "48269191479",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48269191479"
+    "runId": "48277432046",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48277432046"
   },
   "items": {
     "bd340631d488": {
@@ -2571,6 +2571,40 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-08T22:05:45.837Z"
+    },
+    "417e7c75df06": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 248,
+      "azuraPath": "kikar-auto/music/417e7c75df06.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-09T10:06:26.277Z",
+      "durationSec": 809,
+      "title": "שמוליק סאפרין בבכורה מרגשת: 13 דקות של מחרוזת נחת מהילדים לחנוכה",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "066e5ddadf20": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 249,
+      "azuraPath": "kikar-auto/music/066e5ddadf20.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-09T10:06:39.147Z",
+      "durationSec": 239,
+      "title": "קליפ חדש לקראת החג: הסיפור מאחורי \"איין פינקל\"",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
