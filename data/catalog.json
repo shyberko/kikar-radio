@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T14:45:27.004Z",
+  "updatedAt": "2026-12-09T15:00:34.773Z",
   "items": [
+    {
+      "id": "11d8491e7f53",
+      "feed": "vod",
+      "title": "כך תהפכו את הדקות אחרי הדלקת הנרות לחוויה משפחתית שהילדים לא ישכחו לעולם | משדר מיוחד",
+      "link": "https://www.kikar.co.il/studio-kikar/hanukkah-family-dreidel-activities",
+      "guid": "https://www.kikar.co.il/studio-kikar/hanukkah-family-dreidel-activities",
+      "pubDate": "2026-12-09T15:00:00.000Z",
+      "description": "הסביבון שיכול לפתוח את הלב של הילדים, שיטת החשיבה שסייעה לחשמונאים לנצח והטעות שגורמת למתפללים להירדם באמצע דבר תורה | וגם: הסוד הקבלי של הסביבון, קמיע המכבים, סגולות להסרת פחדים וחשיפה הספר 'לשאול מן השד בשבת' | יוסי עבדו מארח ב'אולפן כיכר' את הרב מאיר גיא פיניאן, הרב אבי קלנר ואריאל זנג בספיישל 'ימי בינה', עם כלים לחיים וערב לכל המשפחה עם המשחקים, הכלים המעשיים והסגולות • צפו (אולפן כיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/03/686e4890-ef31-11f1-8eb3-a51860060cb5__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/b7aeff11-c7d8-48d1-8e67-ff65e2022ceb/play_480p.mp4",
+      "durationSec": 2904,
+      "durationIso": "PT48M24S"
+    },
     {
       "id": "7fb1b953c746",
       "feed": "vod",
