@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:30:30.123Z",
+  "updatedAt": "2026-12-10T11:45:28.499Z",
   "items": [
+    {
+      "id": "9c4610d5351c",
+      "feed": "music",
+      "title": "חיים גולד ובנו שמילי מפתיעים: דואט אחד, שני עולמות חסידיים",
+      "link": "https://www.kikar.co.il/music/chaim-gold-son-shmili-yah-echsof-duet",
+      "guid": "https://www.kikar.co.il/music/chaim-gold-son-shmili-yah-echsof-duet",
+      "pubDate": "2026-12-10T10:44:03.000Z",
+      "description": "חיים גולד ובנו שמילי משיקים דואט חדש לפיוט השבת 'י-ה אכסוף' • הלחן מחבר בין קארלין לויז'ניץ | עיבוד והפקה: גולד ואבי טל (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/10/5ec83490-f486-11f1-9b6a-a390352f4e4a__h720_w1280.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/a3bcbc92-13ea-4526-b221-5ce4303fd400/play_480p.mp4",
+      "durationSec": 303,
+      "durationIso": "PT5M3S"
+    },
+    {
+      "id": "8ff5cfa6bf97",
+      "feed": "music",
+      "title": "עקיבא שכטר מפתיע בסגנון בלוז: השיר שנולד מתוך ההלל",
+      "link": "https://www.kikar.co.il/music/akiva-schechter-ptechu-li-single",
+      "guid": "https://www.kikar.co.il/music/akiva-schechter-ptechu-li-single",
+      "pubDate": "2026-12-09T20:29:21.000Z",
+      "description": "עקיבא שכטר משיק סינגל חדש לחנוכה • לחן חדש לקטע מההלל בעיבוד בהשראת בלוז | מילים ישנות, צליל חדש (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/10/2ce62c50-f44c-11f1-9b6a-a390352f4e4a__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/979a2387-c2f7-467e-b833-4b7dc6d01f75/play_480p.mp4",
+      "durationSec": 364,
+      "durationIso": "PT6M4S"
+    },
     {
       "id": "6a4aba75296b",
       "feed": "vod",
