@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:45:22.960Z",
+  "updatedAt": "2026-12-10T17:00:23.913Z",
   "items": [
+    {
+      "id": "c67c00dc0ec0",
+      "feed": "vod",
+      "title": "הדרמה הפוליטית רגע לפני השבעת איזנקוט, ביטול הרפורמה והאסיר שברח מיוקר המחיה",
+      "link": "https://www.kikar.co.il/ayom-bakikar/political-drama-before-eisenkot-swearing-in",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/political-drama-before-eisenkot-swearing-in",
+      "pubDate": "2026-12-10T16:43:41.000Z",
+      "description": "ממשלת איזנקוט על חודו של קול: האדמו\"ר מבעלז הורה להצביע נגד, בנט ופרץ מתנגדים והקואליציה מתנדנדת שעות לפני ההצבעה. וגם: 65 ח\"כים ביטלו את שינוי הוועדה לבחירת שופטים, לוחמי מג\"ב חגגו חנוכה מרגש בבת ים – והאסיר שדפק על שערי הכלא וביקש לחזור",
+      "poster": "https://i.kikar.co.il/2026/12/10/2438ad50-f4b8-11f1-9b6a-a390352f4e4a__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/978c40e3-00bb-47d0-aa74-e5e86176fbfe/play_480p.mp4",
+      "durationSec": 179,
+      "durationIso": "PT2M59S"
+    },
     {
       "id": "770dd913d96d",
       "feed": "vod",
