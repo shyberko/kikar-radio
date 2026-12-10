@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:00:37.528Z",
+  "updatedAt": "2026-12-10T15:15:35.713Z",
   "items": [
+    {
+      "id": "770dd913d96d",
+      "feed": "vod",
+      "title": "מינוס 37 מעלות ונוודים במונגוליה: זה מה שביקשו לשמוע מהשליח היהודי במקומות הכי לא צפויים",
+      "link": "https://www.kikar.co.il/news-interviews/guatemala",
+      "guid": "https://www.kikar.co.il/news-interviews/guatemala",
+      "pubDate": "2026-12-10T15:00:00.000Z",
+      "description": "ממשפחה שנולדה על פני כמה יבשות ועד לקהילה בת מאה שנה בגואטמלה: בריאיון ל'כיכר השבת' פותח הרב יוסף גרמון צוהר לקשר העמוק בין אמריקה הלטינית לישראל, הרגעים של סקרנות ואהדה כלפי היהדות במקומות לא צפויים, והמשמעות של האור היהודי במרחב הציבורי בימי החנוכה | וגם: הביקור במונגוליה הקרה (במינוס 37 מעלות), שבו נתקע אצל נוודים בדרכו לעיר הבירה רגע לפני שבת • צפו בריאיון (חנוכה מסביב לעולם)",
+      "poster": "https://i.kikar.co.il/2026/12/07/7b999aa0-f247-11f1-9ad7-cb4e0c41ba59__h1080_w1918.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/a23bc354-1035-4189-8be5-9521604cfb5a/play_480p.mp4",
+      "durationSec": 750,
+      "durationIso": "PT12M30S"
+    },
     {
       "id": "cfc27fc85324",
       "feed": "vod",
