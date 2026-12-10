@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:30:33.830Z",
+  "updatedAt": "2026-12-10T17:45:32.025Z",
   "items": [
+    {
+      "id": "df49bb239526",
+      "feed": "vod",
+      "title": "סעיף הגיוס נחשף: זה מה שהרבנים החרדים יידרשו להכריז בפומבי",
+      "link": "https://www.kikar.co.il/interviews/inbar-giti-haredi-draft-rabbis-ultimatum",
+      "guid": "https://www.kikar.co.il/interviews/inbar-giti-haredi-draft-rabbis-ultimatum",
+      "pubDate": "2026-12-10T16:52:33.000Z",
+      "description": "ח\"כ ענבר גיטי מ\"ישר\", משותפות ניסוח המתווה, מגלה בראיון ל\"כיכר השבת\" התחייבות מפורשת בהסכם הקואליציוני, ומבהירה מה יקרה אם ההנהגה החרדית לא תעמוד בה (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/b2eb7150-f4ad-11f1-9b6a-a390352f4e4a__h768_w1024.jpeg",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/0d3a75b6-fe76-4b52-be59-df1f48f6618b/play_480p.mp4",
+      "durationSec": 241,
+      "durationIso": "PT4M1S"
+    },
     {
       "id": "c67c00dc0ec0",
       "feed": "vod",
@@ -16,6 +31,36 @@
       "mediaUrl": "https://stream.kikar.co.il/978c40e3-00bb-47d0-aa74-e5e86176fbfe/play_480p.mp4",
       "durationSec": 179,
       "durationIso": "PT2M59S"
+    },
+    {
+      "id": "1f770a668529",
+      "feed": "vod",
+      "title": "עמיחי אליהו: החרדים בגדו בימין, הם משלמים פרוטקשן – ויחזרו כמו באוסלו",
+      "link": "https://www.kikar.co.il/political-news/amichai-eliyahu-haredi-betrayal-oslo",
+      "guid": "https://www.kikar.co.il/political-news/amichai-eliyahu-haredi-betrayal-oslo",
+      "pubDate": "2026-12-10T16:26:05.000Z",
+      "description": "רגעים לפני פינוי לשכתו, השר היוצא עמיחי אליהו משווה את ההסכמות עם גוש השינוי לתשלום דמי חסות למשפחות פשע; לדבריו, הציבור החרדי ברחוב אינו מסכים עם מנהיגיו ויתקן את הטעות \"בדיוק כפי שש\"ס עשתה אחרי אוסלו\" (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/86cc6de0-f4ad-11f1-bf95-c1b1f0bd9125__h1200_w1600.jpeg",
+      "seriesSlug": "political-news",
+      "seriesName": "פוליטי מדיני",
+      "mediaUrl": "https://stream.kikar.co.il/80836f4a-0195-438a-8d94-a0788e4fc536/play_480p.mp4",
+      "durationSec": 191,
+      "durationIso": "PT3M11S"
+    },
+    {
+      "id": "35d7f2cbde56",
+      "feed": "vod",
+      "title": "בן גביר תוקף את יהדות התורה: זו טעות היסטורית - ליברמן ישתמש ויזרוק אתכם",
+      "link": "https://www.kikar.co.il/interviews/ben-gvir-attacks-yahadut-hatorah-coalition",
+      "guid": "https://www.kikar.co.il/interviews/ben-gvir-attacks-yahadut-hatorah-coalition",
+      "pubDate": "2026-12-10T15:50:43.000Z",
+      "description": "רגעים לפני שהוא מפנה את לשכתו לטובת יאיר גולן, השר לביטחון לאומי היוצא מתייצב מול מצלמת \"כיכר השבת\" ומזהיר מפני ביטול המשמר הלאומי והחזרת התנאים למחבלים (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/748c0910-f4ad-11f1-bf95-c1b1f0bd9125__h1200_w1600.jpeg",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/5447e79a-3a5c-46ed-b422-4751256f2d45/play_480p.mp4",
+      "durationSec": 204,
+      "durationIso": "PT3M24S"
     },
     {
       "id": "770dd913d96d",
@@ -33,6 +78,36 @@
       "durationIso": "PT12M30S"
     },
     {
+      "id": "23732bcce1a4",
+      "feed": "vod",
+      "title": "יאיא פינק מודה: \"ויתרנו כדי להחליף את נתניהו, לא תהיה תחבורה ציבורית בשבת\"",
+      "link": "https://www.kikar.co.il/haredim-news/yaya-fink-democrats-coalition-interview",
+      "guid": "https://www.kikar.co.il/haredim-news/yaya-fink-democrats-coalition-interview",
+      "pubDate": "2026-12-10T14:48:33.000Z",
+      "description": "בראיון גלוי לב לישי כהן בעמדת \"כיכר השבת\" בכנסת, מודה ח\"כ יאיא פינק (הדמוקרטים) ב\"כאבי הבטן\" מהישיבה לצד גולדקנופף ויהדות התורה, ומבהיר כי כל עוד החרדים בקואליציה – לא יחולו שינויים בסטטוס קוו: \"התפשרנו כדי להחליף את נתניהו\" (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/59f90f90-f4a2-11f1-bf95-c1b1f0bd9125__h1200_w1600.jpeg",
+      "seriesSlug": "haredim-news",
+      "seriesName": "חדשות חרדים",
+      "mediaUrl": "https://stream.kikar.co.il/bb3cf06b-8b52-427d-8742-876b0c0de90c/play_480p.mp4",
+      "durationSec": 230,
+      "durationIso": "PT3M50S"
+    },
+    {
+      "id": "7b867744b72e",
+      "feed": "vod",
+      "title": "ברדוגו בריאיון: \"יעקב אשר פירק את הגוש לפני הבחירות - הם קונים זמן קצר, ובסוף יגורשו בבעיטה\"",
+      "link": "https://www.kikar.co.il/interviews/bardugo-warns-haredim-eisenkot-coalition",
+      "guid": "https://www.kikar.co.il/interviews/bardugo-warns-haredim-eisenkot-coalition",
+      "pubDate": "2026-12-10T14:20:41.000Z",
+      "description": "בראיון סוער לישי כהן בעמדת \"כיכר השבת\" בכנסת, טוען ח\"כ יעקב ברדוגו (הליכוד) כי הדיל בין חברי הכנסת החרדים לבין גדי איזנקוט נרקם כבר מזמן וללא קשר לחוק הגיוס – ומזהיר: \"הם קונים זמן קצר, ובסוף יגורשו בבעיטה\" (חרדים)",
+      "poster": "https://i.kikar.co.il/2026/12/10/b4623b30-f49f-11f1-9b6a-a390352f4e4a__h1200_w1600.jpeg",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/2a21503c-f444-494b-9919-bfd2c28cfb40/play_480p.mp4",
+      "durationSec": 249,
+      "durationIso": "PT4M9S"
+    },
+    {
       "id": "cfc27fc85324",
       "feed": "vod",
       "title": "בעל התשובה מודה: \"ישבתי בהלם\" מול הדרשה של גדול הדור בתל אביב",
@@ -46,6 +121,36 @@
       "mediaUrl": "https://stream.kikar.co.il/a4460f77-a8a3-4bf4-956f-a78f230cd709/play_480p.mp4",
       "durationSec": 3512,
       "durationIso": "PT58M32S"
+    },
+    {
+      "id": "23c1d96acfe9",
+      "feed": "vod",
+      "title": "בועז ביסמוט תוקף: \"החרדים הפנו לנו עורף - בסוף לא יהיה חוק גיוס, יהיו אוטובוסים בשבת\"",
+      "link": "https://www.kikar.co.il/political-news/boaz-bismuth-conscription-law-criticism",
+      "guid": "https://www.kikar.co.il/political-news/boaz-bismuth-conscription-law-criticism",
+      "pubDate": "2026-12-10T13:39:50.000Z",
+      "description": "יו\"ר ועדת החוץ והביטחון לשעבר, ח\"כ בועז ביסמוט, תוקף בראיון את מסמך העקרונות של ממשלת גדי איזנקוט ומגדיר אותו \"פאטה מורגנה\"; לדבריו, הציבור החרדי הפנה עורף ל\"שבט המסורתי\" בליכוד (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/15a52b10-f490-11f1-9b6a-a390352f4e4a__h1199_w1600.jpeg",
+      "seriesSlug": "political-news",
+      "seriesName": "פוליטי מדיני",
+      "mediaUrl": "https://stream.kikar.co.il/6d81c52e-2204-44f5-a779-6f559af75a5a/play_480p.mp4",
+      "durationSec": 374,
+      "durationIso": "PT6M14S"
+    },
+    {
+      "id": "010007e65fba",
+      "feed": "vod",
+      "title": "ולדימיר בליאק ל'כיכר': \"גם החרדים יודעים שלא כל מה שרשום בהסכם מתממש\"",
+      "link": "https://www.kikar.co.il/political-news/vladimir-belyak",
+      "guid": "https://www.kikar.co.il/political-news/vladimir-belyak",
+      "pubDate": "2026-12-10T12:31:03.000Z",
+      "description": "בריאיון לישי כהן היישר מהכנסת, מודה חה\"כ לשעבר מ'יש עתיד' כי הישיבה עם החרדים מורכבת עבורו, אך מבהיר: נמשיך להתנות תקציבים בלימודי ליב\"ה (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/c692f520-f48a-11f1-bf95-c1b1f0bd9125__h1200_w1600.jpeg",
+      "seriesSlug": "political-news",
+      "seriesName": "פוליטי מדיני",
+      "mediaUrl": "https://stream.kikar.co.il/b655bbcb-9321-4353-9db4-1d0d6c0c3ffc/play_480p.mp4",
+      "durationSec": 227,
+      "durationIso": "PT3M47S"
     },
     {
       "id": "6e33b7eb1ccd",
