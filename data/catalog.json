@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:15:26.692Z",
+  "updatedAt": "2026-12-10T17:30:33.830Z",
   "items": [
     {
       "id": "c67c00dc0ec0",
@@ -46,6 +46,21 @@
       "mediaUrl": "https://stream.kikar.co.il/a4460f77-a8a3-4bf4-956f-a78f230cd709/play_480p.mp4",
       "durationSec": 3512,
       "durationIso": "PT58M32S"
+    },
+    {
+      "id": "6e33b7eb1ccd",
+      "feed": "vod",
+      "title": "שר הכלכלה שאול מרידור מודה: \"שילמנו מחירים כבדים כדי להקים ממשלה עם החרדים\"",
+      "link": "https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
+      "guid": "https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
+      "pubDate": "2026-12-10T11:25:13.000Z",
+      "description": "ביום השבעת הממשלה בראשות גדי איזנקוט, שר הכלכלה הנכנס שאול מרידור מתייצב מול מצלמת \"כיכר השבת\" ומודה בפשרות שנעשו מול המפלגות החרדיות: \"הלכנו דרך לכיוון החרדים כדי להקים ממשלה יציבה ולתקן את כל שאר הדברים במדינה\" (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/10/f424bf40-f486-11f1-9b6a-a390352f4e4a__h1200_w1600.jpeg",
+      "seriesSlug": "political-news",
+      "seriesName": "פוליטי מדיני",
+      "mediaUrl": "https://stream.kikar.co.il/e931482c-c7b4-4492-a9a0-b35b69a7fe3a/play_480p.mp4",
+      "durationSec": 350,
+      "durationIso": "PT5M50S"
     },
     {
       "id": "9c4610d5351c",
