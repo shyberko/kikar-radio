@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:32:36.629Z",
+  "updatedAt": "2026-12-10T17:05:56.628Z",
   "lastRun": {
-    "startedAt": "2026-12-10T16:32:26.448Z",
-    "finishedAt": "2026-12-10T16:32:36.629Z",
+    "startedAt": "2026-12-10T17:05:36.383Z",
+    "finishedAt": "2026-12-10T17:05:56.628Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 32,
     "itemId": null,
-    "runId": "48593928470",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48593928470"
+    "runId": "48600717012",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/48600717012"
   },
   "items": {
     "bd340631d488": {
@@ -2738,6 +2738,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-11T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "c67c00dc0ec0": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 258,
+      "azuraPath": "kikar-auto/vod/c67c00dc0ec0.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-10T17:05:56.456Z",
+      "durationSec": 179,
+      "title": "הדרמה הפוליטית רגע לפני השבעת איזנקוט, ביטול הרפורמה והאסיר שברח מיוקר המחיה",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-10T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
