@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:45:30.068Z",
+  "updatedAt": "2026-12-10T14:00:20.268Z",
   "items": [
+    {
+      "id": "cfc27fc85324",
+      "feed": "vod",
+      "title": "בעל התשובה מודה: \"ישבתי בהלם\" מול הדרשה של גדול הדור בתל אביב",
+      "link": "https://www.kikar.co.il/hiyim-beizi/the-educational-crisis",
+      "guid": "https://www.kikar.co.il/hiyim-beizi/the-educational-crisis",
+      "pubDate": "2026-12-10T13:55:54.000Z",
+      "description": "לא החומרות הן שפגעו בילדים שלנו - הרבה אנשים מחמירים באהבה ובשמחה, והבית שלהם מלא אור ושמחה - מה שפוגע באמת זו האווירה: לחץ, סטרס, פרומקייט | פרק שישי בסדרת \"מדברים על תשובה\" עם הרב אסף רצון והרב משה כהן • צפו/האזינו (חיים באיזי)",
+      "poster": "https://i.kikar.co.il/2026/12/07/ba3c1670-f233-11f1-936d-a3eed3b920ed__h1080_w1920.png",
+      "seriesSlug": "hiyim-beizi",
+      "seriesName": "חיים באיז\"י",
+      "mediaUrl": "https://stream.kikar.co.il/a4460f77-a8a3-4bf4-956f-a78f230cd709/play_480p.mp4",
+      "durationSec": 3512,
+      "durationIso": "PT58M32S"
+    },
     {
       "id": "9c4610d5351c",
       "feed": "music",
