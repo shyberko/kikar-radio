@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:00:32.605Z",
+  "updatedAt": "2026-12-10T19:15:36.238Z",
   "items": [
+    {
+      "id": "98e3bb03b713",
+      "feed": "vod",
+      "title": "\"אפילו למי שלכאורה אינו ראוי\": זה מה שאפשר לבקש ביום האחרון של חנוכה | סגולות 'זאת חנוכה'",
+      "link": "https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
+      "guid": "https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
+      "pubDate": "2026-12-10T19:00:00.000Z",
+      "description": "הקשר לחיתום ימי הרחמים מאלול ועד הושענא רבה; הכוונות להשגת פרנסה, רפואה, זיווגים, ומציאת חן והלכות מעשיות - מה עושים בשמן ובפתילות שנותרו וכיצד נוהגים כש\"זאת חנוכה\" חל בשבת? | הרב אברהם מימון פורש במשדר \"ימי בינה\" ב'אולפני כיכר', בהגשת יוסי עבדו, את הרשימה המלאה של סגולות היום השמיני והאחרון של חג החנוכה • צפו במשדר המלא (חנוכה)",
+      "poster": "https://i.kikar.co.il/2026/12/02/30f95660-ee74-11f1-957c-8d9e1fda3159__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/734687c7-bb83-4eba-9434-5303ff8ccb63/play_480p.mp4",
+      "durationSec": 626,
+      "durationIso": "PT10M26S"
+    },
     {
       "id": "df49bb239526",
       "feed": "vod",
