@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:05:34.746Z",
+  "updatedAt": "2026-12-12T19:07:14.929Z",
   "lastRun": {
-    "startedAt": "2026-12-12T18:05:34.493Z",
-    "finishedAt": "2026-12-12T18:05:34.746Z",
+    "startedAt": "2026-12-12T19:05:40.631Z",
+    "finishedAt": "2026-12-12T19:07:14.929Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 5,
     "reassigned": 0,
     "itemId": null,
-    "runId": "49007731508",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49007731508"
+    "runId": "49013930331",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49013930331"
   },
   "items": {
     "bd340631d488": {
@@ -2763,6 +2763,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-10T22:05:39.638Z"
+    },
+    "e9757d26f65b": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 259,
+      "azuraPath": "kikar-auto/vod/e9757d26f65b.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-12T19:07:14.717Z",
+      "durationSec": 2212,
+      "title": "חנוכה בעיר החטאים, מה מסתתר מאחורי הריאיון עם אמיר חצרוני וסוכן AI שמנהל לנו את החיים",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-12T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
