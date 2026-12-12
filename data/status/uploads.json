@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:07:14.929Z",
+  "updatedAt": "2026-12-12T20:05:45.354Z",
   "lastRun": {
-    "startedAt": "2026-12-12T19:05:40.631Z",
-    "finishedAt": "2026-12-12T19:07:14.929Z",
+    "startedAt": "2026-12-12T20:05:44.492Z",
+    "finishedAt": "2026-12-12T20:05:45.354Z",
     "ok": true,
-    "uploaded": 1,
+    "uploaded": 0,
     "failed": 0,
-    "removed": 0,
-    "held": 5,
-    "reassigned": 0,
+    "removed": 1,
+    "held": 4,
+    "reassigned": 1,
     "itemId": null,
-    "runId": "49013930331",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49013930331"
+    "runId": "49020080257",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49020080257"
   },
   "items": {
     "bd340631d488": {
@@ -2135,7 +2135,7 @@
       "heldForRotation": true
     },
     "7a1ab15c077a": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 222,
       "azuraPath": "kikar-auto/music/7a1ab15c077a.mp3",
@@ -2149,7 +2149,7 @@
       "windowEnd": "2026-12-11T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null,
+      "removedAt": "2026-12-12T20:05:44.565Z",
       "heldForRotation": true
     },
     "e1a11de56882": {
