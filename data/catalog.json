@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T12:45:27.924Z",
+  "updatedAt": "2026-12-13T13:00:34.923Z",
   "items": [
     {
       "id": "e9757d26f65b",
@@ -16,6 +16,66 @@
       "mediaUrl": "https://stream.kikar.co.il/b5fd3d0d-9e76-4616-8e9e-d5d231545581/play_480p.mp4",
       "durationSec": 2213,
       "durationIso": "PT36M53S"
+    },
+    {
+      "id": "b4a4995ce63d",
+      "feed": "music",
+      "title": "דודי לינקר על הסינגל החדש \"לי טוב\": זה מה שצריך אומץ לומר בפה מלא",
+      "link": "https://www.kikar.co.il/music/dudi-linker-li-tov-single",
+      "guid": "https://www.kikar.co.il/music/dudi-linker-li-tov-single",
+      "pubDate": "2026-12-12T16:34:45.000Z",
+      "description": "הזמר משחרר שיר וקליפ סביב פסוק מוכר מתהלים, בשילוב מילים אישיות שכתב ביידיש • לחן, עיבוד והפקה מוזיקלית: אבי שפרונג",
+      "poster": "https://i.kikar.co.il/2026/12/12/c9e5c480-f649-11f1-9b6a-a390352f4e4a__h480_w1064.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/fea6cb40-cb35-4dd3-9ce3-7200d06563b3/play_480p.mp4",
+      "durationSec": 233,
+      "durationIso": "PT3M53S"
+    },
+    {
+      "id": "77b28b21f138",
+      "feed": "music",
+      "title": "חזן מחיה לחן 'מעוז צור' נדיר כמעט נשכח: כך זה נשמע אחרי כמעט מאה שנה",
+      "link": "https://www.kikar.co.il/music/layzer-brook-maoz-tzur-hanukkah-concert",
+      "guid": "https://www.kikar.co.il/music/layzer-brook-maoz-tzur-hanukkah-concert",
+      "pubDate": "2026-12-11T06:43:34.000Z",
+      "description": "חמישה חזנים עלו לבמה בקונצרט חנוכה מיוחד ברמת גן • לייזר ברוק החיה לחן נדיר בן כמעט מאה שנה של החזן פינצ'יק | צפו בביצוע המלא (חזנות)",
+      "poster": "https://i.kikar.co.il/2026/12/11/046cb590-f52e-11f1-bf95-c1b1f0bd9125__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/d5e2865c-2cb3-4389-ba1f-2131c34bbd25/play_480p.mp4",
+      "durationSec": 146,
+      "durationIso": "PT2M26S"
+    },
+    {
+      "id": "caff96095fac",
+      "feed": "music",
+      "title": "יהודה גרין ודובי מייזעלס בסינגל משותף: זה הפסוק מההלל שעליו נשען השיר",
+      "link": "https://www.kikar.co.il/music/yehuda-green-dovi-meisels-nigilah-single",
+      "guid": "https://www.kikar.co.il/music/yehuda-green-dovi-meisels-nigilah-single",
+      "pubDate": "2026-12-11T00:30:49.000Z",
+      "description": "לקראת סיום ימי החנוכה חברו השניים לשיר הודאה שמח בשם \"נגילה\", שממשיך גם לבקשה אישית: \"אנא ה' הושיעה נא\" • מפיק: מנדי פקטה (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/11/fac49fa0-f4f9-11f1-9b6a-a390352f4e4a__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/c97e48c9-0b7a-4d97-bc81-b947c94b1d62/play_480p.mp4",
+      "durationSec": 229,
+      "durationIso": "PT3M49S"
+    },
+    {
+      "id": "39d6bf220b48",
+      "feed": "music",
+      "title": "מענדי ויזל ויואלי קאפ חושפים: הפרויקט שהחל ב-90 שניות הפך לאלבום שלם",
+      "link": "https://www.kikar.co.il/music/mendy-wiesel-yoeli-kapp-90-seconds-album",
+      "guid": "https://www.kikar.co.il/music/mendy-wiesel-yoeli-kapp-90-seconds-album",
+      "pubDate": "2026-12-10T19:23:41.000Z",
+      "description": "מדי שבוע הקדישו 90 שניות לניגון של הזמן • לקראת חנוכה איגדו הכל לאלבום אחד | השיר הפותח \"אל תסתר\" בביצוע חדש (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/10/03bef590-f4cf-11f1-9b6a-a390352f4e4a__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/40830de7-1988-4fd0-9a26-150bd150ef08/play_480p.mp4",
+      "durationSec": 91,
+      "durationIso": "PT1M31S"
     },
     {
       "id": "98e3bb03b713",
