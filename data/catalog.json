@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T16:30:31.140Z",
+  "updatedAt": "2026-12-13T16:45:28.672Z",
   "items": [
+    {
+      "id": "39e6cb4f5ed8",
+      "feed": "vod",
+      "title": "תיעוד: אדם צועק לעבר גולדקנופף בכותל | איזנקוט לעמית: נקים ועדת חקירה ממלכתית",
+      "link": "https://www.kikar.co.il/ayom-bakikar/eizenkot-state-inquiry-committee-amit",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/eizenkot-state-inquiry-committee-amit",
+      "pubDate": "2026-12-13T16:37:18.000Z",
+      "description": "ראש הממשלה גדי איזנקוט עדכן את נשיא העליון יצחק עמית כי יאשר מחר את הקמת ועדת החקירה הממלכתית | חילופי השרים במשרדי החוץ והאוצר, החריקה הראשונה בקואליציה מצד ח\"כ מירב כהן שתקפה את ההסכמים עם החרדים, והתיעוד של ח\"כי 'דגל התורה' במעונות גדולי ישראל | וגם: המהומות בהפגנת הימין בתל אביב, התיעוד המשעשע מאל-מוע'ייר, התחזית והתיעוד הקיצוני מהכותל • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/13/6eb6f780-f713-11f1-9b6a-a390352f4e4a__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/e0f9edbd-c042-4b41-a5f8-7cd669901262/play_480p.mp4",
+      "durationSec": 312,
+      "durationIso": "PT5M12S"
+    },
     {
       "id": "e9757d26f65b",
       "feed": "vod",
