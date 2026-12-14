@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:45:37.718Z",
+  "updatedAt": "2026-12-14T18:00:19.052Z",
   "items": [
     {
       "id": "f5bf5f13cad1",
@@ -76,6 +76,21 @@
       "mediaUrl": "https://stream.kikar.co.il/2827b483-c420-449d-81a1-caa0411a591f/play_480p.mp4",
       "durationSec": 298,
       "durationIso": "PT4M58S"
+    },
+    {
+      "id": "a023280d94fe",
+      "feed": "music",
+      "title": "סינגל חדש לישיבת קמניץ: זה הניצוץ שמונע מיום בישיבה להפוך לאוטומט",
+      "link": "https://www.kikar.co.il/music/toras-emes-kamenitz-giniger-single",
+      "guid": "https://www.kikar.co.il/music/toras-emes-kamenitz-giniger-single",
+      "pubDate": "2026-12-13T20:07:51.000Z",
+      "description": "יחיאל גיניגר כתב, הלחין וביצע שיר מיוחד לישיבת 'תורת אמת קמניץ' • הקליפ, עם מקהלת הישיבה, הוקרן לראשונה בדינר השנתי ב-22 בנובמבר",
+      "poster": "https://i.kikar.co.il/2026/12/14/de0ff2a0-f7e3-11f1-9e0a-fb1498edb8df__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/96e18641-e4c7-4524-a673-2e4eed121182/play_480p.mp4",
+      "durationSec": 342,
+      "durationIso": "PT5M42S"
     },
     {
       "id": "f019c8d2d52c",
