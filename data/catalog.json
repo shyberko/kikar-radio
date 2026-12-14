@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:00:34.647Z",
+  "updatedAt": "2026-12-14T15:15:36.148Z",
   "items": [
+    {
+      "id": "ad55e10fb1c1",
+      "feed": "vod",
+      "title": "יו\"ר \"אמת ליעקב\" חושף: כך רימו מתווכים מאות משפחות בסבסוד מעונות",
+      "link": "https://www.kikar.co.il/davar-rishon/warning-parents-daycare-lies-appeal-deadline",
+      "guid": "https://www.kikar.co.il/davar-rishon/warning-parents-daycare-lies-appeal-deadline",
+      "pubDate": "2026-12-14T14:26:21.000Z",
+      "description": "עו\"ד הרב ישראל גפנר בראיון חירום: \"אל תחכו – הגישו ערעור עוד היום והצילו את עצמכם מעונש כבד\" וגם, על התמימות והמצוקה שגרמה לאנשים לטעות | העיתונאית דנה בצלאל על סערת ועדת החקירה ומה חושבים הצעירים | איך השבת והרפורמים הפכו לנושא פוליטי | מה קרה לראש הממשלה שנעלם בין הגלים, ואיך זה נגמר (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/14/35570aa0-f7c9-11f1-9e0a-fb1498edb8df__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/1b489c32-0b5a-4404-8d87-5503f4e34b51/play_480p.mp4",
+      "durationSec": 2317,
+      "durationIso": "PT38M37S"
+    },
     {
       "id": "599eb22e2d11",
       "feed": "music",
@@ -16,6 +31,21 @@
       "mediaUrl": "https://stream.kikar.co.il/cb602284-5c11-42b0-a85b-2dde5527ff36/play_480p.mp4",
       "durationSec": 187,
       "durationIso": "PT3M7S"
+    },
+    {
+      "id": "47ef85ab3c9f",
+      "feed": "vod",
+      "title": "מתקפה חריפה: שלמה קרעי מגלה מה יעשה לבג\"ץ \"כשנחזור לשלטון\"",
+      "link": "https://www.kikar.co.il/news-interviews/karhi-close-supreme-court-interview",
+      "guid": "https://www.kikar.co.il/news-interviews/karhi-close-supreme-court-interview",
+      "pubDate": "2026-12-14T12:45:12.000Z",
+      "description": "יום אחרי המעבר לאופוזיציה, שר התקשורת לשעבר תוקף בריאיון ל'כיכר השבת' את ועדת החקירה שמקדם איזנקוט ומודה: \"לא השלמנו את התיקון למערכת המשפט\" (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/14/96f66070-f7bb-11f1-9e0a-fb1498edb8df__h576_w1024.jpg",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/ba167c37-f7ce-4007-a890-6c9255b8892c/play_480p.mp4",
+      "durationSec": 534,
+      "durationIso": "PT8M54S"
     },
     {
       "id": "10804e101719",
