@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:05:51.041Z",
+  "updatedAt": "2026-12-14T18:06:06.084Z",
   "lastRun": {
-    "startedAt": "2026-12-14T17:05:47.015Z",
-    "finishedAt": "2026-12-14T17:05:51.041Z",
+    "startedAt": "2026-12-14T18:05:38.856Z",
+    "finishedAt": "2026-12-14T18:06:06.084Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 11,
     "itemId": null,
-    "runId": "49343160554",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49343160554"
+    "runId": "49355732461",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49355732461"
   },
   "items": {
     "bd340631d488": {
@@ -2998,6 +2998,40 @@
       "seriesSlug": "davar-rishon",
       "feed": "vod",
       "windowEnd": "2026-12-14T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "f5bf5f13cad1": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 273,
+      "azuraPath": "kikar-auto/vod/f5bf5f13cad1.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-14T18:05:50.976Z",
+      "durationSec": 183,
+      "title": "חלוקת הג'ובים: פינדרוס יו\"ר ועדת הכספים | ומי פרץ לקניון עם הג'יפ",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-14T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "a023280d94fe": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 274,
+      "azuraPath": "kikar-auto/music/a023280d94fe.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-14T18:06:05.888Z",
+      "durationSec": 341,
+      "title": "סינגל חדש לישיבת קמניץ: זה הניצוץ שמונע מיום בישיבה להפוך לאוטומט",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
