@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T18:00:16.882Z",
+  "updatedAt": "2026-12-15T18:15:23.800Z",
   "items": [
+    {
+      "id": "8a845a55d0a2",
+      "feed": "vod",
+      "title": "\"נתניהו הפסיד את הבחירות בגלל החיבוק לחרדים\" | האמירה שגרמה לפיצוץ בפאנל ב'כיפות שחורות'",
+      "link": "https://www.kikar.co.il/kipot-shchorot/black-kippahs-december-15",
+      "guid": "https://www.kikar.co.il/kipot-shchorot/black-kippahs-december-15",
+      "pubDate": "2026-12-15T18:00:00.000Z",
+      "description": "סביב השולחן ב'אולפן כיכר' התקבצו חברי פאנל \"כיפות שחורות\" מכל גווני הקשת הפוליטית לדיון סוער ונפיץ על ממשלת איזנקוט | המתקפה של איש הליכוד על החרדים ש\"הפילו את הימין\", ההימור המפתיע על תאריך הפרישה מהקואליציה, הסערה אחרי דבריו של הגר\"ד לנדו על \"העם שבשדות\", האסטרטגיה של דרעי באופוזיציה והקרב על ועדת החקירה | צפו בתוכנית המלאה (כיפות שחורות)",
+      "poster": "https://i.kikar.co.il/2026/12/15/20e613b0-f899-11f1-af53-e5754abe472d__h1080_w1920.png",
+      "seriesSlug": "kipot-shchorot",
+      "seriesName": "כיפות שחורות",
+      "mediaUrl": "https://stream.kikar.co.il/e5cd0476-a83d-4a2c-b939-cc3f815aea5b/play_480p.mp4",
+      "durationSec": 3657,
+      "durationIso": "PT1H57S"
+    },
     {
       "id": "47cd6da7d476",
       "feed": "vod",
