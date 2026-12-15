@@ -3,6 +3,20 @@
   "runs": [
     {
       "kind": "upload",
+      "startedAt": "2026-12-15T12:05:36.429Z",
+      "finishedAt": "2026-12-15T12:05:40.995Z",
+      "ok": true,
+      "uploaded": 0,
+      "failed": 0,
+      "removed": 0,
+      "held": 0,
+      "reassigned": 11,
+      "itemId": null,
+      "runId": "49535883869",
+      "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49535883869"
+    },
+    {
+      "kind": "upload",
       "startedAt": "2026-12-15T11:05:24.636Z",
       "finishedAt": "2026-12-15T11:05:29.156Z",
       "ok": true,
@@ -546,20 +560,6 @@
       "itemId": null,
       "runId": "49163719231",
       "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49163719231"
-    },
-    {
-      "kind": "upload",
-      "startedAt": "2026-12-13T20:05:30.238Z",
-      "finishedAt": "2026-12-13T20:05:32.425Z",
-      "ok": true,
-      "uploaded": 0,
-      "failed": 0,
-      "removed": 0,
-      "held": 0,
-      "reassigned": 7,
-      "itemId": null,
-      "runId": "49157296300",
-      "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49157296300"
     }
   ]
 }
