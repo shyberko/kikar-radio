@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:30:36.598Z",
+  "updatedAt": "2026-12-15T14:45:35.524Z",
   "items": [
     {
       "id": "b2ef22799f50",
@@ -16,6 +16,21 @@
       "mediaUrl": "https://stream.kikar.co.il/dd53f10b-725c-47da-83d3-38ec1799e0d5/play_480p.mp4",
       "durationSec": 1660,
       "durationIso": "PT27M40S"
+    },
+    {
+      "id": "6c0d87a4445f",
+      "feed": "music",
+      "title": "ישי קנפלר חושף: מחרוזת החופה החדשה שמכניסה כל צופה אל תוך רגעי הקדושה",
+      "link": "https://www.kikar.co.il/music/yishai-kanfeler-chupah-medley",
+      "guid": "https://www.kikar.co.il/music/yishai-kanfeler-chupah-medley",
+      "pubDate": "2026-12-14T19:17:33.000Z",
+      "description": "היוצר ישי קנפלר משיק מחרוזת חופה מיוחדת עם נגנים מהשורה הראשונה • הקליפ משלב ניחוחות ישנים לצד מנגינות עמוקות | צפו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/14/de798c10-f7f2-11f1-9b6a-a390352f4e4a__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/c37a204f-8614-42fb-a9ce-bb5be7e497f5/play_480p.mp4",
+      "durationSec": 395,
+      "durationIso": "PT6M35S"
     },
     {
       "id": "f5bf5f13cad1",
