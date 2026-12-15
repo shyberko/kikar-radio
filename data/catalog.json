@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:15:37.035Z",
+  "updatedAt": "2026-12-15T14:30:36.598Z",
   "items": [
+    {
+      "id": "b2ef22799f50",
+      "feed": "vod",
+      "title": "ראש הישיבה מסביר באולפן: \"החרדים אף פעם לא היו ימין או שמאל\"; ומה עם הדת\"ל?",
+      "link": "https://www.kikar.co.il/davar-rishon/rabbi-amit-chareidim-not-right-left-center",
+      "guid": "https://www.kikar.co.il/davar-rishon/rabbi-amit-chareidim-not-right-left-center",
+      "pubDate": "2026-12-15T14:21:11.000Z",
+      "description": "דבר ראשון בהנחיית ישראל מאיר התחיל עם העימות בן יאיר לפיד לשורדת השבי רומי גונן. המשיך עם ראש מוסדות יד בנימין הרב אברהם עמית שנשאל האם בסיטואציה הנוכחית ישיבה של חרדים בקואליציה זה דבר חיובי. כמה זה יכול להזיק למוסדות הקירוב ועל המצב הנפשי של הבחורי ישיבות בעקבות הרדיפה. ואריק, כבאי שהיה אתמול בשריפה אומר בראיון איך אפשר להימנע מטעויות כאלה בעתיד ומה עושים כשכבר נמצאים בסיטואציה של אש בבניין (דבר",
+      "poster": "https://i.kikar.co.il/2026/12/15/efc5bbb0-f888-11f1-baa5-9b45f55f1fa6__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/dd53f10b-725c-47da-83d3-38ec1799e0d5/play_480p.mp4",
+      "durationSec": 1660,
+      "durationIso": "PT27M40S"
+    },
     {
       "id": "f5bf5f13cad1",
       "feed": "vod",
