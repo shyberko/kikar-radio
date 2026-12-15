@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:15:28.771Z",
+  "updatedAt": "2026-12-15T17:30:20.894Z",
   "items": [
+    {
+      "id": "47cd6da7d476",
+      "feed": "vod",
+      "title": "תיעוד חריג: גנבי רכב מפרקים ניידת | ש\"ס נשארת באופוזיציה",
+      "link": "https://www.kikar.co.il/ayom-bakikar/likud-netanyahu-inquiry-shas-coalition",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/likud-netanyahu-inquiry-shas-coalition",
+      "pubDate": "2026-12-15T17:13:53.000Z",
+      "description": "אחרי שנשקל חרם – בליכוד מעריכים כי יתייצבו בפני ועדת החקירה הממלכתית, ונתניהו עשוי לדרוש שעדותו תשודר בשידור חי | במגזר החרדי: הגר\"ד לנדו שוחח עם הרב סאלים על הצטרפות ש\"ס לממשלה, ויהדות התורה פועלת להוציא את מירון מידי מאיר פרוש ולהעבירו לידי גולדקנופף | וגם: האולטימטום של מנסור עבאס לאיזנקוט, ביקור שרת החוץ של האיחוד האירופי בירושלים, התחזית והתיעודים החריגים ממעבר מכבים ומהרשת • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/15/3834cff0-f8aa-11f1-af53-e5754abe472d__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/c616ebda-3beb-4d03-a3c7-d229bf066be6/play_480p.mp4",
+      "durationSec": 291,
+      "durationIso": "PT4M51S"
+    },
     {
       "id": "1f8100b63ea8",
       "feed": "vod",

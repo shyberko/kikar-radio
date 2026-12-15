@@ -1179,6 +1179,15 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "replacePrevious": false,
       "approvedAt": "2026-12-15T14:45:35.526Z"
+    },
+    "47cd6da7d476": {
+      "ruleId": "auto-ayom-bakikar",
+      "playlistKey": "shows",
+      "window": "day",
+      "windowStart": "2026-12-15T17:30:20.897Z",
+      "windowEnd": "2026-12-15T21:59:59.000Z",
+      "replacePrevious": true,
+      "approvedAt": "2026-12-15T17:30:20.897Z"
     }
   }
 }
