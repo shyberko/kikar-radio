@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:30:31.378Z",
+  "updatedAt": "2026-12-16T16:45:34.048Z",
   "items": [
+    {
+      "id": "49020be26c29",
+      "feed": "vod",
+      "title": "העקיצה של יעקב אשר לפרוש והפיצוץ מתחת לאדמה | היום בכיכר",
+      "link": "https://www.kikar.co.il/ayom-bakikar/yaakov-asher-deputy-interior-minister-2",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/yaakov-asher-deputy-interior-minister-2",
+      "pubDate": "2026-12-16T16:26:29.000Z",
+      "description": "חילופי האשמות חריפים בין מפלגת 'ישר!' לאופוזיציה סביב איראן והכנסת שוטרים פלסטינים לעזה | ח\"כ יעקב אשר נכנס רשמית לתפקידו כסגן שר הפנים ושיגר רמז מסקרן לח\"כ מאיר פרוש: \"כבוד השר בקרוב\" | וגם: הקמת צוות חקירה מיוחד בעקבות המהומות בירושלים, פגישת נשיא העליון עם חיות ופוגלמן לקראת הקמת ועדת החקירה, התחזית החורפית והתיעוד המותח מבטן האדמה • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/16/277aa7d0-f96c-11f1-baa5-9b45f55f1fa6__h1081_w1921.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/9f98f6bb-b796-4b8f-8549-15f5199aac7d/play_480p.mp4",
+      "durationSec": 264,
+      "durationIso": "PT4M24S"
+    },
     {
       "id": "ffe68a3fbdd7",
       "feed": "vod",
@@ -3449,36 +3464,6 @@
       "seriesSlug": "music",
       "seriesName": "מוזיקה",
       "mediaUrl": "https://stream.kikar.co.il/f34c63f4-8f81-4c71-b794-a4f954080724/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "408129790174",
-      "feed": "music",
-      "title": "חודשיים אחרי החתונה: אברהם יוסף הירש משחרר את ניגון החופה",
-      "link": "https://www.kikar.co.il/music/avraham-yosef-hirsch-wedding-niggun-release",
-      "guid": "https://www.kikar.co.il/music/avraham-yosef-hirsch-wedding-niggun-release",
-      "pubDate": "2026-11-01T16:37:31.000Z",
-      "description": "הזמר משחרר גרסת כיסוי מרגשת לניגון החופה של זופניק • ביצוע עם מקהלת נשמה | 'הניגון שעמדתי תחתיו לפני חודשיים' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/01/42e5ae20-d612-11f1-8b48-6da70f975cfe__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/2f529214-ba13-41d1-a2ff-c394f498e0cd/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "1cae80e7eab9",
-      "feed": "music",
-      "title": "\"לנשום\": המטפל הרגשי שהפך את התובנות שלו לשיר ויראלי",
-      "link": "https://www.kikar.co.il/music/mordechai-rot-linshom-new-single-ai-clip",
-      "guid": "https://www.kikar.co.il/music/mordechai-rot-linshom-new-single-ai-clip",
-      "pubDate": "2026-11-01T16:32:32.000Z",
-      "description": "המטפל הרגשי משיק שיר חדש עם קליפ AI מרהיב • מסר של שקט פנימי בתוך המרוץ היומי | 'לא משנה כמה בלאגן יש בחוץ - ברגע שאנחנו עוצרים ונושמים, הדברים מתחילים להסתדר' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/01/816a4710-d611-11f1-8b48-6da70f975cfe__h2160_w3840.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/455493eb-ccb4-4b7e-a557-a4c18eb5d6a0/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
     }
