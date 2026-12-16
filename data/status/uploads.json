@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:05:41.353Z",
+  "updatedAt": "2026-12-16T15:52:05.811Z",
   "lastRun": {
-    "startedAt": "2026-12-16T15:05:36.509Z",
-    "finishedAt": "2026-12-16T15:05:41.353Z",
+    "startedAt": "2026-12-16T15:51:35.538Z",
+    "finishedAt": "2026-12-16T15:52:05.811Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 12,
     "itemId": null,
-    "runId": "49827873533",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49827873533"
+    "runId": "49838124990",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49838124990"
   },
   "items": {
     "bd340631d488": {
@@ -3086,6 +3086,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-15T22:05:45.874Z"
+    },
+    "bfc1a10b9f69": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 278,
+      "azuraPath": "kikar-auto/vod/bfc1a10b9f69.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-16T15:52:05.605Z",
+      "durationSec": 780,
+      "title": "מציאות עגומה: אסור כדורגל, סרטים או תחביבים, נשאר לבחורים רק לעשן ולאכול",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-16T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
