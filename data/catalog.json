@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:15:28.251Z",
+  "updatedAt": "2026-12-16T12:30:26.279Z",
   "items": [
     {
       "id": "8a845a55d0a2",
@@ -3524,21 +3524,6 @@
       "seriesSlug": "music",
       "seriesName": "מוזיקה",
       "mediaUrl": "https://stream.kikar.co.il/0e923da2-3b22-4545-8c2f-e1c12cf472cb/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "6fdc29c02a4c",
-      "feed": "music",
-      "title": "שלושת הזמרים המובילים התאחדו: השיר שנולד מתוך אמונה",
-      "link": "https://www.kikar.co.il/music/bar-tzveri-benia-barby-avraham-yitzhak-yaakov",
-      "guid": "https://www.kikar.co.il/music/bar-tzveri-benia-barby-avraham-yitzhak-yaakov",
-      "pubDate": "2026-11-01T12:27:22.000Z",
-      "description": "שלושת הזמרים המובילים מתאחדים בפרויקט מיוחד של לומדי 'ותן חלקנו' • עמיר בניון מצטרף כאורח מיוחד | 'שיר שנולד מתוך אמונה ומבקש להגיע אל ליבו של כל יהודי' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/01/d2985f50-d5ee-11f1-a2c0-736dca7d6816__h3000_w3000.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/37fcc0c6-bb2c-49b8-9b2d-e8de3b26ba76/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
     }
