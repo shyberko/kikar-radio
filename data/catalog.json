@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:00:33.188Z",
+  "updatedAt": "2026-12-16T10:15:34.696Z",
   "items": [
     {
       "id": "8a845a55d0a2",
@@ -3541,21 +3541,6 @@
       "mediaUrl": "https://stream.kikar.co.il/37fcc0c6-bb2c-49b8-9b2d-e8de3b26ba76/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "2d20656937e6",
-      "feed": "music",
-      "title": "9 שנים, 500 ברגים וחלום אחד: עדי נתנאלי משיק את אוזניות האולפן הייחודיות שלו",
-      "link": "https://www.kikar.co.il/the-music-critic/tg9gkz",
-      "guid": "https://www.kikar.co.il/the-music-critic/tg9gkz",
-      "pubDate": "2026-11-01T10:06:49.000Z",
-      "description": "המוזיקאי ואיש הסאונד עדי נתנאלי, בראיון מיוחד לרגל השקת האוזניות החדשות והייחודיות מבית המותג שלו 'סינטי מיוזיק'. אוזניות האולפן שזוכות לשבחים מבכירי התעשייה (המבקר)",
-      "poster": "https://i.kikar.co.il/2026/06/07/5287a4c0-626b-11f1-87e0-2be9695c361e__h1080_w1920.png",
-      "seriesSlug": "the-music-critic",
-      "seriesName": "המבקר",
-      "mediaUrl": "https://stream.kikar.co.il/d2173c29-d07b-4fe6-96e8-855f5056cb18/play_480p.mp4",
-      "durationSec": 1636,
-      "durationIso": "PT27M16S"
     }
   ]
 }
