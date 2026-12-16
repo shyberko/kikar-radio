@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:30:44.266Z",
+  "updatedAt": "2026-12-16T17:37:22.672Z",
   "items": [
     {
       "id": "49020be26c29",
@@ -3436,21 +3436,6 @@
       "mediaUrl": "https://stream.kikar.co.il/ead1c8d7-3624-47e6-b292-88705353911c/play_480p.mp4",
       "durationSec": 200,
       "durationIso": "PT3M20S"
-    },
-    {
-      "id": "18765d2400fa",
-      "feed": "music",
-      "title": "שמחה בירנהאק ומוישי כהנא בקליפ חדש שיגרום לכם לרקוד",
-      "link": "https://www.kikar.co.il/music/simcha-birnhack-moishy-kahana-simcha-beat-new-clip",
-      "guid": "https://www.kikar.co.il/music/simcha-birnhack-moishy-kahana-simcha-beat-new-clip",
-      "pubDate": "2026-11-01T17:31:54.000Z",
-      "description": "הזמרים משיקים קליפ מדליק ומקפיץ • לחן של מוישי כהנא על המילים 'להשם הארץ ומלואה' | מציגים את האולפן החדש של מוישי (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/01/cce34950-d619-11f1-8b48-6da70f975cfe__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/69d12951-d056-4870-ab27-1980b5d90a6e/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
