@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:45:32.017Z",
+  "updatedAt": "2026-12-16T16:15:34.656Z",
   "items": [
+    {
+      "id": "ffe68a3fbdd7",
+      "feed": "vod",
+      "title": "יעקב אשר על מאחורי הקלעים של הקמת ממשלת השינוי: \"מלחמת הדת קיבלה פסק זמן לארבע שנים\"",
+      "link": "https://www.kikar.co.il/interviews/yaakov-asher-change-government-formation-pause",
+      "guid": "https://www.kikar.co.il/interviews/yaakov-asher-change-government-formation-pause",
+      "pubDate": "2026-12-16T16:00:00.000Z",
+      "description": "בריאיון ראשון ותקיף מאז כניסתו ללשכת שר הפנים, מתייצב יו\"ר יהדות התורה סגן השר ח\"כ יעקב אשר לאחד על אחד עם פרשן 'כיכר' ישי כהן: על המעמד החדש כסגן שר במעמד שר, השיחות הישירות עם גדי איזנקוט, הפגישות האחרונות עם בנימין נתניהו, האולטימטום סביב חוק הגיוס, הערבויות, השותפות עם לפיד, גולן וליברמן, החשש מפסיקת בג\"ץ, הקרע הפנימי בסיעה מול פרוש ושטארק - והאזהרה: \"אין ביטוח שנצליח\" | צפו בריאיון (חרדים)",
+      "poster": "https://i.kikar.co.il/2026/12/16/4aa5d2b0-f94f-11f1-baa5-9b45f55f1fa6__h1080_w1920.png",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/ebe128e6-c83e-4429-8248-f4a8225e57af/play_480p.mp4",
+      "durationSec": 1975,
+      "durationIso": "PT32M55S"
+    },
     {
       "id": "bfc1a10b9f69",
       "feed": "vod",
@@ -3494,36 +3509,6 @@
       "seriesSlug": "music",
       "seriesName": "מוזיקה",
       "mediaUrl": "https://stream.kikar.co.il/3acec1e3-d098-463a-8384-8f0075765bad/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "5b61861666a2",
-      "feed": "vod",
-      "title": "אכזריות: כך נגמר ריב חמולות | בן גביר לחרדים: אל תפלו בפח של השמאל",
-      "link": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-israel-9",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-israel-9",
-      "pubDate": "2026-11-01T16:06:55.000Z",
-      "description": "איזנקוט בוחן ממשלת מיעוט בהימנעות יהדות התורה ורע\"מ | השב\"כ חוקר חשד: חבר כנסת מהרשימה המשותפת קיבל מאות אלפי שקלים מקטר | בן גביר באזהרה דחופה לחרדים | נפתלי דחבש משחזר באולפן \"כיכר\" את החוויה בכלא הצבאי | מעצר רביעי בפרשת ההתעללות באריאל: 187 מקרי אלימות למטפלת אחת במעון לוצ'יק |והתיעוד הקיצוני היומי - אחרי התחזית | צפו (היום בכיכר)",
-      "poster": "https://i.kikar.co.il/2026/11/01/5dfb06c0-d60c-11f1-b50f-fd47920eb32d__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/73761e6a-aa89-42d5-adec-d080b5111934/play_480p.mp4",
-      "durationSec": 214,
-      "durationIso": "PT3M34S"
-    },
-    {
-      "id": "60a8d47a9878",
-      "feed": "music",
-      "title": "דחה דחיתני: הלהיט שנולד לפישי רכטשפר אחרי שבוע של הלל",
-      "link": "https://www.kikar.co.il/music/fishi-rechtshaper-dacha-dachitani-new-single",
-      "guid": "https://www.kikar.co.il/music/fishi-rechtshaper-dacha-dachitani-new-single",
-      "pubDate": "2026-11-01T16:05:58.000Z",
-      "description": "הזמר משיק את הלהיט שנולד באסרו חג סוכות • ניגון גראדז'יסק עם מסר של אמונה וחיזוק | 'גם כשנדמה שעומדים ליפול - אפשר לפנות לקב\"ה' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/01/f2094a10-d60d-11f1-b50f-fd47920eb32d__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/3928faa3-522a-4a48-a0d5-5f4d0872e74f/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
     }
