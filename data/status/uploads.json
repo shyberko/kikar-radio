@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:06:09.629Z",
+  "updatedAt": "2026-12-16T18:05:49.654Z",
   "lastRun": {
-    "startedAt": "2026-12-16T16:06:03.538Z",
-    "finishedAt": "2026-12-16T16:06:09.629Z",
+    "startedAt": "2026-12-16T18:05:34.574Z",
+    "finishedAt": "2026-12-16T18:05:49.654Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 13,
     "itemId": null,
-    "runId": "49841253074",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49841253074"
+    "runId": "49867224534",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/49867224534"
   },
   "items": {
     "bd340631d488": {
@@ -3098,6 +3098,23 @@
       "durationSec": 780,
       "title": "מציאות עגומה: אסור כדורגל, סרטים או תחביבים, נשאר לבחורים רק לעשן ולאכול",
       "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-16T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "49020be26c29": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 279,
+      "azuraPath": "kikar-auto/vod/49020be26c29.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-16T18:05:49.452Z",
+      "durationSec": 264,
+      "title": "העקיצה של יעקב אשר לפרוש והפיצוץ מתחת לאדמה | היום בכיכר",
+      "seriesSlug": "ayom-bakikar",
       "feed": "vod",
       "windowEnd": "2026-12-16T21:59:59.000Z",
       "errorCode": null,
