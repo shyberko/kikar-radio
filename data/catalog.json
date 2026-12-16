@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:15:26.126Z",
+  "updatedAt": "2026-12-16T15:30:29.887Z",
   "items": [
+    {
+      "id": "bfc1a10b9f69",
+      "feed": "vod",
+      "title": "מציאות עגומה: אסור כדורגל, סרטים או תחביבים, נשאר לבחורים רק לעשן ולאכול",
+      "link": "https://www.kikar.co.il/davar-rishon/grim-reality-students-left-smoking-eating",
+      "guid": "https://www.kikar.co.il/davar-rishon/grim-reality-students-left-smoking-eating",
+      "pubDate": "2026-12-16T15:23:47.000Z",
+      "description": "מהשריפה במגדל בירושלים ללא אישורי הבטיחות כבאות ועד לתאונת הפגע וברח בעמק הארזים | מההתבטאויות סביב עזה והחוק בכנסת ועד לסיגריות האלקטרוניות | היום בדבר ראשון עם משה מנס עסקנו במגוון נושאים. וגם ראיון מחכים עם תום בוקאי סביב נושא בטיחות הביטקויין ותביעת הענק בניו יורק | וגם: המחסור בתחביבים ובמסגרות פנאי לנערים מהמגזר (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/16/01be8f20-f958-11f1-af53-e5754abe472d__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/2c8b2e3c-07ef-428c-92f7-b498eb305c45/play_480p.mp4",
+      "durationSec": 780,
+      "durationIso": "PT13M"
+    },
     {
       "id": "8a845a55d0a2",
       "feed": "vod",
