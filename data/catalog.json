@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:45:32.148Z",
+  "updatedAt": "2026-12-17T12:00:27.673Z",
   "items": [
     {
       "id": "49020be26c29",
@@ -3436,21 +3436,6 @@
       "mediaUrl": "https://stream.kikar.co.il/374029e6-7940-4da3-970e-043b1984385b/play_480p.mp4",
       "durationSec": 695,
       "durationIso": "PT11M35S"
-    },
-    {
-      "id": "f2acba8581f5",
-      "feed": "vod",
-      "title": "\"שותף לדף\" | הרב משה יודלוב בהדרכה ללימוד גמרא: למה חובה להכיר את המושגים? • צפו",
-      "link": "https://www.kikar.co.il/studio-kikar/talmud-study-concepts-guide",
-      "guid": "https://www.kikar.co.il/studio-kikar/talmud-study-concepts-guide",
-      "pubDate": "2026-11-02T12:00:00.000Z",
-      "description": "במשך עשרות שנים, הרב משה יודלוב, מלמד גמרא במסגרות שונות ואף ייסד מכון חינוכי שמסייע בהדרכה למי שמתקשים בכך | עכשיו, בסדרה חדשה ב'כיכר השבת', מגיש הרב יודלוב הדרכה מיוחדת שתסייע לכם לעזור לילד שלכם בלימוד הגמרא | בפרק התשיעי: בלי להכיר את המושגים - אי אפשר להבין את הסוגיה • צפו (חרדים)",
-      "poster": "https://i.kikar.co.il/2026/08/13/9a5ba9a0-9712-11f1-ab08-91316f97660d__h1080_w1920.jpg",
-      "seriesSlug": "studio-kikar",
-      "seriesName": "אולפן כיכר",
-      "mediaUrl": "https://stream.kikar.co.il/ead1c8d7-3624-47e6-b292-88705353911c/play_480p.mp4",
-      "durationSec": 200,
-      "durationIso": "PT3M20S"
     }
   ]
 }
