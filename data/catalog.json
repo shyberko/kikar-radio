@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:15:35.401Z",
+  "updatedAt": "2026-12-17T11:30:31.099Z",
   "items": [
     {
       "id": "49020be26c29",
@@ -46,6 +46,21 @@
       "mediaUrl": "https://stream.kikar.co.il/2c8b2e3c-07ef-428c-92f7-b498eb305c45/play_480p.mp4",
       "durationSec": 780,
       "durationIso": "PT13M"
+    },
+    {
+      "id": "fb92278f17f9",
+      "feed": "music",
+      "title": "שמוליק סוכות חושף: הזעקה של ר' אהרן הגדול מקרלין מקבלת לחן חדש",
+      "link": "https://www.kikar.co.il/music/shmuel-sukot-rabbi-aharon-hagadol-single",
+      "guid": "https://www.kikar.co.il/music/shmuel-sukot-rabbi-aharon-hagadol-single",
+      "pubDate": "2026-12-16T14:41:49.000Z",
+      "description": "שמוליק סוכות משיק סינגל ראשון מתוך אלבומו השלישי • השיר מבוסס על זעקתו של ר' אהרן הגדול מקרלין על קדושת השבת | צפו בקליפ (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/16/8ea18c70-f95e-11f1-baa5-9b45f55f1fa6__h480_w1063.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/534be4a4-b35d-47c6-9eb8-06eb1c5d1f62/play_480p.mp4",
+      "durationSec": 228,
+      "durationIso": "PT3M48S"
     },
     {
       "id": "8a845a55d0a2",
