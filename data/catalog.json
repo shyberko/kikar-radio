@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:15:27.187Z",
+  "updatedAt": "2026-12-17T14:30:35.626Z",
   "items": [
     {
       "id": "1571506df804",
@@ -3436,21 +3436,6 @@
       "mediaUrl": "https://stream.kikar.co.il/4780229e-6498-49d6-a270-f193b13ba7da/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "296b7b1f31ba",
-      "feed": "vod",
-      "title": "\"ארבע שעות ישבתי באוטו ומיררתי בבכי\": הווידוי החשוף של היתום",
-      "link": "https://www.kikar.co.il/davar-rishon/spiritual-life-lessons-grief-politics",
-      "guid": "https://www.kikar.co.il/davar-rishon/spiritual-life-lessons-grief-politics",
-      "pubDate": "2026-11-02T14:15:28.000Z",
-      "description": "שנה לפטירת אביו ז\"ל שוקי סלומון משתף על ההתפרקות בדמעות באוטו | הזעקה נגד האלימות המשטרתית ומעצר חתן ב'שבע ברכות' | הדילמה הפוליטית מול הימין והציבור הערבי, והסכנות הנסתרות שבזריקות ההרזיה | שיחה גלויה, כואבת ומחזקת וגם 'פנינת הדף היומי' (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/02/9f274b90-d6c5-11f1-b1fd-539390ec7b94__h1080_w1920.png",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/1e1beb74-02e9-4f39-8722-ba0214b4090b/play_480p.mp4",
-      "durationSec": 2897,
-      "durationIso": "PT48M17S"
     }
   ]
 }
