@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:15:32.412Z",
+  "updatedAt": "2026-12-17T12:30:35.417Z",
   "items": [
     {
       "id": "49020be26c29",
@@ -3421,21 +3421,6 @@
       "mediaUrl": "https://stream.kikar.co.il/1e1beb74-02e9-4f39-8722-ba0214b4090b/play_480p.mp4",
       "durationSec": 2897,
       "durationIso": "PT48M17S"
-    },
-    {
-      "id": "615f359c6450",
-      "feed": "vod",
-      "title": "נתניהו לוחץ לתקוף, טראמפ מהסס: האם ארה\"ב בדרך לתקיפה באיראן כבר בימים הקרובים?",
-      "link": "https://www.kikar.co.il/news-interviews/us-iran-military-strike-trump-netanyahu",
-      "guid": "https://www.kikar.co.il/news-interviews/us-iran-military-strike-trump-netanyahu",
-      "pubDate": "2026-11-02T12:30:18.000Z",
-      "description": "ערב בחירות האמצע בארצות הברית, המתיחות במזרח התיכון מגיעה לנקודת רתיחה על רקע הדיווחים כי הנשיא דונלד טראמפ שוקל להורות על תקיפה באיראן מיד עם סגירת הקלפיות • בריאיון מיוחד באולפן 'כיכר השבת', עושה המומחה לאסטרטגיה וביטחון ד\"ר שי הר-צבי סדר בשלוש האפשרויות הניצבות על שולחנו של הבית הלבן, מזהיר מפני הסכם גרוע לישראל ומעריך: האם ומתי תצא לדרך מתקפה צבאית? • צפו בריאיון המלא (צבא וביטחון)",
-      "poster": "https://i.kikar.co.il/2026/11/02/c2db0000-d6ab-11f1-b1fd-539390ec7b94__h1080_w1920.png",
-      "seriesSlug": "news-interviews",
-      "seriesName": "ראיונות חדשותיים",
-      "mediaUrl": "https://stream.kikar.co.il/374029e6-7940-4da3-970e-043b1984385b/play_480p.mp4",
-      "durationSec": 695,
-      "durationIso": "PT11M35S"
     }
   ]
 }
