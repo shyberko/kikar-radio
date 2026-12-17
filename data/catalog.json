@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:00:18.722Z",
+  "updatedAt": "2026-12-17T17:15:20.775Z",
   "items": [
+    {
+      "id": "99bdf26e0180",
+      "feed": "vod",
+      "title": "אריה דרעי משיב ליעקב אשר על הכניסה לממשלה: \"שלא ייתן לי מוסר - חובת ההוכחה היא עליו\"",
+      "link": "https://www.kikar.co.il/interviews/deri-responds-to-asher-government-entry",
+      "guid": "https://www.kikar.co.il/interviews/deri-responds-to-asher-government-entry",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "description": "בריאיון מקיף לישי כהן מנתח יו\"ר ש\"ס אריה דרעי את הסיבות לירידת ש\"ס לשישה מנדטים, הפקת הלקחים והחזרה לשטח, חושף את הכוונה להקים ועדות רבנים ברחבי הארץ,מתייחס לההחלטה להישאר באופוזיציה, הצביעות של גוש השינוי ביחס לחרדים וחושף כי עד לרגע זה לא קיבל כל פניה מאיזנקוט |הריאיון המלא (חרדים)",
+      "poster": "https://i.kikar.co.il/2026/12/17/9df7a9e0-fa1f-11f1-af53-e5754abe472d__h1080_w1920.png",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/e2fd4bae-323c-4e40-bbbe-aa9284365b3c/play_480p.mp4",
+      "durationSec": 1861,
+      "durationIso": "PT31M1S"
+    },
     {
       "id": "1e21e98a3678",
       "feed": "vod",
