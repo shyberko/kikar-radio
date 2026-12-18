@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:00:23.644Z",
+  "updatedAt": "2026-12-18T13:15:36.670Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3376,21 +3376,6 @@
       "mediaUrl": "https://stream.kikar.co.il/4e7a9f46-3763-4b01-8b2b-2349f4505872/play_480p.mp4",
       "durationSec": 2765,
       "durationIso": "PT46M5S"
-    },
-    {
-      "id": "0b9fbb37ce85",
-      "feed": "music",
-      "title": "יוסי רוטנר משיק סינגל פופ על דברי הרמח\"ל: \"להתענג על השם\"",
-      "link": "https://www.kikar.co.il/music/yossi-rotner-lehitaneg-al-hashem-new-single",
-      "guid": "https://www.kikar.co.il/music/yossi-rotner-lehitaneg-al-hashem-new-single",
-      "pubDate": "2026-11-03T13:13:58.000Z",
-      "description": "הזמר משיק סינגל פופ אנרגטי לעונת החורף • מבוסס על דברי הרמח\"ל ממסילת ישרים | בהפקת אבישי אוזן (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/03/3720da20-d788-11f1-acf7-bbfa134d3ef7__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/3cb34de4-4bf9-4503-9d8c-cb7e99066405/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
