@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T12:00:38.473Z",
+  "updatedAt": "2026-12-18T12:15:34.004Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3389,21 +3389,6 @@
       "seriesSlug": "music",
       "seriesName": "מוזיקה",
       "mediaUrl": "https://stream.kikar.co.il/3cb34de4-4bf9-4503-9d8c-cb7e99066405/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "2280c240c777",
-      "feed": "music",
-      "title": "שמואל לולי בסינגל חדש שיגרום לכם לקום מהמיטה: 'לקום למניין זה לעניין'",
-      "link": "https://www.kikar.co.il/music/shmuel-luli-lakom-laminyan-ze-leinyan-new-single",
-      "guid": "https://www.kikar.co.il/music/shmuel-luli-lakom-laminyan-ze-leinyan-new-single",
-      "pubDate": "2026-11-03T12:05:08.000Z",
-      "description": "הליצן הרפואי משיק סינגל חורפי מקפיץ • הלחין את השיר בשבת שירה בסיני אחרי ששאלו אותו איך מצליח לקום מוקדם | עיבוד סוחף ומלא אנרגיה (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/03/257a1b10-d779-11f1-acf7-bbfa134d3ef7__h941_w1672.png",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/b5cd80d7-42a7-4632-bdc4-e6a1d2787a38/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
     }
