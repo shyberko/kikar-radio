@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:45:29.505Z",
+  "updatedAt": "2026-12-18T18:00:34.479Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3316,21 +3316,6 @@
       "mediaUrl": "https://stream.kikar.co.il/5131e9c7-5800-4285-ad2e-f5c79433afbd/play_480p.mp4",
       "durationSec": 1725,
       "durationIso": "PT28M45S"
-    },
-    {
-      "id": "989124f045e5",
-      "feed": "vod",
-      "title": "איש 'הפלג' השווה שוטרים ל\"מחבלי נוח'בה\" - וחטף אש ודרישה לזרוק אותו מהאולפן • 'כיפות שחורות'",
-      "link": "https://www.kikar.co.il/kipot-shchorot/haplug-police-nuhba-comparison-controversy",
-      "guid": "https://www.kikar.co.il/kipot-shchorot/haplug-police-nuhba-comparison-controversy",
-      "pubDate": "2026-11-03T18:00:00.000Z",
-      "description": "עימות חסר תקדים בתוכנית 'כיפות שחורות': ישראל טרופר מ'הפלג הירושלמי' טען כי שוטר שיורה רימון בכינון ישיר למפגינים \"מתנהג כמו נוח'בה\", ועורר זעם עצום בקרב חברי הפאנל: \"אתה בוגד, צריך להעיף אותך מפה על טיל\", ומה הוא השיב למגיש שביקש ממנו לחזור בו? | וגם, קרב המוחות הפוליטי אחרי הבחירות, מה באמת קרה עם קולות ש\"ס והתגובות לסרטון הכואב של האב שקרא לגדי איזנקוט בוגד ושהוא רצח את הבן שלו • צפו (כיפות שחו",
-      "poster": "https://i.kikar.co.il/2026/11/03/aa187bb0-d79b-11f1-b172-f91203888350__h1080_w1920.jpg",
-      "seriesSlug": "kipot-shchorot",
-      "seriesName": "כיפות שחורות",
-      "mediaUrl": "https://stream.kikar.co.il/57d71d8c-d6f1-4108-af43-029d76b92f94/play_480p.mp4",
-      "durationSec": 2394,
-      "durationIso": "PT39M54S"
     }
   ]
 }
