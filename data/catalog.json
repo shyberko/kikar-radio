@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:00:34.883Z",
+  "updatedAt": "2026-12-18T16:15:35.371Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3346,21 +3346,6 @@
       "mediaUrl": "https://stream.kikar.co.il/80f74a94-7fd0-4568-8b4b-dbafdbbcb982/play_480p.mp4",
       "durationSec": 189,
       "durationIso": "PT3M9S"
-    },
-    {
-      "id": "fc176d56abef",
-      "feed": "vod",
-      "title": "עיני הציבור נשואות לדרעי ואשר: חובתכם למצות את המו\"מ עם גוש השינוי בכדי להציל את עולם התורה",
-      "link": "https://www.kikar.co.il/interviews/tnx9j2",
-      "guid": "https://www.kikar.co.il/interviews/tnx9j2",
-      "pubDate": "2026-11-03T16:03:09.000Z",
-      "description": "\"עולם התורה לפני הכל\"; כשממשלת \"ימין מלא-מלא\" נכשלה ובימיה לומדי התורה הפכו לעבריינים, ובזמן שגוש השינוי חושף צביעות ומזגזג מ\"חוק השתמטות\" ל\"חוק הסדרה\" רק כדי להפיל את נתניהו - נציגי הציבור חייבים להבין שנתניהו הוא אמצעי ולא מטרה • עם מפלגת ש\"ס שמשוחררת מהחיבוק של הליכוד, גיבוי מפורש מגדולי ישראל, ומתווה איזנקוט שמהווה בסיס להבנות: דרעי ואשר חייבים ללכת עד הסוף | צפו בפרשנות של ישי כהן (אולפן)",
-      "poster": "https://i.kikar.co.il/2026/11/03/9cd6b050-d77f-11f1-acf7-bbfa134d3ef7__h702_w1221.png",
-      "seriesSlug": "interviews",
-      "seriesName": "הריאיונות",
-      "mediaUrl": "https://stream.kikar.co.il/77a4e7d2-cfc4-4dea-9f0e-36ddd8cc6ec3/play_480p.mp4",
-      "durationSec": 516,
-      "durationIso": "PT8M36S"
     }
   ]
 }
