@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:05:47.457Z",
+  "updatedAt": "2026-12-18T22:05:41.991Z",
   "lastRun": {
-    "startedAt": "2026-12-18T21:05:43.099Z",
-    "finishedAt": "2026-12-18T21:05:47.457Z",
+    "startedAt": "2026-12-18T22:05:38.634Z",
+    "finishedAt": "2026-12-18T22:05:41.991Z",
     "ok": true,
     "uploaded": 0,
     "failed": 0,
-    "removed": 0,
-    "held": 0,
-    "reassigned": 13,
+    "removed": 8,
+    "held": 5,
+    "reassigned": 0,
     "itemId": null,
-    "runId": "50388167894",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50388167894"
+    "runId": "50398070473",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50398070473"
   },
   "items": {
     "bd340631d488": {
@@ -2796,7 +2796,8 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "77b28b21f138": {
       "state": "active",
@@ -2813,7 +2814,8 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "caff96095fac": {
       "state": "active",
@@ -2830,7 +2832,8 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "39d6bf220b48": {
       "state": "active",
@@ -2847,7 +2850,8 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "ddcab05fef17": {
       "state": "active",
@@ -2864,7 +2868,8 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": null,
+      "heldForRotation": true
     },
     "39e6cb4f5ed8": {
       "state": "expired",
@@ -2901,7 +2906,7 @@
       "removedAt": "2026-12-13T22:05:43.287Z"
     },
     "599eb22e2d11": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 267,
       "azuraPath": "kikar-auto/music/599eb22e2d11.mp3",
@@ -2915,10 +2920,10 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:38.695Z"
     },
     "f019c8d2d52c": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 268,
       "azuraPath": "kikar-auto/music/f019c8d2d52c.mp3",
@@ -2932,10 +2937,10 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:39.110Z"
     },
     "eae0b46a3a0e": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 269,
       "azuraPath": "kikar-auto/music/eae0b46a3a0e.mp3",
@@ -2949,10 +2954,10 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:39.508Z"
     },
     "437293dcb3e1": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 270,
       "azuraPath": "kikar-auto/music/437293dcb3e1.mp3",
@@ -2966,10 +2971,10 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:39.884Z"
     },
     "857090bffdbd": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 271,
       "azuraPath": "kikar-auto/music/857090bffdbd.mp3",
@@ -2983,7 +2988,7 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:40.274Z"
     },
     "ad55e10fb1c1": {
       "state": "expired",
@@ -3020,7 +3025,7 @@
       "removedAt": "2026-12-14T22:05:47.120Z"
     },
     "a023280d94fe": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 274,
       "azuraPath": "kikar-auto/music/a023280d94fe.mp3",
@@ -3034,7 +3039,7 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:40.653Z"
     },
     "b2ef22799f50": {
       "state": "expired",
@@ -3054,7 +3059,7 @@
       "removedAt": "2026-12-15T22:05:45.122Z"
     },
     "6c0d87a4445f": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 276,
       "azuraPath": "kikar-auto/music/6c0d87a4445f.mp3",
@@ -3068,7 +3073,7 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:41.036Z"
     },
     "47cd6da7d476": {
       "state": "expired",
@@ -3122,7 +3127,7 @@
       "removedAt": "2026-12-16T22:56:54.304Z"
     },
     "fb92278f17f9": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 280,
       "azuraPath": "kikar-auto/music/fb92278f17f9.mp3",
@@ -3136,7 +3141,7 @@
       "windowEnd": "2026-12-18T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-18T22:05:41.411Z"
     },
     "1e21e98a3678": {
       "state": "expired",
