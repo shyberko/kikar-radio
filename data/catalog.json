@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:45:41.242Z",
+  "updatedAt": "2026-12-18T15:00:33.969Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3361,21 +3361,6 @@
       "mediaUrl": "https://stream.kikar.co.il/77a4e7d2-cfc4-4dea-9f0e-36ddd8cc6ec3/play_480p.mp4",
       "durationSec": 516,
       "durationIso": "PT8M36S"
-    },
-    {
-      "id": "3ca0133794a7",
-      "feed": "vod",
-      "title": "גוש נתניהו מת? החשיפה שמטלטלת את הפוליטיקה הישראלית",
-      "link": "https://www.kikar.co.il/davar-rishon/haredi-coalition-political-shift",
-      "guid": "https://www.kikar.co.il/davar-rishon/haredi-coalition-political-shift",
-      "pubDate": "2026-11-03T14:59:18.000Z",
-      "description": "המגעים השקטים מאחורי הקלעים, הזיגזג של ליברמן וברק, והטרגדיה המזעזעת של הגופה המוחזקת באוקראינה | משה מנס וישראל מאיר בתוכנית יומית עם וויכוח פיצוצים על גיוס בחורי ישיבות | מונולוג חסר תקדים של הפרשן ישי כהן שמטלטל את הציבור החרדי והפוליטי | וגם חלות מסוכנות עם אקונומיקה והשטח הסגור של חסידות שובו בנים (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/03/c82f9810-d794-11f1-b172-f91203888350__h1080_w1920.png",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/4e7a9f46-3763-4b01-8b2b-2349f4505872/play_480p.mp4",
-      "durationSec": 2765,
-      "durationIso": "PT46M5S"
     }
   ]
 }
