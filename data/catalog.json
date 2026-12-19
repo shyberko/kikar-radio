@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:15:22.149Z",
+  "updatedAt": "2026-12-19T17:30:26.584Z",
   "items": [
+    {
+      "id": "d8c5778540ec",
+      "feed": "vod",
+      "title": "הסבל של הבחור המצטיין וההתעלמות של הצוות בישיבה | 'שותף לדף', פרק שני",
+      "link": "https://www.kikar.co.il/studio-kikar/rabbi-yudlov-yeshiva-student-vision-focus",
+      "guid": "https://www.kikar.co.il/studio-kikar/rabbi-yudlov-yeshiva-student-vision-focus",
+      "pubDate": "2026-12-19T17:15:00.000Z",
+      "description": "בפינת \"שותף לדף\" ב'כיכר השבת' משתף הרב משה יודלוב במקרה בלתי נשכח של בחור מצטיין שלא הבין למה השורות של הגמרא זזות מולו, עד שהוא נאלץ להעתיק את המפרשים כדי לקלוט את הנלמד - ובתוך שבועיים השתנו חייו • צפו (שותף לדף)",
+      "poster": "https://i.kikar.co.il/2026/11/16/633b0280-e1c3-11f1-a0b2-8bfb8af89af3__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/a2785bcc-ca57-4859-a2ad-9e6a87c100e5/play_480p.mp4",
+      "durationSec": 146,
+      "durationIso": "PT2M26S"
+    },
     {
       "id": "167f01caba39",
       "feed": "vod",
