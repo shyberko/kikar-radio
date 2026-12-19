@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:15:35.351Z",
+  "updatedAt": "2026-12-19T16:30:33.003Z",
   "items": [
+    {
+      "id": "167f01caba39",
+      "feed": "vod",
+      "title": "5 תעלומות היסטוריות מטורפות; עימות חריף על גיוס וזהות, ודירוג סוכני ה-AI שמסעיר את הרשת",
+      "link": "https://www.kikar.co.il/davar-rishon/mysteries-conscription-debate-ai-ranking-viral",
+      "guid": "https://www.kikar.co.il/davar-rishon/mysteries-conscription-debate-ai-ranking-viral",
+      "pubDate": "2026-12-19T16:25:00.000Z",
+      "description": "200 אלף דולר, מצנחים ושטרות רקובים: התעלומות ההיסטוריות שמסרבות להיסגר | הצ'אט כבר לא מחכה לכם: אלחנן טוויג על סוכני הבינה המלאכותית שמנהלים מיילים, מנויים ושגרות | 25 שכיבות סמיכה בגיל 98 ובלם אחד מציל חיים - הרגעים הקטנים והגדולים של השראה מהחיים |מה עושים כשהאבא אומר למחוק את התמונות? הצלם אריאל רבינסקי בריאיון מרתק (דבר השבוע)",
+      "poster": "https://i.kikar.co.il/2026/12/18/46d87a10-fadb-11f1-baa5-9b45f55f1fa6__h747_w1406.png",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/579d893f-335b-433b-a137-ea6d5de1e0e9/play_480p.mp4",
+      "durationSec": 3024,
+      "durationIso": "PT50M24S"
+    },
     {
       "id": "99bdf26e0180",
       "feed": "vod",
