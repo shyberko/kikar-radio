@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:05:30.564Z",
+  "updatedAt": "2026-12-19T17:07:18.578Z",
   "lastRun": {
-    "startedAt": "2026-12-19T16:05:30.279Z",
-    "finishedAt": "2026-12-19T16:05:30.564Z",
+    "startedAt": "2026-12-19T17:05:28.603Z",
+    "finishedAt": "2026-12-19T17:07:18.578Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 5,
     "reassigned": 0,
     "itemId": null,
-    "runId": "50508728510",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50508728510"
+    "runId": "50514931675",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50514931675"
   },
   "items": {
     "bd340631d488": {
@@ -3159,6 +3159,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-17T22:06:08.806Z"
+    },
+    "167f01caba39": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 282,
+      "azuraPath": "kikar-auto/vod/167f01caba39.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-19T17:07:18.398Z",
+      "durationSec": 3024,
+      "title": "5 תעלומות היסטוריות מטורפות; עימות חריף על גיוס וזהות, ודירוג סוכני ה-AI שמסעיר את הרשת",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-19T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
