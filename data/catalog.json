@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:30:38.645Z",
+  "updatedAt": "2026-12-19T14:45:38.008Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3301,21 +3301,6 @@
       "mediaUrl": "https://stream.kikar.co.il/5356d418-bc1a-4261-a8a7-9a37a01914a5/play_480p.mp4",
       "durationSec": 792,
       "durationIso": "PT13M12S"
-    },
-    {
-      "id": "dbfc7d1df079",
-      "feed": "vod",
-      "title": "\"הדור הזה נהיה בית משוגעים\" הרב שתוקף את מי שמבקש תמונה בשידוכים | 54 ימים של ביזיון המת",
-      "link": "https://www.kikar.co.il/davar-rishon/shidduch-photos-controversy-burial-delay",
-      "guid": "https://www.kikar.co.il/davar-rishon/shidduch-photos-controversy-burial-delay",
-      "pubDate": "2026-11-04T14:33:14.000Z",
-      "description": "הרב רוזנבלום זעק, השדכן מודה: \"התמונות בשידוכים עושות לנו שחור בעיניים\" | מיץ לימון על הפרצוף: למה האנשים הכי טיפשים בטוחים ב-100% שמה שהם עושים נכון? | גיהנום באומן: 7 יתומים מחכים לאבא והמשטרה האוקראינית משחקת בגופה | מסכת בכורות מ\"ז: הנשמה מתחלפת בגיור – אבל מה קורה לגוף? (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/04/5f8d9800-d859-11f1-b172-f91203888350__h768_w1368.webp",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/5131e9c7-5800-4285-ad2e-f5c79433afbd/play_480p.mp4",
-      "durationSec": 1725,
-      "durationIso": "PT28M45S"
     }
   ]
 }
