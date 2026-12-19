@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:00:25.983Z",
+  "updatedAt": "2026-12-19T18:15:19.757Z",
   "items": [
+    {
+      "id": "76117b8bd2b7",
+      "feed": "vod",
+      "title": "ראיון עם מגיש 'כיכר' על בחור ישיבה בעולם התקשורת, על אגו ועל שידוכים | צפו",
+      "link": "https://www.kikar.co.il/vod/kikar-host-interview-yeshiva-media-shidduchim",
+      "guid": "https://www.kikar.co.il/vod/kikar-host-interview-yeshiva-media-shidduchim",
+      "pubDate": "2026-12-19T18:11:35.000Z",
+      "description": "הוא שחקן ואיש תקשורת צעיר, מגיש בכיכר השבת ובמקביל לומד בישיבה ואף מוסר שיעור בסמוך לישיבה שלו | בפרק החדש של 'בודד ליין' הוא מספר על הדרך שהובילה אותו לבמה, ועל השאלה איך בחור שהגדיר את עצמו תמיד כבחור ישיבה נכנס לעולם השידוכים עם קריירה בתקשורת | על בית הספר למשחק שמול הישיבה, על ההבדל בין אהבה לאגו, על הוויכוח אם אושר תלוי רק באדם עצמו ועל הבחורה שהוא מחפש: בעלת ראש פתוח יותר | צפו בשיחה המלאה ",
+      "poster": "https://i.kikar.co.il/2026/11/30/e8e187d0-ecbb-11f1-8b15-05931ffb3877__h1080_w1920.jpg",
+      "seriesSlug": "vod",
+      "seriesName": "VOD",
+      "mediaUrl": "https://stream.kikar.co.il/2f418490-fea3-43c9-be3a-c767d9f06590/play_480p.mp4",
+      "durationSec": 2961,
+      "durationIso": "PT49M21S"
+    },
     {
       "id": "d8c5778540ec",
       "feed": "vod",
@@ -3256,36 +3271,6 @@
       "mediaUrl": "https://stream.kikar.co.il/7b773d6f-220b-42d1-8747-ab5f996aa48d/play_480p.mp4",
       "durationSec": 3916,
       "durationIso": "PT1H5M16S"
-    },
-    {
-      "id": "011cc84c37ce",
-      "feed": "music",
-      "title": "המלחין של 'בן פייגא' חוזר: סינגל חדש מלא כיסופים לשבת",
-      "link": "https://www.kikar.co.il/music/meir-rosenberg-vo-bistu-new-single",
-      "guid": "https://www.kikar.co.il/music/meir-rosenberg-vo-bistu-new-single",
-      "pubDate": "2026-11-04T18:05:24.000Z",
-      "description": "היוצר והמלחין משחרר סינגל חדש מלא כיסופים • זעקה כנה מתוך הלב אל קדושת השבת | 'געגוע צורב אל הקרבה לה׳' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/04/1f336e30-d87a-11f1-b172-f91203888350__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/528bdde1-2c9c-4f86-81fc-79a85aea1f13/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "aa5f016572f0",
-      "feed": "music",
-      "title": "ישראל אדלר משיק קליפ מרגש: 'א געשעפט' - השיר שאביו ז\"ל עוד הספיק לראות",
-      "link": "https://www.kikar.co.il/music/israel-adler-a-gesheft-new-clip-shabbat-project",
-      "guid": "https://www.kikar.co.il/music/israel-adler-a-gesheft-new-clip-shabbat-project",
-      "pubDate": "2026-11-04T18:04:16.000Z",
-      "description": "הזמר משיק קליפ ראשון מפרויקט שבת משותף עם מנדי הרשקוביץ • הקונספט מבוסס על משל החפץ חיים | 'אבא ז\"ל עוד הספיק לראות ולהתלהב' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/04/f7398360-d879-11f1-89b0-d12869eb00f6__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/60f9e15a-5288-498a-aa13-b13b0478111c/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
