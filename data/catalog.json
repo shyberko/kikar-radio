@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:00:37.023Z",
+  "updatedAt": "2026-12-19T16:15:35.351Z",
   "items": [
     {
       "id": "99bdf26e0180",
@@ -3271,21 +3271,6 @@
       "mediaUrl": "https://stream.kikar.co.il/231ca211-9d9b-42cc-9c4c-ee4901d463df/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "0f56be2a5e97",
-      "feed": "vod",
-      "title": "בן אדם מת והנהגים התעלמו | ראש השב\"כ דרש חקירה והיועמ\"שית בלמה • צפו",
-      "link": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-israel-10",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/daily-news-roundup-israel-10",
-      "pubDate": "2026-11-04T16:03:04.000Z",
-      "description": "התוצאות נמסרו: סולברג התריע מפני פגיעה בדמוקרטיה והרצוג קרא לפשרות | ראש השב\"כ דרש סיווג ביטחוני לחקירת הבחירות והיועמ\"שית בלמה | סערה במערכת: קרב האשמות בין הקואליציה לאופוזיציה סביב השב\"כ | מפלה לטראמפ: הדמוקרטים כבשו את הקונגרס, דאגה בישראל מהסיוע | חגיגות בארה\"ב: אילהאן עומאר צוהלת | איילה חסון סירבה לאולטימטום ולא תשדר הערב | מחר ירידה בטמפרטורות | והתיעוד הקיצוני היומי: התנגשות קטלנית והתעלמ",
-      "poster": "https://i.kikar.co.il/2026/11/04/4d5233e0-d867-11f1-89b0-d12869eb00f6__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/7c9d2a5b-df9f-4412-9db8-59a35aae6bdc/play_480p.mp4",
-      "durationSec": 187,
-      "durationIso": "PT3M7S"
     }
   ]
 }
