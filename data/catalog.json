@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:45:31.356Z",
+  "updatedAt": "2026-12-20T14:00:32.801Z",
   "items": [
+    {
+      "id": "37be9e3997c4",
+      "feed": "vod",
+      "title": "כשמייסד גוגל חילק את השבבים בשבת הוא שכח את שומר השבת ושילם ביוקר",
+      "link": "https://www.kikar.co.il/davar-rishon/google-founder-forgot-sabbath-keeper-dearly",
+      "guid": "https://www.kikar.co.il/davar-rishon/google-founder-forgot-sabbath-keeper-dearly",
+      "pubDate": "2026-12-20T13:45:23.000Z",
+      "description": "מ\"חסד אלוהי\" ל-OpenAI: הסיפור האמיתי מאחורי הפרידה של נועם שזיר מגוגל | החרדים שבליל שבת לקחו את הנשק ויצאו אל הגדרות לילה לבן ביו\"ש | מהומה בין האמבולנסים: עימות פיזי בין מד\"א לאיחוד הצלה באמצע הכביש | הקפאה שאין בה הקפאה: מה באמת נשאר לחרדים במתווה הגיוס? | פער של 19 שנה בקמפיין ההתרמה: הבלבול סביב סיפור תרומת הכליה (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/20/388fa560-fc74-11f1-af53-e5754abe472d__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/3d19586b-32e4-4554-8b74-aff2fc653da1/play_480p.mp4",
+      "durationSec": 1118,
+      "durationIso": "PT18M38S"
+    },
     {
       "id": "5526b56062d1",
       "feed": "vod",
