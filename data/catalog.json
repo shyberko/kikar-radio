@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:45:21.436Z",
+  "updatedAt": "2026-12-20T17:00:20.081Z",
   "items": [
     {
       "id": "37be9e3997c4",
@@ -3316,21 +3316,6 @@
       "mediaUrl": "https://stream.kikar.co.il/1a35245e-0b29-42ab-8f06-a632ed6079dc/play_480p.mp4",
       "durationSec": 2330,
       "durationIso": "PT38M50S"
-    },
-    {
-      "id": "1223b747f302",
-      "feed": "vod",
-      "title": "נטישת גוש הימין של יהדות התורה, הטלטלה בש\"ס והאם ליברמן יישב עם החרדים? | 'אולפן ליל שישי'",
-      "link": "https://www.kikar.co.il/friday-night-studio/to106e",
-      "guid": "https://www.kikar.co.il/friday-night-studio/to106e",
-      "pubDate": "2026-11-05T17:00:00.000Z",
-      "description": "רגע לפני הטלת המנדט להרכבת הממשלה על גדי איזנקוט, התכנס פאנל 'אולפן ליל שישי' בהגשת ישי כהן למשדר מיוחד על הדרמות הפוליטיות | החלטת 'יהדות התורה' לעזוב את גוש הימין ולא להמליץ על נתניהו; השינוי הדרמטי של ליברמן שלא פוסל ישיבה עם החרדים והדרמה בש\"ס לאחר הצלילה ל- 6 מנדטים וההחלטה שאריה דרעי יישאר יו\"ר המפלגה | חברי הפאנל: הרב יוסף שווינגר, איציק סודרי, אברהם יוסטמן ואבי גרינצייג • צפו (אולפן ליל שי",
-      "poster": "https://i.kikar.co.il/2026/11/05/f0325c60-d91c-11f1-8c0d-b50afe33ba9e__h1080_w1920.png",
-      "seriesSlug": "friday-night-studio",
-      "seriesName": "אולפן ליל שישי",
-      "mediaUrl": "https://stream.kikar.co.il/f4221223-cc23-4e0a-b75b-521b531350da/play_480p.mp4",
-      "durationSec": 2153,
-      "durationIso": "PT35M53S"
     }
   ]
 }
