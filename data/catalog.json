@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:45:24.863Z",
+  "updatedAt": "2026-12-20T18:00:24.512Z",
   "items": [
+    {
+      "id": "826393a55622",
+      "feed": "vod",
+      "title": "\"בחיים לא שאלתי בחור אם הוא הניח תפילין\": נני גרוסבוים חושף מה באמת קורה מאחורי הקלעים של עולם הישיבות",
+      "link": "https://www.kikar.co.il/kikarfm/kikar-fm-eli-gutthelf-guest-nani-grossbaum",
+      "guid": "https://www.kikar.co.il/kikarfm/kikar-fm-eli-gutthelf-guest-nani-grossbaum",
+      "pubDate": "2026-12-20T17:54:58.000Z",
+      "description": "מדוע בחור מצוין מישיבה מפורסמת עזב הכל כדי לנקות אבק ממדפים בחנות? איך הגיב הגאון רבי דב לנדו כשבחור צעיר העז לשאול אותו \"מה שלומך?\", מה קרה בישיבה הסוערת שבה כמעט עפו כיסאות בין רבני קהילות לבכירי המשטרה, ואיך נראה המעבר הפוליטי הדרמטי של הנציגות החרדית מתוך מסדרונות עיריית ירושלים? בריאיון מרתק בפודקאסט 'כיכר FM' בהגשת אלי גוטהלף, המשנה לראש עיריית ירושלים ומחזיק תיק הרווחה מספר מה למד מבחורי הי",
+      "poster": "https://i.kikar.co.il/2026/12/15/01912a50-f857-11f1-9e0a-fb1498edb8df__h1080_w1920.png",
+      "seriesSlug": "kikarfm",
+      "seriesName": "כיכר FM",
+      "mediaUrl": "https://stream.kikar.co.il/4c742269-2959-4748-9020-4b6946f986e0/play_480p.mp4",
+      "durationSec": 4817,
+      "durationIso": "PT1H20M17S"
+    },
     {
       "id": "c58792570762",
       "feed": "vod",
