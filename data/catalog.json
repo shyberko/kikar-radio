@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:15:28.707Z",
+  "updatedAt": "2026-12-20T13:30:28.218Z",
   "items": [
     {
       "id": "5526b56062d1",
@@ -63,6 +63,51 @@
       "durationIso": "PT50M24S"
     },
     {
+      "id": "2628659e432a",
+      "feed": "music",
+      "title": "שמעון סורקיס פורץ לקדמת הבמה בסינגל בכורה: הרגע האחרון עם אביו חוזר עכשיו",
+      "link": "https://www.kikar.co.il/music/shimon-sorkis-vezachaini-debut-single",
+      "guid": "https://www.kikar.co.il/music/shimon-sorkis-vezachaini-debut-single",
+      "pubDate": "2026-12-18T01:45:18.000Z",
+      "description": "שמעון סורקיס, אחיו של המפיק זישא סורקיס, מגיש סינגל בכורה לשיר 'וזכני' • היצירה מוקדשת לעילוי נשמת אביו ולרגל הולדת בנו | הסיפור המרגש מאחורי הקאבר (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/18/81857430-fa84-11f1-af53-e5754abe472d__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/55a16de2-823b-4489-89e6-e8fc1370a4b8/play_480p.mp4",
+      "durationSec": 330,
+      "durationIso": "PT5M30S"
+    },
+    {
+      "id": "4b0a2f65e0a8",
+      "feed": "music",
+      "title": "לרגל היארצייט ה-182: הביצוע המהפנט לניגון של רבי נתן מברסלב - האזינו",
+      "link": "https://www.kikar.co.il/music/shraga-frank-achia-cohen-azamer-bishvachin",
+      "guid": "https://www.kikar.co.il/music/shraga-frank-achia-cohen-azamer-bishvachin",
+      "pubDate": "2026-12-17T20:05:13.000Z",
+      "description": "לרגל היארצייט ה-182 של רבי נתן מברסלב • שרגא פראנק ואחיה כהן בביצוע אינסטרומנטלי לניגון 'אזמר בשבחין' | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/17/f8f81200-fa54-11f1-af53-e5754abe472d__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/bedd6dba-4962-4e89-9933-ca5c177998c5/play_480p.mp4",
+      "durationSec": 189,
+      "durationIso": "PT3M9S"
+    },
+    {
+      "id": "2eb2d5e560f5",
+      "feed": "music",
+      "title": "אחרי ציפייה ארוכה: 'ממתק לשבת' חוזר - וזה האורח המפתיע",
+      "link": "https://www.kikar.co.il/music/nemuel-harosh-kodesh-hi-lachem",
+      "guid": "https://www.kikar.co.il/music/nemuel-harosh-kodesh-hi-lachem",
+      "pubDate": "2026-12-17T17:07:39.000Z",
+      "description": "הפרויקט האהוב 'ממתק לשבת' חוזר עם עונה חדשה • אבי ריימי ויאיר בודנר מארחים את נמואל הרוש לשיר 'קודש היא לכם' | צפו בקליפ (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/17/f6dbf220-fa3b-11f1-baa5-9b45f55f1fa6__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/c7989bc8-e562-45f2-b276-fc0acddb5dcb/play_480p.mp4",
+      "durationSec": 188,
+      "durationIso": "PT3M8S"
+    },
+    {
       "id": "99bdf26e0180",
       "feed": "vod",
       "title": "אריה דרעי משיב ליעקב אשר על הכניסה לממשלה: \"שלא ייתן לי מוסר - חובת ההוכחה היא עליו\"",
@@ -93,6 +138,21 @@
       "durationIso": "PT3M13S"
     },
     {
+      "id": "43df0e6ad07f",
+      "feed": "music",
+      "title": "לייזר ברוק עם קליפ מיוחד: תפילה עתיקה מקבלת לחן של שיר ירושלמי אהוב",
+      "link": "https://www.kikar.co.il/music/laizer-brook-av-harachamim-clip",
+      "guid": "https://www.kikar.co.il/music/laizer-brook-av-harachamim-clip",
+      "pubDate": "2026-12-17T13:58:37.000Z",
+      "description": "הזמר לייזר ברוק משיק קליפ חדש לתפילת 'אב הרחמים' • ההפקה בסגנון תיאטרון נייר מוזהב מלווה את הכותל וירושלים | צפו בקליפ המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/17/d0966ce0-fa21-11f1-baa5-9b45f55f1fa6__h960_w540.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/2fc4c337-142c-4e1d-b4a3-ab1e9bc9d059/play_480p.mp4",
+      "durationSec": 48,
+      "durationIso": "PT48S"
+    },
+    {
       "id": "1571506df804",
       "feed": "vod",
       "title": "העצה ההזויה שקיבלו ההורים של העילוי: \"תשלחו אותו לגלוש בים\"",
@@ -106,6 +166,21 @@
       "mediaUrl": "https://stream.kikar.co.il/b288a0f0-4117-4166-bcd9-c0e7baa5b632/play_480p.mp4",
       "durationSec": 3069,
       "durationIso": "PT51M9S"
+    },
+    {
+      "id": "8e4bace1207a",
+      "feed": "music",
+      "title": "המלחין משה ולדר חושף סינגל חדש: מסע מרגש של שני אחים מול משברי החיים",
+      "link": "https://www.kikar.co.il/music/isaac-band-achim-single",
+      "guid": "https://www.kikar.co.il/music/isaac-band-achim-single",
+      "pubDate": "2026-12-17T12:59:23.000Z",
+      "description": "להקת הבינה המלאכותית אייזק בנד משיקה סינגל חדש • משה ולדר כתב את המילים והלחן על מסע של שני אחים | האזינו לשיר המלא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/17/6bb1d920-fa19-11f1-baa5-9b45f55f1fa6__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/1af79b1d-4891-4212-b49d-b8c43dc23bc5/play_480p.mp4",
+      "durationSec": 245,
+      "durationIso": "PT4M5S"
     },
     {
       "id": "de9f11bb922b",
@@ -3256,21 +3331,6 @@
       "mediaUrl": "https://stream.kikar.co.il/0d1c73f9-ab86-4caf-aa12-571f5abfbd1f/play_480p.mp4",
       "durationSec": 240,
       "durationIso": "PT4M"
-    },
-    {
-      "id": "099045fd3ae8",
-      "feed": "vod",
-      "title": "שרפו את התפילין ושברו עליו מקלות: היהודי שגדל בסוריה מספר",
-      "link": "https://www.kikar.co.il/vod/to15k4",
-      "guid": "https://www.kikar.co.il/vod/to15k4",
-      "pubDate": "2026-11-05T13:25:15.000Z",
-      "description": "היהודי שגדל בסוריה חושף בריאיון למשה אריה ב״כיכר השבת״ את הזוועות שעבר, הקשר המפתיע של אביו עם נשיא סוריה והסודות מימי המרגל אלי כהן | צפו בעוד פרק מרתק של 'בודקאסט' (VOD)",
-      "poster": "https://i.kikar.co.il/2026/11/05/8d5da390-d919-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "vod",
-      "seriesName": "VOD",
-      "mediaUrl": "https://stream.kikar.co.il/6dda828a-5a42-447e-9976-c64f92800f97/play_480p.mp4",
-      "durationSec": 2238,
-      "durationIso": "PT37M18S"
     }
   ]
 }

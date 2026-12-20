@@ -1233,6 +1233,51 @@
       "windowEnd": "2026-12-19T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-12-19T16:30:33.006Z"
+    },
+    "2628659e432a": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-20T13:30:28.223Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-20T13:30:28.223Z"
+    },
+    "4b0a2f65e0a8": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-20T13:30:28.223Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-20T13:30:28.223Z"
+    },
+    "2eb2d5e560f5": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-20T13:30:28.223Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-20T13:30:28.223Z"
+    },
+    "43df0e6ad07f": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-20T13:30:28.223Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-20T13:30:28.223Z"
+    },
+    "8e4bace1207a": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-20T13:30:28.223Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-20T13:30:28.223Z"
     }
   }
 }
