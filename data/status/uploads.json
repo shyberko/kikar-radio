@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:05:35.361Z",
+  "updatedAt": "2026-12-20T18:05:49.992Z",
   "lastRun": {
-    "startedAt": "2026-12-20T17:05:32.680Z",
-    "finishedAt": "2026-12-20T17:05:35.361Z",
+    "startedAt": "2026-12-20T18:05:37.007Z",
+    "finishedAt": "2026-12-20T18:05:49.992Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 6,
     "itemId": null,
-    "runId": "50654305779",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50654305779"
+    "runId": "50660727014",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50660727014"
   },
   "items": {
     "bd340631d488": {
@@ -3273,6 +3273,23 @@
       "durationSec": 1118,
       "title": "כשמייסד גוגל חילק את השבבים בשבת הוא שכח את שומר השבת ושילם ביוקר",
       "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-20T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "c58792570762": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 289,
+      "azuraPath": "kikar-auto/vod/c58792570762.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-20T18:05:49.812Z",
+      "durationSec": 227,
+      "title": "טירוף: המפגין היהודי נדרס והערבים מחאו כפיים | המעצרים לא יבוטלו",
+      "seriesSlug": "ayom-bakikar",
       "feed": "vod",
       "windowEnd": "2026-12-20T21:59:59.000Z",
       "errorCode": null,
