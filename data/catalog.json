@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T17:00:38.458Z",
+  "updatedAt": "2026-12-21T17:15:39.304Z",
   "items": [
+    {
+      "id": "9f327dbcddfe",
+      "feed": "vod",
+      "title": "אלי כהן במתקפה חריפה על יעקב אשר וגולדקנופף: \"יוצרים קרע עם הגוש האמוני; איפה האחריות?!\"",
+      "link": "https://www.kikar.co.il/interviews/eli-cohen",
+      "guid": "https://www.kikar.co.il/interviews/eli-cohen",
+      "pubDate": "2026-12-21T17:00:00.000Z",
+      "description": "השר לשעבר וח\"כ מהליכוד, אלי כהן, התארח לריאיון מיוחד עם ישי כהן באולפן 'כיכר השבת' ותקף את הצטרפות 'יהדות התורה' לממשלת איזנקוט ואת מתווה הגיוס החדש • על אשר וגולדקנופף: \"הם יושבים בממשלה שיש בה שני שרים רפורמים\" • על חוק הגיוס: \"לא שיקרנו, לא הצלחנו להשלים את המשימה\" • וגם: ביקורת על ביקור איזנקוט בארה\"ב והתייחסות לאלימות בהפגנות (חדשות)",
+      "poster": "https://i.kikar.co.il/2026/12/21/37f796f0-fd2b-11f1-890a-c7461d165916__h1080_w1920.png",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/24d9df5d-f1a9-4ecb-aec2-8dfdcfd29968/play_480p.mp4",
+      "durationSec": 1014,
+      "durationIso": "PT16M54S"
+    },
     {
       "id": "c034b9e00d90",
       "feed": "vod",
