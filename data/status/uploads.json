@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T16:42:50.264Z",
+  "updatedAt": "2026-12-21T17:06:59.046Z",
   "lastRun": {
-    "startedAt": "2026-12-21T16:42:35.305Z",
-    "finishedAt": "2026-12-21T16:42:50.264Z",
+    "startedAt": "2026-12-21T17:05:45.565Z",
+    "finishedAt": "2026-12-21T17:06:59.046Z",
     "ok": true,
     "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
-    "reassigned": 12,
+    "reassigned": 13,
     "itemId": null,
-    "runId": "50849019657",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50849019657"
+    "runId": "50853603806",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50853603806"
   },
   "items": {
     "bd340631d488": {
@@ -3428,6 +3428,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-25T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "c034b9e00d90": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 298,
+      "azuraPath": "kikar-auto/vod/c034b9e00d90.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-21T17:06:58.863Z",
+      "durationSec": 1856,
+      "title": "הסטטוס הזה שרף משפחה שלמה: הדילמה העצומה שעומדת בפני צלמי החתונות",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-21T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
