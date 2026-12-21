@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:30:17.458Z",
+  "updatedAt": "2026-12-21T12:45:20.421Z",
   "items": [
     {
       "id": "826393a55622",
@@ -31,6 +31,21 @@
       "mediaUrl": "https://stream.kikar.co.il/4fb22617-6d30-4f1b-854f-1dc01d6826ec/play_480p.mp4",
       "durationSec": 227,
       "durationIso": "PT3M47S"
+    },
+    {
+      "id": "642e9bba3d2a",
+      "feed": "music",
+      "title": "אשר גבאי חושף: אחרי שנים מאחורי הקלידים הוא עושה את הצעד הזה",
+      "link": "https://www.kikar.co.il/music/asher-gabai-yotze-elecha-debut-single",
+      "guid": "https://www.kikar.co.il/music/asher-gabai-yotze-elecha-debut-single",
+      "pubDate": "2026-12-20T16:55:51.000Z",
+      "description": "שנים ליווה מאחורי הקלידים את ענקי הזמר החסידי • כעת יוצא בסינגל קליפ ראשון בקולו שלו, כשבנו משתתף אף הוא | 'משם יש רק לעלות' (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/20/ff3f6f30-fc95-11f1-890a-c7461d165916__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/b3c87315-7fb2-427c-8459-ff0263f77889/play_480p.mp4",
+      "durationSec": 228,
+      "durationIso": "PT3M48S"
     },
     {
       "id": "37be9e3997c4",
