@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:06:42.076Z",
+  "updatedAt": "2026-12-21T14:06:05.415Z",
   "lastRun": {
-    "startedAt": "2026-12-21T13:05:38.344Z",
-    "finishedAt": "2026-12-21T13:06:42.076Z",
+    "startedAt": "2026-12-21T14:05:41.650Z",
+    "finishedAt": "2026-12-21T14:06:05.415Z",
     "ok": true,
-    "uploaded": 6,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
-    "reassigned": 5,
+    "reassigned": 11,
     "itemId": null,
-    "runId": "50806965878",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50806965878"
+    "runId": "50817870982",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50817870982"
   },
   "items": {
     "bd340631d488": {
@@ -3394,6 +3394,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2026-12-25T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "1ac7d845b3e9": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 296,
+      "azuraPath": "kikar-auto/vod/1ac7d845b3e9.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-21T14:06:05.244Z",
+      "durationSec": 503,
+      "title": "המפקד באזהרה: “בלי מערכת הגנה, בית המדרש של גור הוא מלכודת מוות”",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-21T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
