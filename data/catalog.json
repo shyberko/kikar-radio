@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:45:27.076Z",
+  "updatedAt": "2026-12-21T21:00:24.370Z",
   "items": [
+    {
+      "id": "a1f737b176f9",
+      "feed": "vod",
+      "title": "איזנקוט שוחח לראשונה עם נשיא מצרים | הנהג יוצא בנחת מהרכב הבוער",
+      "link": "https://www.kikar.co.il/ayom-bakikar/eisenkot-sisi-first-call-egypt",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/eisenkot-sisi-first-call-egypt",
+      "pubDate": "2026-12-21T20:45:30.000Z",
+      "description": "חימום יחסים עם קהיר: איזנקוט שוחח לראשונה עם נשיא מצרים א-סיסי | ביקור מעורר סערה: שר החוץ הצרפתי נכנס לעזה ותקף את ישראל למרות עצירת הסנקציות | מאיר כהן מונה לשגריר הראשון במרוקו | עלייה באיומים לרצח: תוגברה האבטחה על יאיר גולן | וגם: התקדים ההיסטורי למפלגות הערביות בכנסת והתיעוד הקיצוני מפילדלפיה • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/21/d220e4c0-fd53-11f1-94d8-114c573705c1__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/6e078e21-fc48-429c-a476-e8a78d2f4c2c/play_480p.mp4",
+      "durationSec": 186,
+      "durationIso": "PT3M6S"
+    },
     {
       "id": "9f327dbcddfe",
       "feed": "vod",
