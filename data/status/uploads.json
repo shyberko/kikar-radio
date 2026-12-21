@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:17:08.365Z",
+  "updatedAt": "2026-12-21T22:05:43.757Z",
   "lastRun": {
-    "startedAt": "2026-12-21T20:17:03.198Z",
-    "finishedAt": "2026-12-21T20:17:08.365Z",
+    "startedAt": "2026-12-21T22:05:38.896Z",
+    "finishedAt": "2026-12-21T22:05:43.757Z",
     "ok": true,
     "uploaded": 0,
     "failed": 0,
-    "removed": 0,
+    "removed": 2,
     "held": 0,
-    "reassigned": 14,
+    "reassigned": 12,
     "itemId": null,
-    "runId": "50889659795",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50889659795"
+    "runId": "50910278495",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/50910278495"
   },
   "items": {
     "bd340631d488": {
@@ -3399,7 +3399,7 @@
       "removedAt": null
     },
     "1ac7d845b3e9": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 296,
       "azuraPath": "kikar-auto/vod/1ac7d845b3e9.mp3",
@@ -3413,7 +3413,7 @@
       "windowEnd": "2026-12-21T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-21T22:05:42.578Z"
     },
     "d1f445109b13": {
       "state": "active",
@@ -3433,7 +3433,7 @@
       "removedAt": null
     },
     "c034b9e00d90": {
-      "state": "active",
+      "state": "expired",
       "attempts": 1,
       "azuraFileId": 298,
       "azuraPath": "kikar-auto/vod/c034b9e00d90.mp3",
@@ -3447,7 +3447,15 @@
       "windowEnd": "2026-12-21T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
-      "removedAt": null
+      "removedAt": "2026-12-21T22:05:43.245Z"
+    },
+    "a1f737b176f9": {
+      "state": "expired",
+      "attempts": 0,
+      "azuraFileId": null,
+      "azuraPath": null,
+      "playlistKey": null,
+      "playlistId": null
     }
   }
 }
