@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T11:15:32.948Z",
+  "updatedAt": "2026-12-22T11:30:33.336Z",
   "items": [
     {
       "id": "a1f737b176f9",
@@ -16,6 +16,21 @@
       "mediaUrl": "https://stream.kikar.co.il/6e078e21-fc48-429c-a476-e8a78d2f4c2c/play_480p.mp4",
       "durationSec": 186,
       "durationIso": "PT3M6S"
+    },
+    {
+      "id": "83772392a7e6",
+      "feed": "music",
+      "title": "אחרי למעלה משנתיים של עבודה: הרשי בלייך משיק את אלבום הבכורה שחיכו לו",
+      "link": "https://www.kikar.co.il/music/hershy-blaich-guts-debut-album",
+      "guid": "https://www.kikar.co.il/music/hershy-blaich-guts-debut-album",
+      "pubDate": "2026-12-21T17:44:31.000Z",
+      "description": "הרשי בלייך משיק את אלבום הבכורה GUTS • אברומי לנגר בהפקה המוזיקלית | לחנים מקוריים וטקסטים עמוקים (מוזיקה)",
+      "poster": "https://i.kikar.co.il/2026/12/21/dc3c4e60-fd65-11f1-9d26-43659752c526__h1280_w720.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/435aa2f6-2233-4731-8bd5-a27c05d40826/play_480p.mp4",
+      "durationSec": 37,
+      "durationIso": "PT37S"
     },
     {
       "id": "9f327dbcddfe",
