@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:00:47.319Z",
+  "updatedAt": "2026-12-22T12:15:38.966Z",
   "items": [
+    {
+      "id": "bf59acf2f1c0",
+      "feed": "vod",
+      "title": "למה ש\"ס לא תיכנס לקואליציה - והמסר ל'יהדות התורה' | ח\"כ אוריאל בוסו בריאיון",
+      "link": "https://www.kikar.co.il/news-interviews/shas-mk-bousso-coalition-interview",
+      "guid": "https://www.kikar.co.il/news-interviews/shas-mk-bousso-coalition-interview",
+      "pubDate": "2026-12-22T12:11:26.000Z",
+      "description": "ח\"כ אוריאל בוסו שולל אפשרות שש\"ס תצטרף לממשלה, לדבריו \"השאלות על כניסה נועדו לתחזק את המתנדנדים\" | וגם: הביקורת על הביטוי \"אינתיפאדת נתניהו\", החזרה לשטח באופוזיציה והמסר ליהדות התורה סביב תקציבי החינוך: \"אנחנו סומכים על עצמנו, נהיה בכל מקום\" | צפו (חדשות)",
+      "poster": "https://i.kikar.co.il/2026/12/22/c71f4cb0-fdf8-11f1-9f8f-f7039755ffb7__h3840_w2160.jpg",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/48249b66-0c1a-42c8-b763-9deb35de1d6a/play_480p.mp4",
+      "durationSec": 297,
+      "durationIso": "PT4M57S"
+    },
     {
       "id": "a1f737b176f9",
       "feed": "vod",
