@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T18:00:32.135Z",
+  "updatedAt": "2026-12-22T18:15:38.739Z",
   "items": [
+    {
+      "id": "3e3cf332aae3",
+      "feed": "vod",
+      "title": "מ\"אינתיפאדת נתניהו\" ועד \"באמא שלי מטפלות עכשיו ערביות, גזען\" | כשהסערה ברחובות הגיעה לאולפן",
+      "link": "https://www.kikar.co.il/kipot-shchorot/kippot-headlines",
+      "guid": "https://www.kikar.co.il/kipot-shchorot/kippot-headlines",
+      "pubDate": "2026-12-22T18:00:00.000Z",
+      "description": "בזמן שסערת \"אינתיפאדת נתניהו\" מבעירה את רחובות ישראל - חברי פאנל 'כיפות שחורות' התכנסו ב'אולפן כיכר' לעימות חסר מעצורים על האלימות בהפגנות הימין, דרך הטענות ל\"צביעות\" ועד 'ועדת שקדי' לחוק הגיוס • בהמשך, הרוחות התלהטו סביב \"נאום הקופים\" של חכ\"ל סימון דוידסון והגיעו לפיצוץ אדיר בשידור חי: \"אתה פשוט אדם גזען\" • צפו בתוכנית המלאה (כיפות שחורות)",
+      "poster": "https://i.kikar.co.il/2026/12/22/d4ca1740-fe0d-11f1-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "kipot-shchorot",
+      "seriesName": "כיפות שחורות",
+      "mediaUrl": "https://stream.kikar.co.il/c1b37d53-ee95-4c56-ae90-e58dd13d6297/play_480p.mp4",
+      "durationSec": 3503,
+      "durationIso": "PT58M23S"
+    },
     {
       "id": "de49b7ff10cd",
       "feed": "vod",
