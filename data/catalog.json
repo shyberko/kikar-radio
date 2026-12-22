@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:00:23.633Z",
+  "updatedAt": "2026-12-22T19:15:21.554Z",
   "items": [
+    {
+      "id": "9b9f00557552",
+      "feed": "vod",
+      "title": "שעות ספורות לפני פגישת איזנקוט - טראמפ | סכנה בכביש כך אתם יכולים להינצל",
+      "link": "https://www.kikar.co.il/ayom-bakikar/eisenkot-trump-meeting-hours-away",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/eisenkot-trump-meeting-hours-away",
+      "pubDate": "2026-12-22T19:10:17.000Z",
+      "description": "​לראשונה כראש ממשלה: אייזנקוט נחת בפלורידה לקראת פגישתו עם טראמפ בחצות | סערה סביב הריאיון של נתניהו בפוקס ניוז והעימות על ביטול התקיפה באיראן | חשיפת i24NEWS: שר הביטחון לשעבר כ\"ץ נפגש עם הרב הירש – ומכחיש | מתיחות בעזה: דיווח על שלושה הרוגים בתקיפת רכב, ליברמן והרמטכ\"ל סיירו ברצועה | וגם: אברך הוסגר לידי המשטרה הצבאית בעקבות דוח תנועה • והתיעוד הקיצוני היומי • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/22/87709230-fe26-11f1-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/8ce0707b-f904-4262-affa-b888567903f3/play_480p.mp4",
+      "durationSec": 237,
+      "durationIso": "PT3M57S"
+    },
     {
       "id": "3e3cf332aae3",
       "feed": "vod",
