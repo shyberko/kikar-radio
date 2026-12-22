@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T11:05:49.730Z",
+  "updatedAt": "2026-12-22T12:05:58.185Z",
   "lastRun": {
-    "startedAt": "2026-12-22T11:05:44.609Z",
-    "finishedAt": "2026-12-22T11:05:49.730Z",
+    "startedAt": "2026-12-22T12:05:51.164Z",
+    "finishedAt": "2026-12-22T12:05:58.185Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 12,
     "itemId": null,
-    "runId": "51041385525",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51041385525"
+    "runId": "51052959853",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51052959853"
   },
   "items": {
     "bd340631d488": {
@@ -3456,6 +3456,23 @@
       "azuraPath": null,
       "playlistKey": null,
       "playlistId": null
+    },
+    "83772392a7e6": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 299,
+      "azuraPath": "kikar-auto/music/83772392a7e6.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "uploadedAt": "2026-12-22T12:05:58.006Z",
+      "durationSec": 36,
+      "title": "אחרי למעלה משנתיים של עבודה: הרשי בלייך משיק את אלבום הבכורה שחיכו לו",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
