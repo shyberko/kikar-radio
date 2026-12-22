@@ -1395,6 +1395,15 @@
       "windowEnd": "2026-12-25T21:59:59.000Z",
       "replacePrevious": false,
       "approvedAt": "2026-12-22T11:30:33.340Z"
+    },
+    "de49b7ff10cd": {
+      "ruleId": "auto-davar-rishon",
+      "playlistKey": "shows",
+      "window": "day",
+      "windowStart": "2026-12-22T16:15:30.653Z",
+      "windowEnd": "2026-12-22T21:59:59.000Z",
+      "replacePrevious": true,
+      "approvedAt": "2026-12-22T16:15:30.653Z"
     }
   }
 }
