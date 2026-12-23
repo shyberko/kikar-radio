@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:45:28.699Z",
+  "updatedAt": "2026-12-23T14:00:31.768Z",
   "items": [
+    {
+      "id": "46c0d635aad6",
+      "feed": "vod",
+      "title": "\"לא נסכים שיקראו ליהודי נאצי\": סערת המחאות, הגיוס והקרע עם תקשורת הימין",
+      "link": "https://www.kikar.co.il/davar-rishon/am-tirtzu-matan-asher-protest-nazi-remarks",
+      "guid": "https://www.kikar.co.il/davar-rishon/am-tirtzu-matan-asher-protest-nazi-remarks",
+      "pubDate": "2026-12-23T13:43:19.000Z",
+      "description": "דובר 'אם תרצו' תוקף: \"המחאה לא נגד הממשלה היא בעד הזהות היהודית | 'להתנתק מתקשורת השקר' הדיון על ערוצי הימין והשפעתם בציבור | מחקר מעורר תהיות: האם קוטלי היתושים באמת עושים את העבודה? | כוחו של דיבור: מה מלמדת מסכת תמורה על גבולות האחריות? (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/23/04eb3000-fed4-11f1-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/bbea4433-6af4-46a5-a2b6-2486a4de6c79/play_480p.mp4",
+      "durationSec": 2933,
+      "durationIso": "PT48M53S"
+    },
     {
       "id": "3c1abeafb169",
       "feed": "vod",
