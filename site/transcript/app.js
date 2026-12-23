@@ -181,6 +181,7 @@ function stepLabel(name) {
     return "מכינים את סביבת התמלול";
   }
   if (name.includes("תמלול")) return "מורידים את הווידאו ומתמללים את הדיבור";
+  if (name.includes("גיבוי") || name.includes("Whisper")) return "התמלול הראשי לא הצליח, מנסים מנוע גיבוי";
   if (name.includes("שמירת")) return "שומרים את התמלול במאגר";
   return name;
 }

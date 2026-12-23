@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -20,16 +21,24 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 TRANSCRIPTS_DIR = ROOT / "data" / "transcripts"
 INDEX_PATH = TRANSCRIPTS_DIR / "index.json"
-MODEL_ID = "ivrit-ai/whisper-large-v3-turbo-ct2"
+WHISPER_MODEL_ID = "ivrit-ai/whisper-large-v3-turbo-ct2"
+GEMINI_MODEL_ID = "gemini-transcribe-1"
+GEMINI_API_ROOT = "https://generativelanguage.googleapis.com"
 USER_AGENT = "kikar-radio/1.0"
 ALLOWED_PAGE_HOSTS = {"kikar.co.il", "www.kikar.co.il"}
 ALLOWED_MEDIA_HOSTS = {"stream.kikar.co.il", "audios.kikar.co.il"}
 MEDIA_EXT = (".mp4", ".mp3", ".m4a", ".aac", ".wav", ".ogg")
 JOB_ID_RE = re.compile(r"^[A-Za-z0-9_-]{8,64}$")
 MAX_INDEX_ITEMS = 50
+CHUNK_SECONDS = 25 * 60
+SEGMENT_SECONDS = 12
 
 
 class TranscribeError(Exception):
+    pass
+
+
+class GeminiRetryable(TranscribeError):
     pass
 
 
@@ -198,43 +207,398 @@ def resolve_source(raw_url: str, catalog: dict | None = None) -> dict:
     }
 
 
-def run_ffmpeg(media_url: str, wav_path: Path) -> None:
-    cmd = [
-        "ffmpeg",
-        "-y",
-        "-i",
-        media_url,
-        "-vn",
-        "-ac",
-        "1",
-        "-ar",
-        "16000",
-        "-f",
-        "wav",
-        str(wav_path),
-    ]
-    proc = subprocess.run(cmd, capture_output=True, text=True)
-    if proc.returncode != 0 or not wav_path.exists() or wav_path.stat().st_size < 1000:
+def run_ffmpeg(args: list[str]) -> None:
+    proc = subprocess.run(["ffmpeg", "-y", *args], capture_output=True, text=True)
+    if proc.returncode != 0:
         err = (proc.stderr or "")[-400:]
-        raise TranscribeError(f"חילוץ השמע נכשל: {err}")
+        raise TranscribeError(f"עיבוד השמע נכשל: {err}")
 
 
-def wav_duration_sec(wav_path: Path) -> float:
-    import wave
+def extract_mp3(media_url: str, mp3_path: Path) -> None:
+    run_ffmpeg(
+        [
+            "-i",
+            media_url,
+            "-vn",
+            "-ac",
+            "1",
+            "-ar",
+            "16000",
+            "-c:a",
+            "libmp3lame",
+            "-b:a",
+            "48k",
+            str(mp3_path),
+        ]
+    )
+    if not mp3_path.exists() or mp3_path.stat().st_size < 1000:
+        raise TranscribeError("חילוץ השמע נכשל")
 
-    with wave.open(str(wav_path), "rb") as handle:
-        frames = handle.getnframes()
-        rate = handle.getframerate() or 16000
-        return frames / float(rate)
+
+def media_duration_sec(path: Path) -> float:
+    proc = subprocess.run(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=noprint_wrappers=1:nokey=1",
+            str(path),
+        ],
+        capture_output=True,
+        text=True,
+    )
+    try:
+        return float((proc.stdout or "").strip())
+    except ValueError as err:
+        raise TranscribeError("לא הצלחנו למדוד את אורך השמע") from err
 
 
-def transcribe_wav(wav_path: Path) -> tuple[str, list[dict], float]:
+def split_mp3(mp3_path: Path, dest_dir: Path, chunk_seconds: int = CHUNK_SECONDS) -> list[tuple[Path, float]]:
+    duration = media_duration_sec(mp3_path)
+    chunks = []
+    start = 0.0
+    index = 0
+    while start < duration - 0.05:
+        out = dest_dir / f"chunk-{index:02d}.mp3"
+        run_ffmpeg(
+            [
+                "-ss",
+                f"{start:.3f}",
+                "-t",
+                f"{chunk_seconds:.3f}",
+                "-i",
+                str(mp3_path),
+                "-ac",
+                "1",
+                "-ar",
+                "16000",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "48k",
+                str(out),
+            ]
+        )
+        chunks.append((out, start))
+        start += chunk_seconds
+        index += 1
+    if not chunks:
+        raise TranscribeError("פיצול השמע נכשל")
+    return chunks
+
+
+def gemini_key() -> str:
+    return (os.environ.get("GEMINI_API_KEY") or "").strip()
+
+
+def redact(text: str) -> str:
+    key = gemini_key()
+    cleaned = str(text or "")
+    if key:
+        cleaned = cleaned.replace(key, "[redacted]")
+    cleaned = re.sub(r"key=[^&\s]+", "key=[redacted]", cleaned)
+    return cleaned
+
+
+def http_json(method: str, url: str, headers: dict, body: bytes | None = None, timeout: int = 120):
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as res:
+            raw = res.read()
+            return res.status, dict(res.headers), raw
+    except urllib.error.HTTPError as err:
+        raw = err.read() if err.fp else b""
+        return err.code, dict(err.headers or {}), raw
+    except urllib.error.URLError as err:
+        raise GeminiRetryable("החיבור לשירות התמלול נכשל") from err
+
+
+def parse_json_bytes(raw: bytes) -> dict:
+    if not raw:
+        return {}
+    try:
+        data = json.loads(raw.decode("utf-8", "replace"))
+    except json.JSONDecodeError:
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def gemini_error_message(status: int, payload: dict, raw: bytes) -> str:
+    err = payload.get("error") if isinstance(payload.get("error"), dict) else {}
+    message = err.get("message") or raw.decode("utf-8", "replace")[:240]
+    return redact(f"HTTP {status}: {message}".strip())
+
+
+def is_limit_error(status: int, message: str) -> bool:
+    text = message.lower()
+    if status in {413, 429}:
+        return True
+    needles = (
+        "rate limit",
+        "quota",
+        "resource exhausted",
+        "too large",
+        "payload",
+        "token",
+        "limit",
+        "exceed",
+    )
+    return status in {400, 403, 500, 503} and any(item in text for item in needles)
+
+
+def upload_gemini_file(path: Path, mime_type: str = "audio/mpeg") -> dict:
+    key = gemini_key()
+    if not key:
+        raise TranscribeError("חסר מפתח Gemini")
+    size = path.stat().st_size
+    start_headers = {
+        "x-goog-api-key": key,
+        "X-Goog-Upload-Protocol": "resumable",
+        "X-Goog-Upload-Command": "start",
+        "X-Goog-Upload-Header-Content-Length": str(size),
+        "X-Goog-Upload-Header-Content-Type": mime_type,
+        "Content-Type": "application/json",
+    }
+    status, headers, raw = http_json(
+        "POST",
+        f"{GEMINI_API_ROOT}/upload/v1beta/files",
+        start_headers,
+        json.dumps({"file": {"display_name": path.name}}).encode("utf-8"),
+        timeout=60,
+    )
+    if status >= 400:
+        payload = parse_json_bytes(raw)
+        message = gemini_error_message(status, payload, raw)
+        if is_limit_error(status, message):
+            raise GeminiRetryable(message)
+        raise TranscribeError(f"העלאת השמע נכשלה ({message})")
+    upload_url = headers.get("X-Goog-Upload-URL") or headers.get("x-goog-upload-url")
+    if not upload_url:
+        raise TranscribeError("העלאת השמע נכשלה")
+    upload_headers = {
+        "Content-Length": str(size),
+        "X-Goog-Upload-Offset": "0",
+        "X-Goog-Upload-Command": "upload, finalize",
+    }
+    status, _, raw = http_json("POST", upload_url, upload_headers, path.read_bytes(), timeout=180)
+    payload = parse_json_bytes(raw)
+    if status >= 400:
+        message = gemini_error_message(status, payload, raw)
+        if is_limit_error(status, message):
+            raise GeminiRetryable(message)
+        raise TranscribeError(f"העלאת השמע נכשלה ({message})")
+    info = payload.get("file") if isinstance(payload.get("file"), dict) else payload
+    name = info.get("name")
+    uri = info.get("uri")
+    if not name or not uri:
+        raise TranscribeError("העלאת השמע לא החזירה קובץ")
+    for _ in range(30):
+        state = (info.get("state") or "").upper()
+        if state in {"", "ACTIVE", "STATE_ACTIVE"}:
+            return {"name": name, "uri": uri, "mime_type": info.get("mimeType") or mime_type}
+        if state in {"FAILED", "STATE_FAILED"}:
+            raise TranscribeError("עיבוד קובץ השמע נכשל")
+        time.sleep(2)
+        status, _, raw = http_json(
+            "GET",
+            f"{GEMINI_API_ROOT}/v1beta/{name}",
+            {"x-goog-api-key": key},
+            timeout=40,
+        )
+        info = parse_json_bytes(raw)
+        if status >= 400:
+            raise TranscribeError("בדיקת קובץ השמע נכשלה")
+    raise TranscribeError("קובץ השמע לא היה מוכן בזמן")
+
+
+def delete_gemini_file(name: str) -> None:
+    key = gemini_key()
+    if not key or not name:
+        return
+    try:
+        http_json("DELETE", f"{GEMINI_API_ROOT}/v1beta/{name}", {"x-goog-api-key": key}, timeout=30)
+    except TranscribeError:
+        pass
+
+
+def parse_offset(value) -> float:
+    if value is None or value == "":
+        return 0.0
+    if isinstance(value, (int, float)):
+        return float(value)
+    if isinstance(value, dict):
+        seconds = float(value.get("seconds") or 0)
+        nanos = float(value.get("nanos") or 0)
+        return seconds + nanos / 1_000_000_000
+    text = str(value).strip()
+    if text.endswith("s"):
+        text = text[:-1]
+    try:
+        return float(text)
+    except ValueError:
+        return 0.0
+
+
+def content_nodes(payload: dict) -> list[dict]:
+    nodes = []
+    for step in payload.get("steps") or []:
+        if not isinstance(step, dict):
+            continue
+        content = step.get("content")
+        if isinstance(content, list):
+            nodes.extend(item for item in content if isinstance(item, dict))
+        elif isinstance(content, dict):
+            nodes.append(content)
+    if not nodes and isinstance(payload.get("output"), dict):
+        nodes.append(payload["output"])
+    return nodes
+
+
+def words_from_gemini(payload: dict) -> tuple[str, list[dict]]:
+    texts = []
+    words = []
+    for node in content_nodes(payload):
+        text = node.get("text")
+        if isinstance(text, str) and text.strip():
+            texts.append(text.strip())
+        for annotation in node.get("annotations") or []:
+            if not isinstance(annotation, dict):
+                continue
+            kind = annotation.get("type") or annotation.get("annotationType")
+            info = annotation.get("word_info") or annotation.get("wordInfo") or annotation
+            has_timing = any(
+                key in info for key in ("start_offset", "startOffset", "end_offset", "endOffset")
+            )
+            if kind and kind != "word_info" and not has_timing:
+                continue
+            word = (info.get("text") or annotation.get("text") or "").strip()
+            if not word:
+                continue
+            words.append(
+                {
+                    "text": word,
+                    "start": parse_offset(info.get("start_offset") or info.get("startOffset")),
+                    "end": parse_offset(info.get("end_offset") or info.get("endOffset")),
+                }
+            )
+    full = " ".join(texts).strip() or " ".join(item["text"] for item in words).strip()
+    return full, words
+
+
+def group_words(words: list[dict], offset: float = 0.0) -> list[dict]:
+    segments = []
+    current = []
+    start = None
+    end = None
+    for word in words:
+        word_start = float(word["start"]) + offset
+        word_end = float(word["end"]) + offset
+        if start is None:
+            start = word_start
+        current.append(word["text"])
+        end = word_end
+        closing = word["text"].endswith((".", "?", "!", "׃", "…"))
+        if closing or (end - start) >= SEGMENT_SECONDS:
+            segments.append({"start": round(start, 2), "end": round(end, 2), "text": " ".join(current).strip()})
+            current = []
+            start = None
+            end = None
+    if current and start is not None:
+        segments.append({"start": round(start, 2), "end": round(end or start, 2), "text": " ".join(current).strip()})
+    return segments
+
+
+def transcribe_gemini_file(path: Path) -> tuple[str, list[dict]]:
+    uploaded = upload_gemini_file(path)
+    key = gemini_key()
+    body = {
+        "model": GEMINI_MODEL_ID,
+        "input": [
+            {
+                "type": "audio",
+                "uri": uploaded["uri"],
+                "mime_type": uploaded["mime_type"],
+            }
+        ],
+        "generation_config": {
+            "transcription_config": {
+                "language_codes": ["he-IL"],
+                "mode": {"type": "verbatim", "timestamp_granularities": ["word"]},
+            }
+        },
+    }
+    try:
+        last_error = None
+        for attempt in range(3):
+            status, _, raw = http_json(
+                "POST",
+                f"{GEMINI_API_ROOT}/v1beta/interactions",
+                {"x-goog-api-key": key, "Content-Type": "application/json"},
+                json.dumps(body).encode("utf-8"),
+                timeout=300,
+            )
+            payload = parse_json_bytes(raw)
+            if status < 400:
+                text, words = words_from_gemini(payload)
+                if not text:
+                    raise TranscribeError("התמלול יצא ריק")
+                return text, words
+            message = gemini_error_message(status, payload, raw)
+            last_error = message
+            if status == 429 and attempt < 2:
+                time.sleep(8 * (attempt + 1))
+                continue
+            if is_limit_error(status, message):
+                raise GeminiRetryable(message)
+            raise TranscribeError(f"התמלול נכשל ({message})")
+        raise GeminiRetryable(last_error or "התמלול נכשל")
+    finally:
+        delete_gemini_file(uploaded["name"])
+
+
+def transcribe_gemini_mp3(mp3_path: Path) -> tuple[str, list[dict], float]:
+    duration = media_duration_sec(mp3_path)
+    try:
+        print("gemini full file", flush=True)
+        text, words = transcribe_gemini_file(mp3_path)
+        segments = group_words(words) if words else [{"start": 0.0, "end": round(duration, 2), "text": text}]
+        return text, segments, duration
+    except GeminiRetryable as err:
+        print(f"gemini full file limited, splitting: {redact(str(err))}", flush=True)
+    with tempfile.TemporaryDirectory(prefix="kikar-tx-chunks-") as tmp:
+        chunks = split_mp3(mp3_path, Path(tmp))
+        texts = []
+        segments = []
+        for path, offset in chunks:
+            print(f"gemini chunk offset={offset:.1f}", flush=True)
+            text, words = transcribe_gemini_file(path)
+            texts.append(text)
+            if words:
+                segments.extend(group_words(words, offset))
+            elif text:
+                segments.append(
+                    {
+                        "start": round(offset, 2),
+                        "end": round(offset + media_duration_sec(path), 2),
+                        "text": text,
+                    }
+                )
+        merged = "\n".join(part for part in texts if part).strip()
+        if not merged:
+            raise TranscribeError("התמלול יצא ריק")
+        return merged, segments, duration
+
+
+def transcribe_whisper(audio_path: Path) -> tuple[str, list[dict], float]:
     from faster_whisper import WhisperModel
 
     threads = max(1, os.cpu_count() or 4)
-    model = WhisperModel(MODEL_ID, device="cpu", compute_type="int16", cpu_threads=threads)
+    model = WhisperModel(WHISPER_MODEL_ID, device="cpu", compute_type="int16", cpu_threads=threads)
     segments_iter, info = model.transcribe(
-        str(wav_path),
+        str(audio_path),
         language="he",
         vad_filter=True,
         beam_size=5,
@@ -255,7 +619,7 @@ def transcribe_wav(wav_path: Path) -> tuple[str, list[dict], float]:
         )
         parts.append(text)
         print(f"[{seg.start:.1f}-{seg.end:.1f}] {text}", flush=True)
-    duration = float(getattr(info, "duration", 0) or 0) or wav_duration_sec(wav_path)
+    duration = float(getattr(info, "duration", 0) or 0) or media_duration_sec(audio_path)
     return "\n".join(parts).strip(), segments, duration
 
 
@@ -295,6 +659,7 @@ def update_index(record: dict) -> None:
             "createdAt": record.get("createdAt"),
             "finishedAt": record.get("finishedAt"),
             "durationSec": record.get("durationSec"),
+            "engine": record.get("engine"),
             "error": record.get("error"),
         },
     )
@@ -314,18 +679,43 @@ def write_record(record: dict) -> None:
     update_index(record)
 
 
-def run_job(url: str, job_id: str) -> dict:
+def choose_engine(requested: str) -> str:
+    if requested == "whisper":
+        return "whisper"
+    if requested == "gemini":
+        if not gemini_key():
+            raise TranscribeError("חסר מפתח Gemini")
+        return "gemini"
+    return "gemini" if gemini_key() else "whisper"
+
+
+def run_job(url: str, job_id: str, engine: str) -> dict:
     if not JOB_ID_RE.match(job_id):
         raise TranscribeError("מזהה העבודה אינו תקין")
     created = utc_now()
     resolved = resolve_source(url)
     print(f"resolved {resolved['resolvedBy']} {resolved['mediaUrl']}", flush=True)
+    chosen = choose_engine(engine)
+    print(f"engine {chosen}", flush=True)
     with tempfile.TemporaryDirectory(prefix="kikar-tx-") as tmp:
-        wav_path = Path(tmp) / "audio.wav"
+        mp3_path = Path(tmp) / "audio.mp3"
         print("extracting audio", flush=True)
-        run_ffmpeg(resolved["mediaUrl"], wav_path)
+        extract_mp3(resolved["mediaUrl"], mp3_path)
         print("transcribing", flush=True)
-        text, segments, duration = transcribe_wav(wav_path)
+        if chosen == "gemini":
+            try:
+                text, segments, duration = transcribe_gemini_mp3(mp3_path)
+                model = GEMINI_MODEL_ID
+            except Exception as err:
+                if engine == "gemini":
+                    raise TranscribeError(redact(str(err))) from err
+                print(f"gemini failed, falling back to whisper: {redact(str(err))}", flush=True)
+                chosen = "whisper"
+                text, segments, duration = transcribe_whisper(mp3_path)
+                model = WHISPER_MODEL_ID
+        else:
+            text, segments, duration = transcribe_whisper(mp3_path)
+            model = WHISPER_MODEL_ID
     if not text:
         raise TranscribeError("התמלול יצא ריק")
     record = {
@@ -339,7 +729,8 @@ def run_job(url: str, job_id: str) -> dict:
         "createdAt": created,
         "finishedAt": utc_now(),
         "durationSec": round(duration, 1),
-        "model": MODEL_ID,
+        "engine": chosen,
+        "model": model,
         "language": "he",
         "text": text,
         "segments": segments,
@@ -361,11 +752,12 @@ def write_failure(job_id: str, url: str, message: str) -> None:
         "createdAt": utc_now(),
         "finishedAt": utc_now(),
         "durationSec": None,
-        "model": MODEL_ID,
+        "engine": None,
+        "model": None,
         "language": "he",
         "text": "",
         "segments": [],
-        "error": message,
+        "error": redact(message),
     }
     write_record(record)
 
@@ -374,6 +766,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", required=True)
     parser.add_argument("--job-id", default="")
+    parser.add_argument("--engine", choices=("auto", "gemini", "whisper"), default="auto")
     parser.add_argument("--resolve-only", action="store_true")
     args = parser.parse_args(argv)
     try:
@@ -382,17 +775,17 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if not args.job_id:
             raise TranscribeError("חסר מזהה עבודה")
-        record = run_job(args.url, args.job_id)
-        print(f"wrote {record['id']} chars={len(record['text'])}", flush=True)
+        record = run_job(args.url, args.job_id, args.engine)
+        print(f"wrote {record['id']} engine={record['engine']} chars={len(record['text'])}", flush=True)
         return 0
     except TranscribeError as err:
-        print(f"error: {err}", file=sys.stderr)
-        if args.job_id and not args.resolve_only:
+        print(f"error: {redact(str(err))}", file=sys.stderr)
+        if args.job_id and not args.resolve_only and args.engine != "gemini":
             write_failure(args.job_id, args.url, str(err))
         return 1
     except Exception as err:
-        print(f"error: {err}", file=sys.stderr)
-        if args.job_id and not args.resolve_only:
+        print(f"error: {redact(str(err))}", file=sys.stderr)
+        if args.job_id and not args.resolve_only and args.engine != "gemini":
             write_failure(args.job_id, args.url, "התמלול נכשל")
         return 1
 

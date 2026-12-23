@@ -27,21 +27,35 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          ffmpeg -version
+      - name: תמלול
+        id: gemini
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}" --engine gemini
       - name: מטמון מודל
+        if: steps.gemini.outcome != 'success'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: hf-ivrit-whisper-large-v3-turbo-ct2-v1
-      - name: התקנה
+      - name: גיבוי Whisper
+        if: steps.gemini.outcome != 'success'
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r scripts/requirements-transcribe.txt
-          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-          ffmpeg -version
-      - name: תמלול
-        env:
-          HF_HUB_DISABLE_TELEMETRY: "1"
-        run: python -u scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}"
+          python -u scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}" --engine whisper
       - name: שמירת תמלול
         if: always()
         run: bash scripts/ci-commit.sh "תמלול תוכנית" data/transcripts
+      - name: תוצאה
+        if: steps.gemini.outcome != 'success' && steps.gemini.outcome != 'skipped'
+        run: |
+          if [ ! -f "data/transcripts/${{ inputs.job_id }}.json" ]; then exit 1; fi
+          python -c "import json,sys; rec=json.load(open('data/transcripts/${{ inputs.job_id }}.json')); sys.exit(0 if rec.get('status')=='done' else 1)"
