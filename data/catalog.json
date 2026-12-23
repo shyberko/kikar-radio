@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:00:31.093Z",
+  "updatedAt": "2026-12-23T12:15:36.039Z",
   "items": [
+    {
+      "id": "3c1abeafb169",
+      "feed": "vod",
+      "title": "מומחה שפת הגוף מנתח את פגישת איזנקוט וטראמפ: \"הוא נראה כמו ילד שעלה לדוכן ונתנו לו מדליה\"",
+      "link": "https://www.kikar.co.il/news-interviews/amir-helmer",
+      "guid": "https://www.kikar.co.il/news-interviews/amir-helmer",
+      "pubDate": "2026-12-23T12:03:53.000Z",
+      "description": "מומחה התקשורת הלא-מילולית ד\"ר אמיר הלמר מנתח בריאיון ליוסי סרגובסקי את הופעתו של ראש הממשלה גדי איזנקוט בפגישה עם נשיא ארה\"ב דונלד טראמפ | מלחיצת היד הארוכה שהסתבכה, דרך הישיבה השמוטה ועד השימוש ב\"שליפים\" | ומה הוא אומר על ההשוואה לנתניהו? | צפו בריאיון (אולפן כיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/23/a5d47950-febf-11f1-9f8f-f7039755ffb7__h1080_w1920.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/69e2fc27-868e-4073-a4d8-4c271545b25c/play_480p.mp4",
+      "durationSec": 507,
+      "durationIso": "PT8M27S"
+    },
     {
       "id": "9b9f00557552",
       "feed": "vod",
