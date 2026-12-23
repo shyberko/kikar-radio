@@ -1413,6 +1413,15 @@
       "windowEnd": "2026-12-22T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-12-22T19:15:21.565Z"
+    },
+    "3fe873ad8976": {
+      "ruleId": "auto-music",
+      "playlistKey": "music",
+      "window": "week",
+      "windowStart": "2026-12-23T13:45:28.702Z",
+      "windowEnd": "2026-12-25T21:59:59.000Z",
+      "replacePrevious": false,
+      "approvedAt": "2026-12-23T13:45:28.702Z"
     }
   }
 }
