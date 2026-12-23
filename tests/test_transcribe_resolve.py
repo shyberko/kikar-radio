@@ -49,6 +49,43 @@ class ResolveTests(unittest.TestCase):
         )
         self.assertEqual(extracted["title"], "כותרת")
 
+    def test_gemini_words_and_chunk_offset(self):
+        payload = {
+            "steps": [
+                {
+                    "content": [
+                        {
+                            "text": "שלום לכיפות שחורות",
+                            "annotations": [
+                                {
+                                    "type": "word_info",
+                                    "text": "שלום",
+                                    "start_offset": "0.2s",
+                                    "end_offset": "0.6s",
+                                },
+                                {
+                                    "type": "word_info",
+                                    "text": "לכיפות",
+                                    "start_offset": "0.6s",
+                                    "end_offset": "1.1s",
+                                },
+                            ],
+                        }
+                    ]
+                }
+            ]
+        }
+        text, words = transcribe.words_from_gemini(payload)
+        self.assertIn("שלום", text)
+        segments = transcribe.group_words(words, offset=1500)
+        self.assertEqual(segments[0]["start"], 1500.2)
+        self.assertIn("שלום", segments[0]["text"])
+
+    def test_limit_error_detection(self):
+        self.assertTrue(transcribe.is_limit_error(429, "rate limit"))
+        self.assertTrue(transcribe.is_limit_error(400, "request too large"))
+        self.assertFalse(transcribe.is_limit_error(401, "invalid key"))
+
 
 if __name__ == "__main__":
     unittest.main()
