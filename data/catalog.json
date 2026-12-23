@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:15:23.838Z",
+  "updatedAt": "2026-12-23T16:30:27.121Z",
   "items": [
+    {
+      "id": "c8ab4cc3cff2",
+      "feed": "vod",
+      "title": "הורים שימו לב: חשד להתעללות בבית שמש | איזנקוט נפגש עם טראמפ",
+      "link": "https://www.kikar.co.il/ayom-bakikar/eisenkot-trump-mar-a-lago-meeting",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/eisenkot-trump-mar-a-lago-meeting",
+      "pubDate": "2026-12-23T15:31:25.000Z",
+      "description": "פגישת הבכורה במאר-א-לאגו: תיאום לצד פערים בין טראמפ לאיזנקוט ולחיצת היד שגנבה את ההצגה – ד\"ר אמיר הלמר מנתח את שפת הגוף | חשד להתעללות בבית שמש: גננת בת ארבעים ושלוש נעצרה | דרמה בעולם הכשרות: דרישה לעצור משלוח בשר מארגנטינה בשווי עשרים ושניים וחצי מיליון שקל | וגם: המהומות בביירות, התחזית למחר והתיעוד הקיצוני היומי • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/23/b41dbe10-fee5-11f1-9f8f-f7039755ffb7__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/dbc16d24-de57-4bc3-9c63-122ec5d64041/play_480p.mp4",
+      "durationSec": 310,
+      "durationIso": "PT5M10S"
+    },
     {
       "id": "46c0d635aad6",
       "feed": "vod",
@@ -3569,21 +3584,6 @@
       "seriesSlug": "music",
       "seriesName": "מוזיקה",
       "mediaUrl": "https://stream.kikar.co.il/da543334-47ae-4ad3-bb31-13b794123331/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "260217219814",
-      "feed": "music",
-      "title": "יענקי גערטנר משחרר שיר חדש: \"תפילת חתן וכלה\"",
-      "link": "https://www.kikar.co.il/music/yanky-gertner-tefilas-chosson-kallah-new-single",
-      "guid": "https://www.kikar.co.il/music/yanky-gertner-tefilas-chosson-kallah-new-single",
-      "pubDate": "2026-11-08T16:21:19.000Z",
-      "description": "הזמר והבדחן משיק שיר חדש על רגעי מצווה טאנז • תפילה עמוקה לחיים משותפים מאושרים | 'ברגע זה מחזיקים בכוח רוחני מיוחד' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/08/e223f690-db8f-11f1-8c0d-b50afe33ba9e__h900_w1600.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/6a1b2679-6afe-4c29-88e8-e47be9314aef/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
     }
