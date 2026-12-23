@@ -1,0 +1,47 @@
+name: תמלול תוכנית
+run-name: תמלול ${{ inputs.job_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "קישור לדף התוכנית או לקובץ המדיה"
+        required: true
+        type: string
+      job_id:
+        description: "מזהה עבודה מהממשק"
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: kikar-transcribe
+  cancel-in-progress: false
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: מטמון מודל
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-ivrit-whisper-large-v3-turbo-ct2-v1
+      - name: התקנה
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r scripts/requirements-transcribe.txt
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          ffmpeg -version
+      - name: תמלול
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: python scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}"
+      - name: שמירת תמלול
+        if: always()
+        run: bash scripts/ci-commit.sh "תמלול תוכנית" data/transcripts

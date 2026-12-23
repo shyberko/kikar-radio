@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="תמלול תוכניות וידאו של כיכר: מדביקים קישור ומקבלים את טקסט הדיבור.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'">
+  <title>תמלול תוכניות — כיכר</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#main">דילוג לתוכן</a>
+  <header class="top">
+    <div>
+      <p class="eyebrow">כיכר</p>
+      <h1>תמלול תוכנית</h1>
+    </div>
+    <button class="ghost" type="button" id="token-btn">טוקן GitHub</button>
+  </header>
+  <main id="main">
+    <section class="card" id="token-card" hidden>
+      <h2>חיבור חד־פעמי</h2>
+      <p>כדי להפעיל תמלול צריך טוקן GitHub של המאגר <bdi dir="ltr">shyberko/kikar-radio</bdi>, עם הרשאות Contents ו־Actions. הטוקן נשמר רק בדפדפן הזה. אם כבר חיברת את ממשק הרדיו באותו דפדפן, הטוקן משם ישמש גם כאן.</p>
+      <label class="field">טוקן
+        <input id="token-input" type="password" dir="ltr" autocomplete="off">
+      </label>
+      <div class="row">
+        <button type="button" id="token-save">שמירה</button>
+        <button class="ghost" type="button" id="token-clear">מחיקת הטוקן</button>
+      </div>
+      <p class="hint" id="token-status"></p>
+    </section>
+
+    <section class="card">
+      <form id="job-form">
+        <label class="field">קישור לתוכנית או לקובץ הווידאו
+          <input id="url-input" type="url" dir="ltr" inputmode="url" placeholder="https://www.kikar.co.il/..." required>
+        </label>
+        <button type="submit" id="go-btn">תמלל</button>
+      </form>
+      <p class="hint">אפשר להדביק דף מ־kikar.co.il או קישור ישיר לקובץ מ־stream.kikar.co.il. תוכנית של כשעה נמשכת בדרך כלל כמה עשרות דקות.</p>
+    </section>
+
+    <section class="card" id="status-card" hidden>
+      <h2>מצב</h2>
+      <p id="status-text" aria-live="polite"></p>
+      <p class="hint" id="status-detail"></p>
+    </section>
+
+    <section class="card" id="result-card" hidden>
+      <div class="result-head">
+        <div>
+          <h2 id="result-title">תמלול</h2>
+          <p class="hint" id="result-meta"></p>
+        </div>
+        <div class="row">
+          <button type="button" id="copy-btn">העתקה</button>
+          <button class="ghost" type="button" id="download-btn">הורדה</button>
+        </div>
+      </div>
+      <pre id="transcript" tabindex="0"></pre>
+    </section>
+
+    <section class="card">
+      <h2>תמלולים קודמים</h2>
+      <ul id="history" class="history"></ul>
+      <p class="hint" id="history-empty">עדיין אין תמלולים שמורים.</p>
+    </section>
+  </main>
+  <p class="toast" id="toast" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
