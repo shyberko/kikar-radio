@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T18:00:36.867Z",
+  "updatedAt": "2026-12-23T18:15:33.600Z",
   "items": [
+    {
+      "id": "aca345b8ffc0",
+      "feed": "vod",
+      "title": "פייגלין לא רואה בעיניים: \"איזנקוט בובה של אהוד ברק\" • ומה המחדל של נתניהו",
+      "link": "https://www.kikar.co.il/news-interviews/feiglin-political-update",
+      "guid": "https://www.kikar.co.il/news-interviews/feiglin-political-update",
+      "pubDate": "2026-12-23T18:13:55.000Z",
+      "description": "חה\"כ משה פייגלין בריאיון נטול פילטרים: מדוע לא איחל בהצלחה לראש הממשלה בפגישה עם טראמפ, ההתנגדות הנחרצת למינוי אחמד טיבי ליו\"ר וועדת הבריאות, הביקורת על נתניהו וקציני צה\"ל • והמסר ליהדות התורה: \"החמאסניק לא מבדיל ביניכם לשמאלן מקיבוץ בארי\" | צפו (אולפן כיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/23/0263d920-fee5-11f1-828f-7504fbb5e0f0__h1080_w1920.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/71875c86-f90f-4242-b3b5-ba016ee97149/play_480p.mp4",
+      "durationSec": 2175,
+      "durationIso": "PT36M15S"
+    },
     {
       "id": "c8ab4cc3cff2",
       "feed": "vod",
