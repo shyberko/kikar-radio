@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:28:54Z",
+  "updatedAt": "2026-12-23T13:18:39Z",
   "items": [
+    {
+      "id": "tx-my05r3kd-ib6zkx",
+      "title": "מומחה שפת הגוף מנתח את פגישת איזנקוט וטראמפ: \"הוא נראה כמו ילד שעלה לדוכן ונתנו לו מדליה\"",
+      "sourceUrl": "https://www.kikar.co.il/videos/news-interviews/amir-helmer",
+      "mediaUrl": "https://stream.kikar.co.il/69e2fc27-868e-4073-a4d8-4c271545b25c/play_480p.mp4",
+      "status": "done",
+      "createdAt": "2026-12-23T13:18:20Z",
+      "finishedAt": "2026-12-23T13:18:39Z",
+      "durationSec": 506.2,
+      "engine": "gemini",
+      "error": null
+    },
     {
       "id": "tx-gemini-check1",
       "title": "מ\"אינתיפאדת נתניהו\" ועד \"באמא שלי מטפלות עכשיו ערביות, גזען\" | כשהסערה ברחובות הגיעה לאולפן",
