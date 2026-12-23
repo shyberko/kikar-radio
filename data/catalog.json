@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:30:28.436Z",
+  "updatedAt": "2026-12-23T17:45:31.299Z",
   "items": [
     {
       "id": "c8ab4cc3cff2",
@@ -3526,36 +3526,6 @@
       "mediaUrl": "https://stream.kikar.co.il/9d666bb6-3182-4caf-9363-ef27aa80c801/play_480p.mp4",
       "durationSec": 433,
       "durationIso": "PT7M13S"
-    },
-    {
-      "id": "fe3830c3a885",
-      "feed": "music",
-      "title": "נותי פוקס בסינגל חדש: \"לגמרי חופשי\"",
-      "link": "https://www.kikar.co.il/music/noti-fox-legamri-chofshi-new-single",
-      "guid": "https://www.kikar.co.il/music/noti-fox-legamri-chofshi-new-single",
-      "pubDate": "2026-11-08T17:43:43.000Z",
-      "description": "שיר על חירות פנימית שנולד מתוך שיחת לב אל לב בהרי ניו יורק, ומלווה בקליפ שנוצר בבינה מלאכותית",
-      "poster": "https://i.kikar.co.il/2026/11/08/b4e16440-db9b-11f1-824c-fbbfed99879f__h720_w1280.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/25bd08b0-1205-4248-8daf-ef22791f873d/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "2a2323b20e56",
-      "feed": "vod",
-      "title": "\"שיקרו לנו בחיוך על כל מכה\": העדות המטלטלת של ההורים ממעון הזוועות באריאל",
-      "link": "https://www.kikar.co.il/news-interviews/daycare-abuse-ariel-parents-testimony",
-      "guid": "https://www.kikar.co.il/news-interviews/daycare-abuse-ariel-parents-testimony",
-      "pubDate": "2026-11-08T17:30:31.000Z",
-      "description": "כתב אישום מחריד בגין יותר מ-400 מקרי התעללות הוגש נגד המנהלת ושתי מטפלות במעון באריאל – ומתייחס לתקופה של פחות מ-40 ימי פעילות בלבד • בריאיון באולפן 'כיכר', משחזרים שמואל וחיה גבר, הורים לפעוט במעון, את הרגע שבו נחשפו בבית המשפט לתיאורים הסדיסטיים, חושפים את מנגנון הטיוח השיטתי שמנע מההורים לחשוד \"על כל שריטה ומכה שלחו הודעה מנומקת כדי שלא נדבר בינינו\", ותוקפים בחריפות את מחדל הפיקוח של משרד החינו",
-      "poster": "https://i.kikar.co.il/2026/11/08/c4a09710-db88-11f1-824c-fbbfed99879f__h572_w1024.webp",
-      "seriesSlug": "news-interviews",
-      "seriesName": "ראיונות חדשותיים",
-      "mediaUrl": "https://stream.kikar.co.il/42da711e-dc94-4ae4-996e-98c8dee61d88/play_480p.mp4",
-      "durationSec": 589,
-      "durationIso": "PT9M49S"
     }
   ]
 }
