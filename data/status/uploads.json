@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:22:50.629Z",
+  "updatedAt": "2026-12-23T18:05:56.162Z",
   "lastRun": {
-    "startedAt": "2026-12-23T16:22:45.759Z",
-    "finishedAt": "2026-12-23T16:22:50.629Z",
+    "startedAt": "2026-12-23T18:05:41.133Z",
+    "finishedAt": "2026-12-23T18:05:56.162Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 15,
     "itemId": null,
-    "runId": "51380627451",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51380627451"
+    "runId": "51402166239",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51402166239"
   },
   "items": {
     "bd340631d488": {
@@ -3536,6 +3536,23 @@
       "durationSec": 2933,
       "title": "\"לא נסכים שיקראו ליהודי נאצי\": סערת המחאות, הגיוס והקרע עם תקשורת הימין",
       "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-23T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "c8ab4cc3cff2": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 304,
+      "azuraPath": "kikar-auto/vod/c8ab4cc3cff2.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-23T18:05:55.977Z",
+      "durationSec": 309,
+      "title": "הורים שימו לב: חשד להתעללות בבית שמש | איזנקוט נפגש עם טראמפ",
+      "seriesSlug": "ayom-bakikar",
       "feed": "vod",
       "windowEnd": "2026-12-23T21:59:59.000Z",
       "errorCode": null,
