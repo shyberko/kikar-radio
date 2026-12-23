@@ -41,7 +41,7 @@ jobs:
       - name: תמלול
         env:
           HF_HUB_DISABLE_TELEMETRY: "1"
-        run: python scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}"
+        run: python -u scripts/transcribe.py --url "${{ inputs.url }}" --job-id "${{ inputs.job_id }}"
       - name: שמירת תמלול
         if: always()
         run: bash scripts/ci-commit.sh "תמלול תוכנית" data/transcripts
