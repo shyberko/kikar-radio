@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:15:37.733Z",
+  "updatedAt": "2026-12-24T14:30:44.158Z",
   "items": [
+    {
+      "id": "fb3b95104113",
+      "feed": "vod",
+      "title": "הנוער החרדי ש'זולג' להפגנות וכאבים איומים במשך ארבע שעות | דבר ראשון",
+      "link": "https://www.kikar.co.il/davar-rishon/man-screams-in-pain-kidney-stones",
+      "guid": "https://www.kikar.co.il/davar-rishon/man-screams-in-pain-kidney-stones",
+      "pubDate": "2026-12-24T14:28:24.000Z",
+      "description": "ישי כהן: לא היה משא ומתן עם הממשלה אלא מתן ומתן. לא הסדרנו את מעמד לומדי התורה\" | נתן קון: \"הציונות הדתית מוכנה להיות 'הפראייר הכי ערכי שיש' | יהוידע כהן: \"המתקפה של ח\"כ אשר על חילול השבת בהפגנות היא עניין של פוזיציה | אריאל שרפר: \"ציניות היא המחלה הגדולה של דורנו | וגם: העיקר הבריאות והסדקים שכולם מעדיפים לא לראות (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/24/e0b49510-ff9f-11f1-9f8f-f7039755ffb7__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/79ea44ea-32cc-4a1b-ac6b-15c0692607af/play_480p.mp4",
+      "durationSec": 1991,
+      "durationIso": "PT33M11S"
+    },
     {
       "id": "bf1913b3629a",
       "feed": "vod",
