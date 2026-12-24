@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:07:51.251Z",
+  "updatedAt": "2026-12-24T15:15:25.604Z",
   "items": [
+    {
+      "id": "75c2a8b999a3",
+      "feed": "vod",
+      "title": "חדשנות: כך \"סקיי-דייב\" של ChatGPT הופך את המחשב לשיחה חיה",
+      "link": "https://www.kikar.co.il/davar-rishon/chatgpt-skydive-feature-turns-pc-into-live-chat",
+      "guid": "https://www.kikar.co.il/davar-rishon/chatgpt-skydive-feature-turns-pc-into-live-chat",
+      "pubDate": "2026-12-24T15:10:41.000Z",
+      "description": "כל מה שחדש בעולמות הבינה המלאכותית | משה מנס ואלחנן טווג בעידכון מבהיל | הבוטים כבר מנהלים את היומן: כשהמיוז מדברים ביניהם במקומנו | קריסת המיומנויות הישנות: פוטושופ ואקסל הופכים למוצג מוזיאוני | מות חוות הדעת וסוף המבצעים: הרעידה הכלכלית שאף אחד לא מוכן אליה | מהקטשופ ועד המאזן: המלכודת והנוחות של סוכנים אוטונומיים (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/24/f5217d30-ffa7-11f1-9f8f-f7039755ffb7__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/a446220c-f55b-47a5-83b1-0e32cec3b5da/play_480p.mp4",
+      "durationSec": 1078,
+      "durationIso": "PT17M58S"
+    },
     {
       "id": "fb3b95104113",
       "feed": "vod",
