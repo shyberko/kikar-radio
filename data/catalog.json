@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:00:16.879Z",
+  "updatedAt": "2026-12-24T15:07:51.251Z",
   "items": [
     {
       "id": "fb3b95104113",
@@ -3541,21 +3541,6 @@
       "mediaUrl": "https://stream.kikar.co.il/7077da05-f3fa-49a4-9b4f-527562deafdc/play_480p.mp4",
       "durationSec": 3012,
       "durationIso": "PT50M12S"
-    },
-    {
-      "id": "9002b7e7271a",
-      "feed": "vod",
-      "title": "החילונים מחזיקים את החרדים? המומחה בא לעשות סדר במספרים | ומדוע המדינה לוקחת חצי מהרווח",
-      "link": "https://www.kikar.co.il/davar-rishon/haredi-economy-budget-myths",
-      "guid": "https://www.kikar.co.il/davar-rishon/haredi-economy-budget-myths",
-      "pubDate": "2026-11-09T15:07:38.000Z",
-      "description": "0.27% ששיגעו את המדינה: האמת הכלכלית שמאחורי תקציב הישיבות | תמיר מנדובסקי ומשה מנס בשיחה על עתיד ילדינו, כלכה, פוליטיקה וסיכון מיותר בלא לעשות כלום | ריבית דריבית מול תרמיות: הקרב על העתיד הפיננסי של המגזר | המתמטיקה של המיסוי: למה המדינה לוקחת חצי מהרווחים שלכם ולאן הכסף באמת הולך? (כלכלה)",
-      "poster": "https://i.kikar.co.il/2026/11/09/af2464f0-dc48-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/81b3e23c-3ea7-422f-9c62-5f45229a8db0/play_480p.mp4",
-      "durationSec": 2371,
-      "durationIso": "PT39M31S"
     }
   ]
 }
