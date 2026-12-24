@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:30:34.393Z",
+  "updatedAt": "2026-12-24T19:45:38.052Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3541,21 +3541,6 @@
       "mediaUrl": "https://stream.kikar.co.il/f4ce0bb1-9827-4069-afae-7646671edfaa/play_480p.mp4",
       "durationSec": 1976,
       "durationIso": "PT32M56S"
-    },
-    {
-      "id": "08b867ba9dd8",
-      "feed": "vod",
-      "title": "הח\"כ הסרוג: \"מתחנן לגדולי ישראל שלא ללכת עם השמאל\"",
-      "link": "https://www.kikar.co.il/vod/haredi-religious-zionism-coalition",
-      "guid": "https://www.kikar.co.il/vod/haredi-religious-zionism-coalition",
-      "pubDate": "2026-11-09T19:32:04.000Z",
-      "description": "בראיון בכורה במשכן הכנסת, חבר הכנסת הטרי מטעם 'הציונות הדתית', צביקה מור, פונה בקריאה נרגשת לציבור החרדי ולהנהגתו הרוחנית: מזהיר משיתוף פעולה עם ליברמן ואיזנקוט, תוקף בחריפות את התנהלות היועמ\"שית והמעצרים האלימים, ומבהיר: \"מכירים בערך התורה - רק איתנו נשמור על עולם הישיבות\" | צפו",
-      "poster": "https://i.kikar.co.il/2026/11/09/06dd1bf0-dc59-11f1-824c-fbbfed99879f__h1080_w1920.jpg",
-      "seriesSlug": "vod",
-      "seriesName": "VOD",
-      "mediaUrl": "https://stream.kikar.co.il/ade6e599-5418-4651-8006-36852a587768/play_480p.mp4",
-      "durationSec": 304,
-      "durationIso": "PT5M4S"
     }
   ]
 }
