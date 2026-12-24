@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:00:40.012Z",
+  "updatedAt": "2026-12-24T09:15:36.459Z",
   "items": [
     {
       "id": "aca345b8ffc0",
@@ -3526,21 +3526,6 @@
       "mediaUrl": "https://stream.kikar.co.il/81b3e23c-3ea7-422f-9c62-5f45229a8db0/play_480p.mp4",
       "durationSec": 2371,
       "durationIso": "PT39M31S"
-    },
-    {
-      "id": "d1ae59eb0cfb",
-      "feed": "vod",
-      "title": "נעדר בסיכון, ארבעה חודשים: \"הוא יצא לסיבוב של שעה - ובלעה אותו האדמה\" | איפה יהודה ספרקה?",
-      "link": "https://www.kikar.co.il/news-interviews/missing-persons-israel",
-      "guid": "https://www.kikar.co.il/news-interviews/missing-persons-israel",
-      "pubDate": "2026-11-09T09:01:19.000Z",
-      "description": "ארבעה חודשים חלפו מאז שיהודה ספרקה בן ה-24 יצא מביתו בשכונת שערי חסד בירושלים ללא טלפון וארנק, ומאז נעלמו עקבותיו | בריאיון באולפן 'כיכר השבת' משחזר אחיו מנחם את ליל ההיעלמות, מספר על חיפושי המשטרה ומציג את הערכת הגורמים המקצועיים שלפיה אחיו עדיין בחיים • צפו בריאיון (חרדים, בארץ)",
-      "poster": "https://i.kikar.co.il/2026/11/08/701c62b0-db6e-11f1-824c-fbbfed99879f__h1080_w1920.png",
-      "seriesSlug": "news-interviews",
-      "seriesName": "ראיונות חדשותיים",
-      "mediaUrl": "https://stream.kikar.co.il/9d666bb6-3182-4caf-9363-ef27aa80c801/play_480p.mp4",
-      "durationSec": 433,
-      "durationIso": "PT7M13S"
     }
   ]
 }
