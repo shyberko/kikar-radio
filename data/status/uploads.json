@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:06:09.936Z",
+  "updatedAt": "2026-12-24T15:06:22.275Z",
   "lastRun": {
-    "startedAt": "2026-12-24T14:06:05.052Z",
-    "finishedAt": "2026-12-24T14:06:09.936Z",
+    "startedAt": "2026-12-24T15:05:30.489Z",
+    "finishedAt": "2026-12-24T15:06:22.275Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 14,
     "itemId": null,
-    "runId": "51600851886",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51600851886"
+    "runId": "51610898720",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51610898720"
   },
   "items": {
     "bd340631d488": {
@@ -3558,6 +3558,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-23T22:05:37.586Z"
+    },
+    "fb3b95104113": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 305,
+      "azuraPath": "kikar-auto/vod/fb3b95104113.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-24T15:06:22.092Z",
+      "durationSec": 1990,
+      "title": "הנוער החרדי ש'זולג' להפגנות וכאבים איומים במשך ארבע שעות | דבר ראשון",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-24T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
