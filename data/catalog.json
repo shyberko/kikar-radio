@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T17:00:42.116Z",
+  "updatedAt": "2026-12-24T17:15:28.690Z",
   "items": [
+    {
+      "id": "edb5c3991ac3",
+      "feed": "vod",
+      "title": "הקרב של 'דגל התורה' מול ינון מגל, הוויתורים הצפויים בגיוס והמבוכה של איזנקוט | פאנל אולפן ליל שישי",
+      "link": "https://www.kikar.co.il/friday-night-studio/degel-hatorah-fights-yinon-magal-draft-debate",
+      "guid": "https://www.kikar.co.il/friday-night-studio/degel-hatorah-fights-yinon-magal-draft-debate",
+      "pubDate": "2026-12-24T17:00:00.000Z",
+      "description": "סוף שבוע סוער בזירה הפוליטית והחרדית: ב'דגל התורה' מעלים הילוך במלחמה נגד ינון מגל ותקשורת הימין, ומאחורי הקלעים מתנהלים מאמצים קדחתניים לצירוף פרוש ושטארק לקואליציה בצל הדילמה סביב הוויתורים הצפויים בחוק הגיוס; ובזירה המדינית הפגישה של ראש הממשלה איזנקוט עם טראמפ • באולפן 'ליל שישי', בהגשת ישי כהן, התכנסו חנני ברייטקופף, אבי וידרמן, אברהם קרויזר ואבי גרינצייג • צפו בתוכנית (אולפן ליל שישי)",
+      "poster": "https://i.kikar.co.il/2026/12/24/4017c770-ff9b-11f1-9f8f-f7039755ffb7__h1080_w1920.png",
+      "seriesSlug": "friday-night-studio",
+      "seriesName": "אולפן ליל שישי",
+      "mediaUrl": "https://stream.kikar.co.il/04ad11cb-f19b-4765-b97f-deafb1619079/play_480p.mp4",
+      "durationSec": 1503,
+      "durationIso": "PT25M3S"
+    },
     {
       "id": "a74c458f96f3",
       "feed": "vod",
