@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:06:22.275Z",
+  "updatedAt": "2026-12-24T17:06:32.340Z",
   "lastRun": {
-    "startedAt": "2026-12-24T15:05:30.489Z",
-    "finishedAt": "2026-12-24T15:06:22.275Z",
+    "startedAt": "2026-12-24T17:05:33.803Z",
+    "finishedAt": "2026-12-24T17:06:32.340Z",
     "ok": true,
-    "uploaded": 1,
+    "uploaded": 2,
     "failed": 0,
     "removed": 0,
     "held": 0,
-    "reassigned": 14,
+    "reassigned": 15,
     "itemId": null,
-    "runId": "51610898720",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51610898720"
+    "runId": "51630782426",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/51630782426"
   },
   "items": {
     "bd340631d488": {
@@ -3560,7 +3560,7 @@
       "removedAt": "2026-12-23T22:05:37.586Z"
     },
     "fb3b95104113": {
-      "state": "active",
+      "state": "replaced",
       "attempts": 1,
       "azuraFileId": 305,
       "azuraPath": "kikar-auto/vod/fb3b95104113.mp3",
@@ -3570,6 +3570,40 @@
       "durationSec": 1990,
       "title": "הנוער החרדי ש'זולג' להפגנות וכאבים איומים במשך ארבע שעות | דבר ראשון",
       "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-24T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": "2026-12-24T17:06:19.226Z"
+    },
+    "75c2a8b999a3": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 306,
+      "azuraPath": "kikar-auto/vod/75c2a8b999a3.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-24T17:06:18.922Z",
+      "durationSec": 1077,
+      "title": "חדשנות: כך \"סקיי-דייב\" של ChatGPT הופך את המחשב לשיחה חיה",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-24T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "a74c458f96f3": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 307,
+      "azuraPath": "kikar-auto/vod/a74c458f96f3.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-24T17:06:32.161Z",
+      "durationSec": 302,
+      "title": "17 שנה בכלא על ריגול לאיראן | והאנשים שאסור להם לנהוג",
+      "seriesSlug": "ayom-bakikar",
       "feed": "vod",
       "windowEnd": "2026-12-24T21:59:59.000Z",
       "errorCode": null,
