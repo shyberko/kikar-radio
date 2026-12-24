@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:45:26.395Z",
+  "updatedAt": "2026-12-24T13:00:30.138Z",
   "items": [
+    {
+      "id": "bf1913b3629a",
+      "feed": "vod",
+      "title": "\"דרוש שילוב של סוס פרא ולורד אנגלי\" | מודעת הדרושים המוזרה ביותר",
+      "link": "https://www.kikar.co.il/chaim-beizy/living-easy-episode-december-21",
+      "guid": "https://www.kikar.co.il/chaim-beizy/living-easy-episode-december-21",
+      "pubDate": "2026-12-24T12:47:41.000Z",
+      "description": "כדי לשבת בקופה של סופרמרקט צריך הכשרה, כדי לגדל ילד לא מבקשים מאיתנו שום תעודה | האם חינוך הוא באמת מקצוע מסובך? | על האהבה, על הגבול ועל שלושת הדברים הפשוטים שכל ילד צריך | פרק שמיני בסדרת \"מדברים על תשובה\" עם הרב אסף רצון והרב משה כהן • צפו/האזינו (חיים באיזי)",
+      "poster": "https://i.kikar.co.il/2026/12/23/c8e73f90-feb5-11f1-9f8f-f7039755ffb7__h1080_w1920.png",
+      "seriesSlug": "chaim-beizy",
+      "seriesName": "חיים באיז\"י",
+      "mediaUrl": "https://stream.kikar.co.il/2602ba6e-79fe-4db1-ac57-87cdf483ccb7/play_480p.mp4",
+      "durationSec": 3274,
+      "durationIso": "PT54M34S"
+    },
     {
       "id": "aca345b8ffc0",
       "feed": "vod",
