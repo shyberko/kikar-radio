@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:15:25.604Z",
+  "updatedAt": "2026-12-24T15:30:22.340Z",
   "items": [
+    {
+      "id": "a74c458f96f3",
+      "feed": "vod",
+      "title": "17 שנה בכלא על ריגול לאיראן | והאנשים שאסור להם לנהוג",
+      "link": "https://www.kikar.co.il/ayom-bakikar/golan-police-spokesman-doron-dismissal",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/golan-police-spokesman-doron-dismissal",
+      "pubDate": "2026-12-24T15:20:05.000Z",
+      "description": "יאיר גולן מחריף את הטון ומתעקש על הדחת דובר המשטרה אריה דורון, בן גביר פנה ליועמ\"שית ומאיים בעתירה לבג\"ץ | תת-אלוף קובי הלר הודה בבג\"ץ בכישלון צה\"ל בטיפול בפשיעה הלאומנית | הרס בבנימין: מעל מאה שוטרים פינו עשרה ילדים באישון לילה | וגם: הרשעת המרגלים מלוד, הראיון עם משה פייגלין והתחזית לסוף השבוע • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/24/9cd7c440-ffac-11f1-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/800765a8-8db3-478e-b2cd-51e129f4f934/play_480p.mp4",
+      "durationSec": 303,
+      "durationIso": "PT5M3S"
+    },
     {
       "id": "75c2a8b999a3",
       "feed": "vod",
