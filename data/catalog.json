@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T17:45:27.774Z",
+  "updatedAt": "2026-12-24T18:00:24.789Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3556,21 +3556,6 @@
       "mediaUrl": "https://stream.kikar.co.il/ade6e599-5418-4651-8006-36852a587768/play_480p.mp4",
       "durationSec": 304,
       "durationIso": "PT5M4S"
-    },
-    {
-      "id": "61a92d66852c",
-      "feed": "vod",
-      "title": "הישראלי המכוער: השליכו את המדריך מהסירה | הח\"כים החדשים בראיון ל'כיכר'",
-      "link": "https://www.kikar.co.il/ayom-bakikar/knesset-26-new-members-swearing-in",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/knesset-26-new-members-swearing-in",
-      "pubDate": "2026-11-09T17:49:18.000Z",
-      "description": "הכנסת ה-26 יוצאת לדרך: הח\"כים החדשים הגיעו למשכן – אליקים שטארק, יהודה ויספיש וטלי גוטליב הוותיקה מדברים לכיכר | נתניהו קורא לאחדות: בהובלתי וללא רוטציה | פגישת איזנקוט וליברמן: ביטחון מלא בהקמת ממשלה | טראמפ נגד תוצאות האמצע: מפקפק ביושרת הבחירות | מזג האוויר: בהיר ושמשי בירושלים | והתיעוד: ישראלים דחפו עובד זר למים | צפו (היום בכיכר)",
-      "poster": "https://i.kikar.co.il/2026/11/09/7eb69aa0-dc65-11f1-8c0d-b50afe33ba9e__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/22814efc-02d8-4dbd-a555-e6af1123858f/play_480p.mp4",
-      "durationSec": 287,
-      "durationIso": "PT4M47S"
     }
   ]
 }
