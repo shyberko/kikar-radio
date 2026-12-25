@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:00:32.555Z",
+  "updatedAt": "2026-12-25T17:15:31.917Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3511,21 +3511,6 @@
       "mediaUrl": "https://stream.kikar.co.il/2d96a0c7-58ec-4d21-a6ed-6e052578b9e0/play_480p.mp4",
       "durationSec": 190,
       "durationIso": "PT3M10S"
-    },
-    {
-      "id": "f4df5c794e5c",
-      "feed": "vod",
-      "title": "יום ההשבעה במשכן - הרגעים החריגים במליאה | מעצר תלמידי הישיבה",
-      "link": "https://www.kikar.co.il/ayom-bakikar/knesset-swearing-in-ceremony",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/knesset-swearing-in-ceremony",
-      "pubDate": "2026-11-10T17:10:57.000Z",
-      "description": "השבעת הכנסת ה-26: קריאת הרצוג למנוע בחירות והרגעים החריגים והמרגשים במליאה | שיא היסטורי: נתניהו עקף את שמעון פרס | תחקיר מטלטל: עשרות תינוקות חרדים נפטרו במסגרות פרטיות | מעצר בכביש 90: בחורי ישיבה הוסגרו לצבא | והתיעוד הקיצוני היומי - אחרי התחזית: שוטר אירופי מול מהגר אלים | (היום בכיכר)",
-      "poster": "https://i.kikar.co.il/2026/11/10/dc68e140-dd27-11f1-8c0d-b50afe33ba9e__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/ddf39102-a894-4a42-b00f-6dd9e8229f3b/play_480p.mp4",
-      "durationSec": 233,
-      "durationIso": "PT3M53S"
     }
   ]
 }
