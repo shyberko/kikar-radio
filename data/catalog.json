@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:00:29.227Z",
+  "updatedAt": "2026-12-25T13:15:32.441Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3526,21 +3526,6 @@
       "mediaUrl": "https://stream.kikar.co.il/ddf39102-a894-4a42-b00f-6dd9e8229f3b/play_480p.mp4",
       "durationSec": 233,
       "durationIso": "PT3M53S"
-    },
-    {
-      "id": "3b38538fd6e3",
-      "feed": "vod",
-      "title": "צבוע ושקרן? מדוע לובשי החולצות הכחולות הולכים לג' והאמת מאחורי שיווק הקרקעות",
-      "link": "https://www.kikar.co.il/davar-rishon/haredi-working-identity-authenticity",
-      "guid": "https://www.kikar.co.il/davar-rishon/haredi-working-identity-authenticity",
-      "pubDate": "2026-11-10T13:07:40.000Z",
-      "description": "למה חובשי החולצות הכחולות מרגישים שייכים ליהדות התורה | האמת הכואבת מאחורי שיווק הקרקעות החקלאיות: דירות בחלום ב-40,000 ש\"ח למטר | אמונה, אחריות ו'מכתוב' של ערבים, האם בגלל האמונה שיש לנו, אנחנו משלמים בדם? | וגם, חיסונים, הרזייה, גיוס ואיך מתמודדים עם דו\"ח כואב (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/10/591db160-dd01-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/f4ce0bb1-9827-4069-afae-7646671edfaa/play_480p.mp4",
-      "durationSec": 1976,
-      "durationIso": "PT32M56S"
     }
   ]
 }
