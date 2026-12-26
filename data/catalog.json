@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:45:36.525Z",
+  "updatedAt": "2026-12-26T17:00:33.691Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3421,21 +3421,6 @@
       "mediaUrl": "https://stream.kikar.co.il/73412b43-9f18-4b2e-bef2-92c3dbae3e1b/play_480p.mp4",
       "durationSec": 2648,
       "durationIso": "PT44M8S"
-    },
-    {
-      "id": "3024bbafc567",
-      "feed": "vod",
-      "title": "הטיל הישראלי המתקדם בעולם: מהיר, קטלני ויכול להגיע לכל נקודה בגלובוס",
-      "link": "https://www.kikar.co.il/ayom-bakikar/super-ice-breaker-missile-rafael",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/super-ice-breaker-missile-rafael",
-      "pubDate": "2026-11-11T16:58:03.000Z",
-      "description": "היום בכותרות: חשיפת טיל השיוט החדש: SUPER ICE של רפאל | \"ברית המשתמטים\": פרוש תוקף מדוכן הכנסת | פלונטר בסביבת נתניהו והתקדמות בכנסת | מצב קריטי בעקבות שפעת | תיעוד קיצוני של לוחמי האש ומוות קטלני במודיעין עילית (היום בכיכר)",
-      "poster": "https://i.kikar.co.il/2026/11/11/1c8833d0-ddea-11f1-8c0d-b50afe33ba9e__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/f040c78e-3479-457c-ba46-c7b99e2578fc/play_480p.mp4",
-      "durationSec": 422,
-      "durationIso": "PT7M2S"
     }
   ]
 }
