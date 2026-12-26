@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:45:30.812Z",
+  "updatedAt": "2026-12-26T14:00:31.229Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3466,21 +3466,6 @@
       "mediaUrl": "https://stream.kikar.co.il/09de9972-6ee0-450d-be84-b61e808686c6/play_480p.mp4",
       "durationSec": 2035,
       "durationIso": "PT33M55S"
-    },
-    {
-      "id": "30aa9dffa6c7",
-      "feed": "music",
-      "title": "מאור בן חיים משחרר סינגל חדש: 'הכל לטובה' - מסר של אמונה ותקווה",
-      "link": "https://www.kikar.co.il/music/maor-ben-chaim-hakol-letova-new-single",
-      "guid": "https://www.kikar.co.il/music/maor-ben-chaim-hakol-letova-new-single",
-      "pubDate": "2026-11-11T13:51:19.000Z",
-      "description": "היוצר הצעיר מחיפה משחרר שיר אופטימי ומחזק • מילים ולחן: קובי בן חיים, עיבוד: מור בן יאיר | 'גם אם עכשיו לא רואים, הכל לטובה' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/11/82300140-ddd6-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/8833d654-27bb-4a60-a0aa-5de45904508e/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
