@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:15:25.580Z",
+  "updatedAt": "2026-12-26T20:30:32.046Z",
   "items": [
+    {
+      "id": "076f86a2f520",
+      "feed": "vod",
+      "title": "\"גזען, גזען, גזען\" | איש 'יש עתיד' הגן על הערבים וזה מה שקרה באולפן",
+      "link": "https://www.kikar.co.il/kipot-shchorot/davidson-zaga-arab-prime-minister-debate",
+      "guid": "https://www.kikar.co.il/kipot-shchorot/davidson-zaga-arab-prime-minister-debate",
+      "pubDate": "2026-12-26T20:14:00.000Z",
+      "description": "אחרי שצעק על הרב זאגא \"אתה גזען\" בכמה הזדמנויות לאורך השידור ב'כיפות שחורות', חבר הכנסת לשעבר מיש עתיד נשאל בשידור אם יסכים לראש ממשלה ערבי – והשיב בנחרצות: \"לא מוכן, כי זו מדינת העם היהודי\" - הקטע שרץ ברשתות והתגובות מהקהל • צפו (מתוך התוכנית 'כיפות שחורות')",
+      "poster": "https://i.kikar.co.il/2026/12/24/8642dff0-ff8c-11f1-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "kipot-shchorot",
+      "seriesName": "כיפות שחורות",
+      "mediaUrl": "https://stream.kikar.co.il/c6833374-fcd4-42ca-a07f-dadc2632f4fd/play_480p.mp4",
+      "durationSec": 41,
+      "durationIso": "PT41S"
+    },
     {
       "id": "980b12266c3f",
       "feed": "vod",
