@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:00:31.229Z",
+  "updatedAt": "2026-12-26T14:15:35.245Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3436,36 +3436,6 @@
       "mediaUrl": "https://stream.kikar.co.il/f040c78e-3479-457c-ba46-c7b99e2578fc/play_480p.mp4",
       "durationSec": 422,
       "durationIso": "PT7M2S"
-    },
-    {
-      "id": "6afe261aa218",
-      "feed": "music",
-      "title": "ניסן וועבער במחרוזת 'ידיד נפש' שתעצור אתכם לרגע: כל הלחנים שאהבתם",
-      "link": "https://www.kikar.co.il/music/nisan-weber-yedid-nefesh-medley-new-release",
-      "guid": "https://www.kikar.co.il/music/nisan-weber-yedid-nefesh-medley-new-release",
-      "pubDate": "2026-11-11T14:06:24.000Z",
-      "description": "הזמר משיק מחרוזת מושקעת לפיוט 'ידיד נפש' • משלבת לחנים של יוסי גרין, פינקי וועבער ועוד | 'להעביר את התחושה האמיתית של המילים' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/11/b9db2fa0-ddd8-11f1-824c-fbbfed99879f__h4575_w8127.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/4bc50c24-3a6f-4d8c-ad0b-d5875bc5a844/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "216d0b0893e3",
-      "feed": "vod",
-      "title": "מפסיקים להתנצל: סרטון ההסברה החרדי שיתן כוח לבחורי הישיבות מול המתקפות הקשות מבחוץ",
-      "link": "https://www.kikar.co.il/davar-rishon/haredi-yeshiva-students-advocacy-project",
-      "guid": "https://www.kikar.co.il/davar-rishon/haredi-yeshiva-students-advocacy-project",
-      "pubDate": "2026-11-11T14:00:43.000Z",
-      "description": "ישראל מאיר חושף את הפרויקט שנועד לחזק את הביטחון העצמי של לומדי התורה \"כשאנחנו בטוחים בעצמנו, זה מקרין החוצה\" |ויכוח על חברי הכנסת הערבים בקואליציה, דרך הבירוקרטיה הצבאית שחיפשה את מוישי קלינרמן כ\"עריק\", ועד לניפוץ מיתוס הנשירה הסמויה במגזר | וגם, ההשוואה המקוממת בין מדריך הכושר למרן החזון איש | צפו בתוכנית המלאה (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/11/d40f5430-ddcb-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/09de9972-6ee0-450d-be84-b61e808686c6/play_480p.mp4",
-      "durationSec": 2035,
-      "durationIso": "PT33M55S"
     }
   ]
 }
