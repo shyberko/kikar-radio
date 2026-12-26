@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T11:45:39.685Z",
+  "updatedAt": "2026-12-26T12:00:20.579Z",
   "items": [
     {
       "id": "edb5c3991ac3",
@@ -3496,21 +3496,6 @@
       "mediaUrl": "https://stream.kikar.co.il/0a6215f1-9395-4bd0-8e4f-f39441e87326/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "d12367ce3529",
-      "feed": "vod",
-      "title": "\"שותף לדף\" | הרב משה יודלוב בהדרכה ללימוד גמרא: איך יוצרים מוטיבציה ללימוד? • צפו",
-      "link": "https://www.kikar.co.il/studio-kikar/study-motivation-gemara-learning",
-      "guid": "https://www.kikar.co.il/studio-kikar/study-motivation-gemara-learning",
-      "pubDate": "2026-11-11T12:00:00.000Z",
-      "description": "במשך עשרות שנים, הרב משה יודלוב, מלמד גמרא במסגרות שונות ואף ייסד מכון חינוכי שמסייע בהדרכה למי שמתקשים בכך | עכשיו, בסדרה חדשה ב'כיכר השבת', מגיש הרב יודלוב הדרכה מיוחדת שתסייע לכם לעזור לילד שלכם בלימוד הגמרא | בפרק העשירי: איך יוצרים מוטיבציה ללימוד? • צפו (חרדים)",
-      "poster": "https://i.kikar.co.il/2026/08/13/9a5ba9a0-9712-11f1-ab08-91316f97660d__h1080_w1920.jpg",
-      "seriesSlug": "studio-kikar",
-      "seriesName": "אולפן כיכר",
-      "mediaUrl": "https://stream.kikar.co.il/2d96a0c7-58ec-4d21-a6ed-6e052578b9e0/play_480p.mp4",
-      "durationSec": 190,
-      "durationIso": "PT3M10S"
     }
   ]
 }
