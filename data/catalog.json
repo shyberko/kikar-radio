@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T18:00:22.368Z",
+  "updatedAt": "2026-12-26T18:15:18.751Z",
   "items": [
+    {
+      "id": "980b12266c3f",
+      "feed": "vod",
+      "title": "\"הוא הוציא כדור והכל נהרס\": מה גורם לזוגות להתגרש אחרי שגילו את האמת",
+      "link": "https://www.kikar.co.il/boded-line/rabbi-monk-mental-health-disclosure-shidduchim",
+      "guid": "https://www.kikar.co.il/boded-line/rabbi-monk-mental-health-disclosure-shidduchim",
+      "pubDate": "2026-12-26T18:06:11.000Z",
+      "description": "הרב אריה מונק, מנכ\"ל עמותת בית חם, מתארח בפודקאסט 'בודד ליין' של יוסי חיים מימון | על הסיפור שבו זוג צעיר התגרש תוך ימים, על מתי ואיך מספרים בפגישה שלישית, ועל השאלה אם בחורה שלא שומעת באוזן אחת היא \"התפשרות\"? | צפו בשיחה המלאה (בודד ליין)",
+      "poster": "https://i.kikar.co.il/2026/12/10/ab717870-f499-11f1-9b6a-a390352f4e4a__h1080_w1920.jpg",
+      "seriesSlug": "boded-line",
+      "seriesName": "בודד ליין",
+      "mediaUrl": "https://stream.kikar.co.il/007d672e-cecb-48d5-88d0-94a16e09e342/play_480p.mp4",
+      "durationSec": 3792,
+      "durationIso": "PT1H3M12S"
+    },
+    {
+      "id": "03c86002fba2",
+      "feed": "vod",
+      "title": "\"מה, אין לי שכל?\": שיחת הטלפון המטלטלת של הילד בן ה-13 | 'שותף לדף', פרק שלישי",
+      "link": "https://www.kikar.co.il/studio-kikar/rabbi-yudlov-boy-13-talmud-torah-call",
+      "guid": "https://www.kikar.co.il/studio-kikar/rabbi-yudlov-boy-13-talmud-torah-call",
+      "pubDate": "2026-12-26T18:00:00.000Z",
+      "description": "תלמיד כיתה ז' שנזרק מהתלמוד תורה התקשר בעצמו בדמעות לבקש עזרה • בפינת 'שותף לדף' מספר הרב משה יודלוב איך הסיפור נגמר בטוב – ומסביר למה הוא יוצא בזעקה למלמדים: \"אנחנו מפסידים נשמות יקרות, זה פיקוח נפש\" • צפו (שותף לדף)",
+      "poster": "https://i.kikar.co.il/2026/11/16/633b0280-e1c3-11f1-a0b2-8bfb8af89af3__h1080_w1920.jpg",
+      "seriesSlug": "studio-kikar",
+      "seriesName": "אולפן כיכר",
+      "mediaUrl": "https://stream.kikar.co.il/13b51c9a-f22d-4071-8fb1-932304b99ce6/play_480p.mp4",
+      "durationSec": 131,
+      "durationIso": "PT2M11S"
+    },
     {
       "id": "edb5c3991ac3",
       "feed": "vod",
