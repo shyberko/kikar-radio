@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:00:34.383Z",
+  "updatedAt": "2026-12-27T11:15:36.769Z",
   "items": [
+    {
+      "id": "cc73fc2e40f7",
+      "feed": "vod",
+      "title": "בחורי ישיבה היכו נהג ערבי: תושב העיר חושף: \"הבת שלי מכירה אותו - הוא טורק דלתות\"",
+      "link": "https://www.kikar.co.il/news-interviews/menachem-koldetzky",
+      "guid": "https://www.kikar.co.il/news-interviews/menachem-koldetzky",
+      "pubDate": "2026-12-27T11:10:57.000Z",
+      "description": "התיעוד שפורסם אמש – שבו נראים לכאורה בחורי ישיבה חרדים ממודיעין עילית מכים נהג אוטובוס ערבי של חברת \"קווים\" – הציף מחדש את המתיחות בין חלק מהנוסעים לנהגים בעיר • בריאיון ל\"כיכר השבת\" מביא העיתונאי ותושב העיר מנחם קולדצקי, את עדות בתו שטוענת כי הנהג המדובר מתנכל לנוסעים, ומזהיר כי בתקופה פוליטית רגישה כל כך, תיעודים של אלימות בין יהודים לערבים עלולים להצית את הרחוב | צפו (חדשות, חרדים)",
+      "poster": "https://i.kikar.co.il/2026/12/27/fc88dc40-01db-11f2-9f8f-f7039755ffb7__h1080_w1920.png",
+      "seriesSlug": "news-interviews",
+      "seriesName": "ראיונות חדשותיים",
+      "mediaUrl": "https://stream.kikar.co.il/c9a2bc87-ec02-4d32-9963-ca809b52fb9f/play_480p.mp4",
+      "durationSec": 478,
+      "durationIso": "PT7M58S"
+    },
     {
       "id": "076f86a2f520",
       "feed": "vod",
