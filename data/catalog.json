@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:30:24.389Z",
+  "updatedAt": "2026-12-27T17:45:23.152Z",
   "items": [
     {
       "id": "9697440a29a0",
@@ -48,6 +48,21 @@
       "durationIso": "PT41S"
     },
     {
+      "id": "fa67932ec6aa",
+      "feed": "music",
+      "title": "בנצי שטיין בביצוע חי: הניגון העתיק של ר' משה גולדמן קם לתחייה בבנייני האומה",
+      "link": "https://www.kikar.co.il/music/benzi-stein-ribono-shel-olam-live",
+      "guid": "https://www.kikar.co.il/music/benzi-stein-ribono-shel-olam-live",
+      "pubDate": "2026-12-26T18:32:08.000Z",
+      "description": "בנצי שטיין בביצוע חי לניגון העתיק 'ריבונו של עולם' • ההופעה צולמה בבנייני האומה בירושלים | לחן ר' משה גולדמן ומילות הרב אהרן יוסף לוריא (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/27/33077810-020b-11f2-828f-7504fbb5e0f0__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/2918aeaf-b66b-4e31-ace9-16fca2b5b919/play_480p.mp4",
+      "durationSec": 419,
+      "durationIso": "PT6M59S"
+    },
+    {
       "id": "980b12266c3f",
       "feed": "vod",
       "title": "\"הוא הוציא כדור והכל נהרס\": מה גורם לזוגות להתגרש אחרי שגילו את האמת",
@@ -76,6 +91,21 @@
       "mediaUrl": "https://stream.kikar.co.il/13b51c9a-f22d-4071-8fb1-932304b99ce6/play_480p.mp4",
       "durationSec": 131,
       "durationIso": "PT2M11S"
+    },
+    {
+      "id": "24d9e38a4c9d",
+      "feed": "music",
+      "title": "יעקב ישראל חושף את הסינגל החדש: השיר שנולד מתוך אמונה גדולה",
+      "link": "https://www.kikar.co.il/music/yaakov-israel-al-titpale-single",
+      "guid": "https://www.kikar.co.il/music/yaakov-israel-al-titpale-single",
+      "pubDate": "2026-12-26T17:37:50.000Z",
+      "description": "הזמר יעקב ישראל משיק סינגל חדש בשם 'אל תתפלא' • השיר עוסק באמונה בהשגחה פרטית ובביטחון בה' | הסינגל החדש (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/27/ec1643b0-0209-11f2-9f8f-f7039755ffb7__h480_w854.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://stream.kikar.co.il/cb8f355c-392a-4db5-9037-d8fa77b99f3d/play_480p.mp4",
+      "durationSec": 188,
+      "durationIso": "PT3M8S"
     },
     {
       "id": "b57c8c3ec583",
