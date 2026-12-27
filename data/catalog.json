@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:30:45.363Z",
+  "updatedAt": "2026-12-27T12:45:18.487Z",
   "items": [
     {
       "id": "cc73fc2e40f7",
@@ -3466,21 +3466,6 @@
       "mediaUrl": "https://stream.kikar.co.il/00b6203a-7d4b-4628-a486-a2ccc03b2f2f/play_480p.mp4",
       "durationSec": 188,
       "durationIso": "PT3M8S"
-    },
-    {
-      "id": "06b595bda7cf",
-      "feed": "vod",
-      "title": "מפסגת עולם היהלומים לבדידות: \"הגעתי לפסגה וחזרתי לדירה ריקה\" | בעלי תשובה שוברים שתיקה",
-      "link": "https://www.kikar.co.il/chaim-beizy/baalei-teshuva-journey-challenges",
-      "guid": "https://www.kikar.co.il/chaim-beizy/baalei-teshuva-journey-challenges",
-      "pubDate": "2026-11-12T12:33:38.000Z",
-      "description": "למה שאדם חופשי יוותר על הכל, כולל החופש שלו? | מהחיים הנוצצים וסיבובי ההופעות בספרד ועד לבדידות בפסגת עולם היהלומים | הרב אסף רצון והרב משה כהן פותחים את הפצעים הכי עמוקים, והמסע המטלטל מתחיל | פרק שני בסדרה המרתקת \"מדברים על תשובה\" • צפו/האזינו (חיים באיזי)",
-      "poster": "https://i.kikar.co.il/2026/11/11/2e63c8b0-ddb0-11f1-8c0d-b50afe33ba9e__h1080_w1920.jpg",
-      "seriesSlug": "chaim-beizy",
-      "seriesName": "חיים באיז\"י",
-      "mediaUrl": "https://stream.kikar.co.il/73412b43-9f18-4b2e-bef2-92c3dbae3e1b/play_480p.mp4",
-      "durationSec": 2648,
-      "durationIso": "PT44M8S"
     }
   ]
 }
