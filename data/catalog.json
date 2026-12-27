@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T16:00:38.738Z",
+  "updatedAt": "2026-12-27T16:15:28.211Z",
   "items": [
     {
       "id": "9697440a29a0",
@@ -3481,21 +3481,6 @@
       "mediaUrl": "https://stream.kikar.co.il/bc39a5ad-4916-4590-80e2-1df5857dc68c/play_480p.mp4",
       "durationSec": 1688,
       "durationIso": "PT28M8S"
-    },
-    {
-      "id": "7c771cd50a41",
-      "feed": "vod",
-      "title": "מתווה הגיוס: אשר וליברמן נפגשו, גפני מנסה לעצור | היום בכיכר",
-      "link": "https://www.kikar.co.il/ayom-bakikar/toe9hk",
-      "guid": "https://www.kikar.co.il/ayom-bakikar/toe9hk",
-      "pubDate": "2026-11-12T16:10:17.000Z",
-      "description": "גם: תיקון חוק השבות, סיבוך נדיר בלידה בבני ברק, ודרמה במשפט נתניהו. סיכום החדשות של היום עם משה מנס (היום בכיכר)",
-      "poster": "https://i.kikar.co.il/2026/11/12/644335e0-deb1-11f1-a761-818aba60818f__h1081_w1921.png",
-      "seriesSlug": "ayom-bakikar",
-      "seriesName": "היום בכיכר",
-      "mediaUrl": "https://stream.kikar.co.il/00b6203a-7d4b-4628-a486-a2ccc03b2f2f/play_480p.mp4",
-      "durationSec": 188,
-      "durationIso": "PT3M8S"
     }
   ]
 }
