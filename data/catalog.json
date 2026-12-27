@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:45:34.343Z",
+  "updatedAt": "2026-12-27T15:00:35.907Z",
   "items": [
+    {
+      "id": "9697440a29a0",
+      "feed": "vod",
+      "title": "הפרשן הבכיר: ההפגנות האלו לא יפילו את הממשלה, אבל הם ימנעו משס להיכנס",
+      "link": "https://www.kikar.co.il/davar-rishon/senior-commentator-protests-wont-topple-government",
+      "guid": "https://www.kikar.co.il/davar-rishon/senior-commentator-protests-wont-topple-government",
+      "pubDate": "2026-12-27T14:51:40.000Z",
+      "description": "אריה דרעי והמבחן של ש\"ס: למה כניסה לממשלה מאיימת על גבול החסימה | סרט דמיוני או מציאות בלבנון: הסיפור על המרצדס והטלפון של האחיין | תפוחי אדמה שטופים ומלוכלכים: הוויכוח על תרגילי שיווק שמנסים למכור לצרכנים | דיאטטי, מרזה או מניפולציה: ביקורת צרכנית צולבת | האם מותר לחסום כבישים בדמוקרטיה: הוויכוח החריף על איילון מול גוש קטיף (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/27/9e296d30-01ff-11f2-9f8f-f7039755ffb7__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/cd402c41-6a97-4cea-8662-a6143e5e0d43/play_480p.mp4",
+      "durationSec": 3101,
+      "durationIso": "PT51M41S"
+    },
     {
       "id": "cc73fc2e40f7",
       "feed": "vod",
