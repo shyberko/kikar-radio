@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:00:22.717Z",
+  "updatedAt": "2026-12-27T17:15:26.432Z",
   "items": [
     {
       "id": "9697440a29a0",
@@ -3466,21 +3466,6 @@
       "mediaUrl": "https://stream.kikar.co.il/7271fa55-db4c-4877-a593-6dd214bdfc6c/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "44b36f7fea5d",
-      "feed": "vod",
-      "title": "המהפך של ליברמן, ההתנגדות של פרוש והמתקפה מימין | אולפן 'ליל שישי' על המגעים עם גוש השינוי",
-      "link": "https://www.kikar.co.il/friday-night-studio/todz8q",
-      "guid": "https://www.kikar.co.il/friday-night-studio/todz8q",
-      "pubDate": "2026-11-12T17:07:33.000Z",
-      "description": "פאנל 'ליל שישי' בהגשת ישי כהן מסכם שבוע דרמטי במיוחד | השבעת הכנסת ה-26, תפנית הפרסה של ליברמן והקריאה שלו להעביר חוק גיוס מוסכם על הגר\"ד לנדו | המו\"מ שנפתח מול ח\"כ יעקב אשר, שלושת התנאים של 'דגל התורה', ההתנגדות של פרוש ושטארק - והאש מערוץ 14 נגד \"הבגידה בגוש\" | בפאנל: חנני ברייטקופף, אבי וידרמן, שלומי גיל ואבי גרינצייג • צפו (ליל שישי)",
-      "poster": "https://i.kikar.co.il/2026/11/12/d8cad4d0-de99-11f1-8c0d-b50afe33ba9e__h1080_w1920.png",
-      "seriesSlug": "friday-night-studio",
-      "seriesName": "אולפן ליל שישי",
-      "mediaUrl": "https://stream.kikar.co.il/bc39a5ad-4916-4590-80e2-1df5857dc68c/play_480p.mp4",
-      "durationSec": 1688,
-      "durationIso": "PT28M8S"
     }
   ]
 }
