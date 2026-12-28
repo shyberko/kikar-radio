@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:45:51.991Z",
+  "updatedAt": "2026-12-28T20:00:46.817Z",
   "items": [
+    {
+      "id": "3e3eb863cb4e",
+      "feed": "vod",
+      "title": "שוטר מדמם ובחורי ישיבה מגדפים | כמעט מכות בכנסת",
+      "link": "https://www.kikar.co.il/ayom-bakikar/knesset-near-brawl-police-yeshiva-students",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/knesset-near-brawl-police-yeshiva-students",
+      "pubDate": "2026-12-28T19:55:00.000Z",
+      "description": "​מהומה בוועדה לביטחון לאומי: עמית בכר פונה מהאולם בליווי אבטחה לאחר שהטיח בהלומי קרב \"אתם לא יהודים\" ובהמשך התנצל | טראמפ הכריז על תקיפה אווירית נגד קובה ואיים במכה עוצמתית בהרבה | לילה שני של עימותים במודיעין עילית: שוטר נפצע בפניו מאבן | וגם: תקציב דו-שנתי בדרך, חילופים היסטוריים בכנסת והתיעוד הקיצוני אחרי תחזית חורפית • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/28/7ed1ec10-02cb-11f2-9ab4-81bc5252ebb2__h1080_w1920.jpg",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/7cabdb0b-079e-49c3-af41-4e60074e1eb8/play_480p.mp4",
+      "durationSec": 409,
+      "durationIso": "PT6M49S"
+    },
     {
       "id": "7da3a654107f",
       "feed": "vod",
