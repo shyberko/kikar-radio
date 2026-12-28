@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:05:49.408Z",
+  "updatedAt": "2026-12-28T15:24:27.590Z",
   "lastRun": {
-    "startedAt": "2026-12-28T14:05:48.065Z",
-    "finishedAt": "2026-12-28T14:05:49.408Z",
+    "startedAt": "2026-12-28T15:22:03.960Z",
+    "finishedAt": "2026-12-28T15:24:27.590Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 1,
     "reassigned": 3,
     "itemId": null,
-    "runId": "52311193442",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52311193442"
+    "runId": "52321843354",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52321843354"
   },
   "items": {
     "bd340631d488": {
@@ -3679,6 +3679,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2027-01-01T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "b0f119e95477": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 312,
+      "azuraPath": "kikar-auto/vod/b0f119e95477.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-28T15:24:27.376Z",
+      "durationSec": 3802,
+      "title": "על סף פיצוץ: \"חדרים עם חזקות של 70 שנה - המדינה באה והשתלטה עליהם\"",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-28T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
