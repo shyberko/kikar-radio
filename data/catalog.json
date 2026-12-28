@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T17:30:48.888Z",
+  "updatedAt": "2026-12-28T17:45:40.687Z",
   "items": [
+    {
+      "id": "7da3a654107f",
+      "feed": "vod",
+      "title": "מאפס פטורים להסכמות: מלינובסקי מסבירה את התפנית: \"הציבור לא קנה את הדגל שלנו ואמר את דברו\"",
+      "link": "https://www.kikar.co.il/interviews/yishai-yuli-malinovsky",
+      "guid": "https://www.kikar.co.il/interviews/yishai-yuli-malinovsky",
+      "pubDate": "2026-12-28T17:30:00.000Z",
+      "description": "ח\"כ יוליה מלינובסקי מ'ישראל ביתנו' התארחה לריאיון מיוחד עם ישי כהן באולפן 'כיכר השבת' והסבירה את התפנית של מפלגתה - מ\"אפס פטורים\" למגעים על חוק גיוס ממשלתי בהסכמות שיעבור גם את הגר\"ד לנדו • היא הודתה כי \"הציבור לא קנה\" את הקו הקשוח, פתחה דלת לשירות לאומי-אזרחי והזכירה את ההחמצה של 2019, אך כשנשאלה על הכרה בערך לימוד התורה עצרה: \"אני עדיין לא שם\" • עוד בריאיון: עונש מוות למחבלי הנוח'בה, סערת \"רוב י",
+      "poster": "https://i.kikar.co.il/2026/12/28/93e56250-02b0-11f2-9ab4-81bc5252ebb2__h1080_w1920.png",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/88bf5a57-b1bf-410d-bdec-7bcce0cdfe43/play_480p.mp4",
+      "durationSec": 1121,
+      "durationIso": "PT18M41S"
+    },
     {
       "id": "b0f119e95477",
       "feed": "vod",
