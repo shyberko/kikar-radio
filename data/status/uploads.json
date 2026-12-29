@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:05:51.986Z",
+  "updatedAt": "2026-12-29T15:06:43.632Z",
   "lastRun": {
-    "startedAt": "2026-12-29T14:05:50.488Z",
-    "finishedAt": "2026-12-29T14:05:51.986Z",
+    "startedAt": "2026-12-29T15:05:43.088Z",
+    "finishedAt": "2026-12-29T15:06:43.632Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 3,
     "itemId": null,
-    "runId": "52537207212",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52537207212"
+    "runId": "52548199823",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52548199823"
   },
   "items": {
     "bd340631d488": {
@@ -3716,6 +3716,23 @@
       "errorCode": null,
       "errorMessage": null,
       "removedAt": "2026-12-28T22:05:47.635Z"
+    },
+    "b4c712e6e466": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 314,
+      "azuraPath": "kikar-auto/vod/b4c712e6e466.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-29T15:06:43.410Z",
+      "durationSec": 1549,
+      "title": "\"רק לנו אסור להתפלל\": בשכונת רסקו יוצאים לרחוב נגד האכיפה העירונית",
+      "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-29T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
     }
   }
 }
