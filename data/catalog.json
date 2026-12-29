@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T07:30:52.322Z",
+  "updatedAt": "2026-12-29T07:45:51.012Z",
   "items": [
+    {
+      "id": "07502dfc82c6",
+      "feed": "vod",
+      "title": "\"איילון בוער, מכת\"זיות ופרשים - ופתאום כולנו מים\" | סיקור ותיעוד סוערים מהפגנת הימין",
+      "link": "https://www.kikar.co.il/israel-news/ayalon-highway-right-wing-protest-water-cannons",
+      "guid": "https://www.kikar.co.il/israel-news/ayalon-highway-right-wing-protest-water-cannons",
+      "pubDate": "2026-12-29T07:35:00.000Z",
+      "description": "כתב 'כיכר השבת' יוסי עבדו ירד לאיילון עם אלפי המפגינים, ספג בעצמו זרמי מים ממכת\"זיות ותיעד קריאות \"רק ביבי\" ו\"בן גביר המלך\", לימוד תורה בלב הכביש ואפילו משחק כדורגל בכביש החסום • בנתיים, נתניהו תוקף את אייזנקוט על \"הפעלת השב\"כ\", ובן גביר מסתער על המפכ\"ל אחרי מכתבי האזהרה להורים (בארץ)",
+      "poster": "https://i.kikar.co.il/2026/12/28/4d0f81b0-02fd-11f2-9ab4-81bc5252ebb2__h1920_w1080.jpg",
+      "seriesSlug": "israel-news",
+      "seriesName": "בארץ",
+      "mediaUrl": "https://stream.kikar.co.il/a3819b2a-daef-4733-abf0-a2bd05e4f793/play_480p.mp4",
+      "durationSec": 165,
+      "durationIso": "PT2M45S"
+    },
     {
       "id": "3e3eb863cb4e",
       "feed": "vod",
