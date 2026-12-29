@@ -1530,6 +1530,15 @@
       "windowEnd": "2026-12-29T21:59:59.000Z",
       "replacePrevious": true,
       "approvedAt": "2026-12-29T14:30:29.887Z"
+    },
+    "4907a0716b40": {
+      "ruleId": "auto-ayom-bakikar",
+      "playlistKey": "shows",
+      "window": "day",
+      "windowStart": "2026-12-29T19:30:22.790Z",
+      "windowEnd": "2026-12-29T21:59:59.000Z",
+      "replacePrevious": true,
+      "approvedAt": "2026-12-29T19:30:22.790Z"
     }
   }
 }

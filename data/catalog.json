@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:15:25.808Z",
+  "updatedAt": "2026-12-29T19:30:22.786Z",
   "items": [
+    {
+      "id": "4907a0716b40",
+      "feed": "vod",
+      "title": "בשקט בלי הפגנות צעירים חרדים התגייסו לקרבי | לחץ על פרוש ושטארק • צפו",
+      "link": "https://www.kikar.co.il/ayom-bakikar/porush-shtark-eisenkot-government-pressure",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/porush-shtark-eisenkot-government-pressure",
+      "pubDate": "2026-12-29T19:22:16.000Z",
+      "description": "לחץ גובר על חברי הכנסת פרוש ושטארק להצטרף לממשלת איזנקוט | היועמ\"שית בהרב-מיארה הורתה לפעול נגד הקריאה \"מוות לערבים\" וספגה מתקפה חריפה מאריה דרעי | הרב יצחק יוסף בקריאה לבני הישיבות להתרחק מהמחאות ומחזור שיא בגיוס לחטיבת החשמונאים | וגם: תחקיר דרמטי על חיזבאללה הצצה לכיפות שחורות והתיעוד הקיצוני אחרי התחזית • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/29/354f1c00-03a9-11f2-b9b2-29be3fdbb1d9__h1080_w1920.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/826396ba-30d2-4420-8d06-e1ae42a6c893/play_480p.mp4",
+      "durationSec": 242,
+      "durationIso": "PT4M2S"
+    },
     {
       "id": "6d44b0f129b5",
       "feed": "vod",
