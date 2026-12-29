@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:00:32.484Z",
+  "updatedAt": "2026-12-29T10:15:35.907Z",
   "items": [
+    {
+      "id": "bf62a42ff5d3",
+      "feed": "vod",
+      "title": "ח\"כ אלמוג כהן: \"דגל התורה הכניסו את עצמם לאירוע של 'בני ערובה'; ההפגנות באיילון ייגמרו בהרוגים\"",
+      "link": "https://www.kikar.co.il/interviews/almog-cohen-knesset-yishai",
+      "guid": "https://www.kikar.co.il/interviews/almog-cohen-knesset-yishai",
+      "pubDate": "2026-12-29T10:03:22.000Z",
+      "description": "בריאיון לישי כהן ממשכן הכנסת, תוקף ח\"כ אלמוג כהן את כניסת יהדות התורה לקואליציה וטוען כי מאות משפחות יעברו לש\"ס; על ההפגנות באיילון הוא מאשים את המפכ\"ל באכיפה בררנית: \"עניין של זמן עד שיהיה שם אסון מירון שתיים על סטרואידים\" | צפו (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/28/b381b5c0-02c2-11f2-b9b2-29be3fdbb1d9__h2160_w3840.jpg",
+      "seriesSlug": "interviews",
+      "seriesName": "הריאיונות",
+      "mediaUrl": "https://stream.kikar.co.il/04213270-f088-4ade-b77f-1ed9a783fe94/play_480p.mp4",
+      "durationSec": 464,
+      "durationIso": "PT7M44S"
+    },
     {
       "id": "07502dfc82c6",
       "feed": "vod",
