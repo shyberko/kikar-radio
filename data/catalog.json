@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:30:41.715Z",
+  "updatedAt": "2026-12-29T16:45:33.215Z",
   "items": [
     {
       "id": "b4c712e6e466",
@@ -3646,36 +3646,6 @@
       "mediaUrl": "https://stream.kikar.co.il/b0ba658c-d4ac-4de5-9c81-ae5679adcf1f/play_480p.mp4",
       "durationSec": 1952,
       "durationIso": "PT32M32S"
-    },
-    {
-      "id": "dba093b1148d",
-      "feed": "music",
-      "title": "שרולי וינברגר בקליפ חדש לחנוכה: \"הנרות הללו\" - שיפתיע אתכם בגדול",
-      "link": "https://www.kikar.co.il/music/shruli-weinberger-hanerot-halalu-chanukah-new-clip",
-      "guid": "https://www.kikar.co.il/music/shruli-weinberger-hanerot-halalu-chanukah-new-clip",
-      "pubDate": "2026-11-14T16:40:07.000Z",
-      "description": "הזמר משחרר ביצוע חדש ונוגע לפיוט המוכר • לחן של יואלי וייס בעיבוד מנחם ברנשטיין | הקליפ האווירתי צולם ב\"וינטג' האוס\" (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/14/d8af4880-e044-11f1-a761-818aba60818f__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/fc972905-7e48-4576-9e77-e8036b4a01d2/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "ec0b52c816de",
-      "feed": "vod",
-      "title": "הפגישה המוזרה והתהליך לפני החתונה - ראיון עם הרב אסף רצון | צפו",
-      "link": "https://www.kikar.co.il/haredim-news/dating-marriage-preparation-rabbi-asaf-ratzon",
-      "guid": "https://www.kikar.co.il/haredim-news/dating-marriage-preparation-rabbi-asaf-ratzon",
-      "pubDate": "2026-11-14T16:33:13.000Z",
-      "description": "הרב אסף רצון, חוזר בתשובה ומנחה הורים ותקשורת מקרבת, התארח בפודקאסט 'בודד ליין' של יוסי חיים מימון | על הרב שענה \"נקסט\", המבחנים שבחורות עורכות בפגישות ולמה אי אפשר להישאר בגיהנום בשביל רגעים של גן עדן | צפו בשיחה המלאה (בודד ליין)",
-      "poster": "https://i.kikar.co.il/2026/07/21/4c6e6300-84f6-11f1-a4f4-1ddf7dd863c1__h1080_w1920.png",
-      "seriesSlug": "haredim-news",
-      "seriesName": "חדשות חרדים",
-      "mediaUrl": "https://stream.kikar.co.il/7271fa55-db4c-4877-a593-6dd214bdfc6c/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
