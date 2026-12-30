@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:30:36.692Z",
+  "updatedAt": "2026-12-30T14:45:43.708Z",
   "items": [
     {
       "id": "96b80c97c0ca",
@@ -3646,21 +3646,6 @@
       "mediaUrl": "https://stream.kikar.co.il/d4c8d606-3fc8-4700-8a6f-5141dc8cf12b/play_480p.mp4",
       "durationSec": null,
       "durationIso": null
-    },
-    {
-      "id": "2150856a20c4",
-      "feed": "vod",
-      "title": "\"רוצחים אנשים בדם קר\": מתקפה חריפה נגד קבוצות הווטסאפ האנונימיות במגזר",
-      "link": "https://www.kikar.co.il/davar-rishon/davar-rishon-kikar-hashabat-weekly-review",
-      "guid": "https://www.kikar.co.il/davar-rishon/davar-rishon-kikar-hashabat-weekly-review",
-      "pubDate": "2026-11-15T14:36:12.000Z",
-      "description": "היום בתוכנית: פאנל בריאות מקיף ומרתק | המגיש חושף: כאבי תופת במשך חמישה ימים, תופעות לוואי של זריקות ההרזיה | ביוב זורם ברחוב ואדישות מוחלטת: מה קורה לתחזוקה העירונית בבני ברק? | האם המחסור בלוחמים בצה\"ל אמיתי או שמדובר בלחץ פוליטי סביב חוק הגיוס? | התספורת המביכה בניו יורק והברכות המרגשות (דבר ראשון)",
-      "poster": "https://i.kikar.co.il/2026/11/15/951f3a10-e0ff-11f1-a0b2-8bfb8af89af3__h1080_w1920.jpg",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/9c451f4c-7e3e-4ab3-a6ce-792b0b890f60/play_480p.mp4",
-      "durationSec": 2635,
-      "durationIso": "PT43M55S"
     }
   ]
 }
