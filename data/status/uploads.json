@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:05:40.202Z",
+  "updatedAt": "2026-12-30T16:56:53.612Z",
   "lastRun": {
-    "startedAt": "2026-12-30T16:05:38.346Z",
-    "finishedAt": "2026-12-30T16:05:40.202Z",
+    "startedAt": "2026-12-30T16:56:40.627Z",
+    "finishedAt": "2026-12-30T16:56:53.612Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 4,
     "itemId": null,
-    "runId": "52787532916",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52787532916"
+    "runId": "52796794644",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52796794644"
   },
   "items": {
     "bd340631d488": {
@@ -3762,6 +3762,23 @@
       "durationSec": 1421,
       "title": "האלימות נגד נהגים, השתולים בהפגנות וכריזמה לראש ממשלה | צפו",
       "seriesSlug": "davar-rishon",
+      "feed": "vod",
+      "windowEnd": "2026-12-30T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "270a08820c75": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 317,
+      "azuraPath": "kikar-auto/vod/270a08820c75.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-30T16:56:53.389Z",
+      "durationSec": 206,
+      "title": "אזולאי מזהיר: אל תעבירו תקציב בלי גיוס | אדם קפץ ממגדל פיזה",
+      "seriesSlug": "ayom-bakikar",
       "feed": "vod",
       "windowEnd": "2026-12-30T21:59:59.000Z",
       "errorCode": null,
