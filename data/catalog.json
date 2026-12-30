@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T13:00:27.719Z",
+  "updatedAt": "2026-12-30T13:15:31.563Z",
   "items": [
     {
       "id": "52ea28466db3",
@@ -3646,36 +3646,6 @@
       "mediaUrl": "https://stream.kikar.co.il/9c451f4c-7e3e-4ab3-a6ce-792b0b890f60/play_480p.mp4",
       "durationSec": 2635,
       "durationIso": "PT43M55S"
-    },
-    {
-      "id": "fcdb6b8ca207",
-      "feed": "music",
-      "title": "שלומי אסקל ומנדי ברנדויין בביצוע שישבור לכם את הלב: 'רצה ה''",
-      "link": "https://www.kikar.co.il/music/shlomi-eskell-mendi-brandwein-malchut-retze-hashem",
-      "guid": "https://www.kikar.co.il/music/shlomi-eskell-mendi-brandwein-malchut-retze-hashem",
-      "pubDate": "2026-11-15T13:09:39.000Z",
-      "description": "הזמר שלומי אסקל בליווי תזמורתו של מנדי ברנדויין ומקהלת 'מלכות' • ביצוע חי מרגש ליצירה של אברהם פריד | הקליפ הרשמי יצא (סינגלים וקליפים)",
-      "poster": "https://i.kikar.co.il/2026/11/15/17431e40-e0f5-11f1-a761-818aba60818f__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/5688a15d-f494-41ca-9086-6568b286c4f1/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
-    },
-    {
-      "id": "c6dfd167f415",
-      "feed": "music",
-      "title": "יעקב שוואקי משיק אלבום כפול חדש: 18 שירים מקוריים לכבוד השבת",
-      "link": "https://www.kikar.co.il/music/yaakov-shwekey-music-of-shabbos-double-album",
-      "guid": "https://www.kikar.co.il/music/yaakov-shwekey-music-of-shabbos-double-album",
-      "pubDate": "2026-11-15T13:05:03.000Z",
-      "description": "הזמר משיק את 'The Music of Shabbos – האלבום הכפול' עם 18 שירים מקוריים • שיתופי פעולה עם ברוך לוין, שלומי דסקל, אהרל'ה סמט ועוד | 'שהשירים יהפכו לחלק משולחן השבת' (מוזיקה)",
-      "poster": "https://i.kikar.co.il/2026/11/15/6b621910-e0cb-11f1-a0b2-8bfb8af89af3__h1360_w2000.png",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/c3d9888d-8b4c-447c-bd11-39744f9955b8/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
