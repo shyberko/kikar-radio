@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:15:37.782Z",
+  "updatedAt": "2026-12-30T14:30:36.692Z",
   "items": [
+    {
+      "id": "96b80c97c0ca",
+      "feed": "vod",
+      "title": "האלימות נגד נהגים, השתולים בהפגנות וכריזמה לראש ממשלה | צפו",
+      "link": "https://www.kikar.co.il/davar-rishon/joseph-tomb-eisenkot-milk-bags-dilemmas",
+      "guid": "https://www.kikar.co.il/davar-rishon/joseph-tomb-eisenkot-milk-bags-dilemmas",
+      "pubDate": "2026-12-30T14:22:07.000Z",
+      "description": "בתוכנית דבר ראשון ב\"כיכר השבת\", מספר ישראל מאיר על הרגעים הדרמטיים בכניסה לשכם תחת יידויי אבנים – ופותח שורת דילמות סוערות בלי לקחת צד: מחיר הכריזמה בפוליטיקה, האלימות באוטובוסים, מהומות בהפגנות, והאם שקית החלב היא קלאסיקה שאסור לגעת בה. ואיך נגמר הסיפור המרגש של ירדן ביבס? | צפו בתוכנית המלאה (דבר ראשון)",
+      "poster": "https://i.kikar.co.il/2026/12/30/1f24c2d0-0459-11f2-b9b2-29be3fdbb1d9__h1080_w1920.jpg",
+      "seriesSlug": "davar-rishon",
+      "seriesName": "דבר ראשון",
+      "mediaUrl": "https://stream.kikar.co.il/323d7b02-ca33-4b6d-910c-a248f02743ea/play_480p.mp4",
+      "durationSec": 1422,
+      "durationIso": "PT23M42S"
+    },
     {
       "id": "52ea28466db3",
       "feed": "vod",
