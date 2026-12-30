@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:45:24.449Z",
+  "updatedAt": "2026-12-30T18:00:45.984Z",
   "items": [
     {
       "id": "270a08820c75",
@@ -3631,21 +3631,6 @@
       "mediaUrl": "https://stream.kikar.co.il/621d2f79-d26c-4523-a071-34b5e10be75e/play_480p.mp4",
       "durationSec": 245,
       "durationIso": "PT4M5S"
-    },
-    {
-      "id": "bb6f4fa577d1",
-      "feed": "vod",
-      "title": "אין דבר כזה אנשי חורף\" - התיאוריה שמחלקת את העולם לשניים",
-      "link": "https://www.kikar.co.il/davar-rishon/winter-summer-people-theory",
-      "guid": "https://www.kikar.co.il/davar-rishon/winter-summer-people-theory",
-      "pubDate": "2026-11-15T17:49:51.000Z",
-      "description": "אחרי הגשמים שפילחו את השבת, אלי גוטהלף מגיע לפינת \"דבר השבוע\" עם מחקר פורץ דרך: האם עונת הלידה קובעת איזו עונה נאהב? למה אריאל שרפר כמעט הפיל את התיאוריה, ומה מחמם יותר - הווסט או השמיכה? ראיון משעשע",
-      "poster": "https://i.kikar.co.il/2026/11/12/61d44900-dec2-11f1-a761-818aba60818f__h1080_w1920.jpg",
-      "seriesSlug": "davar-rishon",
-      "seriesName": "דבר ראשון",
-      "mediaUrl": "https://stream.kikar.co.il/b21d8bf1-2480-4c85-bc84-255b3dcdbae0/play_480p.mp4",
-      "durationSec": 439,
-      "durationIso": "PT7M19S"
     }
   ]
 }
