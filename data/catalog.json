@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:30:24.985Z",
+  "updatedAt": "2026-12-30T16:45:28.015Z",
   "items": [
     {
       "id": "270a08820c75",
@@ -3646,21 +3646,6 @@
       "mediaUrl": "https://stream.kikar.co.il/b21d8bf1-2480-4c85-bc84-255b3dcdbae0/play_480p.mp4",
       "durationSec": 439,
       "durationIso": "PT7M19S"
-    },
-    {
-      "id": "0b753f28819e",
-      "feed": "music",
-      "title": "נותי טייטלבוים משיק סינגל בכורה מרגש: 'חמדה לבי' - הפקה משפחתית מיוחדת",
-      "link": "https://www.kikar.co.il/music/noti-teitelbaum-chamda-libi-debut-single",
-      "guid": "https://www.kikar.co.il/music/noti-teitelbaum-chamda-libi-debut-single",
-      "pubDate": "2026-11-15T16:32:38.000Z",
-      "description": "הזמר משיק את השיר המקורי הראשון שלו • הפקה משפחתית של שלושת האחים טייטלבוים | תפילה וגעגוע נוגעים ללב (סינגלים וקליפים)",
-      "poster": "https://i.kikar.co.il/2026/11/15/b22467e0-e111-11f1-a0b2-8bfb8af89af3__h1080_w1920.jpg",
-      "seriesSlug": "music",
-      "seriesName": "מוזיקה",
-      "mediaUrl": "https://stream.kikar.co.il/d4c8d606-3fc8-4700-8a6f-5141dc8cf12b/play_480p.mp4",
-      "durationSec": null,
-      "durationIso": null
     }
   ]
 }
