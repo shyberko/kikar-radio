@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:00:19.289Z",
+  "updatedAt": "2026-12-31T17:15:17.974Z",
   "items": [
+    {
+      "id": "516f45b8f461",
+      "feed": "vod",
+      "title": "ההתנתקות של 'דגל' מהגוש האמוני, המכתב הדרמטי של הראש\"ל ומלכוד התקציב | פאנל 'ליל שישי' סוער",
+      "link": "https://www.kikar.co.il/friday-night-studio/degel-splits-religious-bloc-budget-trap",
+      "guid": "https://www.kikar.co.il/friday-night-studio/degel-splits-religious-bloc-budget-trap",
+      "pubDate": "2026-12-31T17:00:00.000Z",
+      "description": "חברי פאנל 'אולפן ליל שישי' בהגשת ישי כהן התכנסו לסכם שבוע פוליטי סוער: גיוס החרדים לחטיבות החרדיות, הגאווה של ליברמן והביקור של ועדת שקדי בגור, התקציב הדו-שנתי של ממשלת איזנקוט, מכתבו המהדהד של הראש\"ל הגר\"י יוסף והעימות החזיתי בין 'דגל התורה' לימין ולינון מגל | חברי הפאנל: חנני ברייטקופף, אבי וידרמן, הרב יוסף שווינגר ואבי גרינצייג (פוליטי)",
+      "poster": "https://i.kikar.co.il/2026/12/31/43e56010-0513-11f2-a406-c529e00d6c3f__h1080_w1920.png",
+      "seriesSlug": "friday-night-studio",
+      "seriesName": "אולפן ליל שישי",
+      "mediaUrl": "https://stream.kikar.co.il/8315dab1-c83c-4807-8c6f-d7cfc0a85779/play_480p.mp4",
+      "durationSec": 1848,
+      "durationIso": "PT30M48S"
+    },
     {
       "id": "4d7131916434",
       "feed": "vod",
