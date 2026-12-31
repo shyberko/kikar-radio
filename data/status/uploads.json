@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:05:53.355Z",
+  "updatedAt": "2026-12-31T17:05:52.707Z",
   "lastRun": {
-    "startedAt": "2026-12-31T15:05:46.535Z",
-    "finishedAt": "2026-12-31T15:05:53.355Z",
+    "startedAt": "2026-12-31T17:05:29.155Z",
+    "finishedAt": "2026-12-31T17:05:52.707Z",
     "ok": true,
-    "uploaded": 0,
+    "uploaded": 1,
     "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 20,
     "itemId": null,
-    "runId": "52987201682",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52987201682"
+    "runId": "53005049948",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/53005049948"
   },
   "items": {
     "bd340631d488": {
@@ -4071,6 +4071,23 @@
       "seriesSlug": "music",
       "feed": "music",
       "windowEnd": "2027-01-01T21:59:59.000Z",
+      "errorCode": null,
+      "errorMessage": null,
+      "removedAt": null
+    },
+    "4d7131916434": {
+      "state": "active",
+      "attempts": 1,
+      "azuraFileId": 335,
+      "azuraPath": "kikar-auto/vod/4d7131916434.mp3",
+      "playlistKey": "shows",
+      "playlistId": 9,
+      "uploadedAt": "2026-12-31T17:05:52.482Z",
+      "durationSec": 323,
+      "title": "קולות מלחמה: סיכוי סביר לקידוש במקלט | התינוק ניצל בזכות ה-AI",
+      "seriesSlug": "ayom-bakikar",
+      "feed": "vod",
+      "windowEnd": "2026-12-31T21:59:59.000Z",
       "errorCode": null,
       "errorMessage": null,
       "removedAt": null
