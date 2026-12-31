@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { parseRss } from "./lib/rss.js";
-import { extractMedia } from "./lib/article.js";
+import { extractMedia, extractArticleAudio } from "./lib/article.js";
 import {
   parseIsoDuration,
   windowEnd,
@@ -29,6 +29,7 @@ import {
   ROTATION_MIN,
   DEAD_AIR_TEXT,
   planRotationExpiry,
+  planRotationRestore,
   rotationSongCount,
   rotationWarning,
   isSweeperPlaylist,
@@ -314,6 +315,51 @@ const dailyHold = planRotationExpiry([
 ], at);
 assert.deepEqual(dailyHold.keepIds, []);
 assert.equal(dailyHold.expireIds.includes("old-daily"), false);
+
+// Daily episodes on air today do not count toward the minimum, so expired music stays held.
+const dailyLive = planRotationExpiry([
+  { ...expired("daily-live", "shows", "2026-11-16T08:00:00Z", "2026-11-16T21:59:59Z"), floorExempt: true },
+  { ...expired("daily-live-2", "shows", "2026-11-16T09:00:00Z", "2026-11-16T21:59:59Z"), floorExempt: true },
+  expired("held-old", "music", "2026-11-10T10:00:00Z", "2026-11-13T21:59:59Z"),
+  ...["m1", "m2", "m3"].map((id) => expired(id, "music", "2026-11-16T07:00:00Z", "2026-11-20T18:00:00Z")),
+], at);
+assert.deepEqual(dailyLive.keepIds, ["held-old"]);
+
+const gone = (id, removedAt, extra = {}) => ({
+  id, playlistKey: "music", state: "expired", azuraFileId: 100, azuraPath: "kikar-auto/music/" + id + ".mp3",
+  uploadedAt: "2026-12-20T10:00:00Z", removedAt, windowEnd: "2026-12-25T21:59:59Z", ...extra,
+});
+const restorePlan = planRotationRestore([
+  ...["m1", "m2", "m3"].map((id) => expired(id, "music", "2026-11-16T07:00:00Z", "2026-11-20T18:00:00Z")),
+  { ...expired("daily-live", "shows", "2026-11-16T08:00:00Z", "2026-11-16T21:59:59Z"), floorExempt: true },
+  gone("r-old", "2026-12-25T22:05:00Z"),
+  gone("r-new", "2026-12-28T20:40:00Z"),
+  gone("r-mid", "2026-12-27T18:06:00Z"),
+  gone("r-removed", "2026-12-29T10:00:00Z", { state: "removed" }),
+  gone("r-skipped", "2026-12-29T11:00:00Z", { explicitRemove: true }),
+  gone("r-foreign", "2026-12-29T12:00:00Z", { azuraPath: "1 Shows/other.mp3" }),
+  gone("r-show", "2026-12-29T13:00:00Z", { playlistKey: "shows", azuraPath: "kikar-auto/vod/x.mp3" }),
+], at);
+assert.equal(restorePlan.onAir, 3);
+assert.equal(restorePlan.need, 2);
+assert.deepEqual(restorePlan.candidateIds, ["r-new", "r-mid", "r-old"]);
+const restoreFull = planRotationRestore(
+  ["a", "b", "c", "d", "e"].map((id) => expired(id, "music", "2026-11-16T07:00:00Z", "2026-11-20T18:00:00Z")).concat([gone("r-new", "2026-12-28T20:40:00Z")]),
+  at,
+);
+assert.equal(restoreFull.need, 0);
+
+const audioOnly = '<h1>שיר</h1><div class="my-4"><audio preload="none" class="hidden"><source src="https://audios.kikar.co.il/2026/12/26/cc795fd0-014e-11f2-828f-7504fbb5e0f0__d196.mp3"/>x</audio></div>' +
+  '<audio><source src="https://audios.kikar.co.il/2026/12/26/11111111-014e-11f2-828f-7504fbb5e0f0__d300.mp3"/></audio><div data-ga-article-end="1"></div>' +
+  '<aside><audio><source src="https://audios.kikar.co.il/2026/12/01/22222222-014e-11f2-828f-7504fbb5e0f0__d100.mp3"/></audio></aside>';
+const audioMedia = extractMedia(audioOnly);
+assert.equal(audioMedia.mediaUrl, "https://audios.kikar.co.il/2026/12/26/cc795fd0-014e-11f2-828f-7504fbb5e0f0__d196.mp3");
+assert.equal(audioMedia.durationIso, "PT196S");
+const videoWins = extractMedia(audioOnly.replace("<h1>שיר</h1>", '<h1>שיר</h1><script type="application/ld+json">{"@type":"VideoObject","contentUrl":"https://stream.kikar.co.il/621d2f79-d26c-4523-a071-34b5e10be75e/play_480p.mp4"}<\/script>'));
+assert.ok(videoWins.mediaUrl.startsWith("https://stream.kikar.co.il/"));
+const relatedOnly = extractMedia('<h1>כתבה</h1><p>טקסט</p><div data-ga-article-end="1"></div><aside><audio><source src="https://audios.kikar.co.il/2026/12/01/22222222-014e-11f2-828f-7504fbb5e0f0__d100.mp3"/></audio></aside>');
+assert.equal(relatedOnly.mediaUrl, null);
+assert.equal(extractArticleAudio("<p>אין</p>").mediaUrl, null);
 
 const sweeperAds = {
   campaigns: [],

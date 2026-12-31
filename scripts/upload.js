@@ -2,13 +2,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { DATA, TMP } from "./lib/paths.js";
 import { readJson, writeJson, log } from "./lib/io.js";
-import { requireKey, uploadBase64, setManagedPlaylists, listPlaylists, createPlaylist, patchPlaylist } from "./lib/azura.js";
+import { requireKey, uploadBase64, setManagedPlaylists, getFile, listPlaylists, createPlaylist, patchPlaylist } from "./lib/azura.js";
 import { ensureCorePlaylists, ensureSweeperRotation, emptySystem, knownIdSet } from "./lib/playlists.js";
 import { PROTECTED_PLAYLIST_IDS, campaignEnded, frequencyPatch, fixedPatch } from "./lib/campaigns.js";
 import { downloadTo } from "./lib/fetch-media.js";
 import { transcodeToMp3, probeDuration } from "./lib/ffmpeg.js";
 import { PipelineError, asPipeline } from "./lib/errors.js";
-import { isProtectedName, collapseWs, jerusalemParts, planRotationExpiry, playlistKeyForIntent, keepDespiteReplace, capDayRule, ROTATION_PLAYLIST_KEYS, ROTATION_MIN, MANAGED_MARKER } from "../site/js/pure.js";
+import { isProtectedName, collapseWs, jerusalemParts, planRotationExpiry, planRotationRestore, playlistKeyForIntent, keepDespiteReplace, capDayRule, ROTATION_PLAYLIST_KEYS, ROTATION_MIN, MANAGED_MARKER } from "../site/js/pure.js";
 
 function intentFor(id, selections, auto, item, rules) {
   const sel = selections.items?.[id];
@@ -242,6 +242,8 @@ async function main() {
     }
   }
 
+  await restoreRotationFloor(key, { ids, uploads, selections, auto, rules, byId, system, managedIds, summary });
+
   const adsChanged = await syncCampaigns(key, ads, managedIds);
   if (adsChanged) writeJson(path.join(DATA, "ads.json"), ads);
   const meta = runMeta();
@@ -263,6 +265,63 @@ async function main() {
   writeJson(path.join(DATA, "status/runs.json"), runsDoc);
   log("upload done", summary);
   if (summary.failed > 0) process.exitCode = 1;
+}
+
+/**
+ * Refill playlist 8 from our own expired music files that are still on the server
+ * when the music+shows rotation is below the minimum. Nothing is re-uploaded or deleted.
+ */
+async function restoreRotationFloor(key, ctx) {
+  const { ids, uploads, selections, auto, rules, byId, system, managedIds, summary } = ctx;
+  const musicId = Number(system.playlists?.music?.id);
+  if (!musicId || PROTECTED_PLAYLIST_IDS.has(musicId)) return;
+  const rows = [...ids].map((id) => {
+    const intent = intentFor(id, selections, auto, byId.get(id), rules);
+    const rec = uploads.items[id] || {};
+    const targetKey = playlistKeyForIntent(intent?.playlistKey || rec.playlistKey, byId.get(id)?.durationSec || rec.durationSec);
+    return {
+      id,
+      playlistKey: rec.state === "active" ? rec.playlistKey || targetKey : targetKey,
+      state: rec.state,
+      azuraFileId: rec.azuraFileId,
+      azuraPath: rec.azuraPath,
+      uploadedAt: rec.uploadedAt,
+      removedAt: rec.removedAt,
+      windowEnd: intent ? intent.windowEnd : rec.windowEnd,
+      explicitRemove: !intent,
+      floorExempt: Boolean(intent?.dayRule),
+    };
+  });
+  const plan = planRotationRestore(rows, new Date());
+  if (!plan.need) return;
+  let restored = 0;
+  for (const id of plan.candidateIds) {
+    if (restored >= plan.need) break;
+    const rec = uploads.items[id];
+    try {
+      const media = await getFile(key, rec.azuraFileId);
+      const mediaPath = String(media?.path || "");
+      if (!media || Number(media.id) !== Number(rec.azuraFileId) || !mediaPath.startsWith("kikar-auto/music/")) {
+        log("skip restore; file missing or not ours", { id, fileId: rec.azuraFileId });
+        continue;
+      }
+      await assignExact(key, rec.azuraFileId, [musicId], managedIds);
+      rec.state = "active";
+      rec.playlistKey = "music";
+      rec.playlistId = musicId;
+      rec.heldForRotation = true;
+      rec.restoredAt = new Date().toISOString();
+      rec.removedAt = null;
+      restored += 1;
+      log("restored expired music to keep the rotation minimum", { id, fileId: rec.azuraFileId, onAir: plan.onAir, floor: plan.floor });
+    } catch (err) {
+      log("restore failed", { id, message: String(err.message || err).slice(0, 160) });
+    }
+  }
+  if (restored) summary.restored = restored;
+  if (plan.onAir + restored < plan.floor) {
+    log("rotation still below minimum after restore", { onAir: plan.onAir + restored, floor: plan.floor });
+  }
 }
 
 function rotationActiveCount(uploads) {

@@ -454,7 +454,9 @@ export function planRotationExpiry(records, now, min = ROTATION_MIN) {
     const ended = end != null && !Number.isNaN(end) && at >= end;
     if (row.floorExempt && ended) continue;
     if (ended) ending.push(row);
-    else staying.push(row);
+    // Daily episodes leave at the end of their publish day, so they are not a
+    // lasting replacement and must not count toward the minimum.
+    else if (!row.floorExempt) staying.push(row);
   }
   const oldestFirst = [...ending].sort((a, b) => {
     const endDelta = (Date.parse(a.windowEnd || "") || 0) - (Date.parse(b.windowEnd || "") || 0);
@@ -665,4 +667,39 @@ export function projectSchedule({ now = new Date(), playlists = [], campaigns = 
 
   events.sort((a, b) => a.at - b.at);
   return { events, alwaysOn: [...new Set(alwaysOn)], note: ROTATION_NOTE, bulletinMinute: minute };
+}
+
+function recencyOf(row) {
+  for (const key of ["removedAt", "uploadedAt", "windowEnd"]) {
+    const t = Date.parse(row?.[key] || "");
+    if (Number.isFinite(t)) return t;
+  }
+  return 0;
+}
+
+/**
+ * Songs that already left playlist 8 because their week ended, but whose file is
+ * still on the server under kikar-auto/music. Only approved-then-expired music
+ * qualifies: an explicit removal (no approval) is never restored.
+ */
+export function isRestorableMusic(row) {
+  if (!row || row.state !== "expired" || !row.azuraFileId) return false;
+  if (row.playlistKey !== "music" || row.explicitRemove || row.floorExempt) return false;
+  return String(row.azuraPath || "").startsWith("kikar-auto/music/");
+}
+
+/**
+ * When shows+music are below the minimum, pick expired music to put back on
+ * playlist 8, most recently removed first. `records` are the rows after this
+ * run's uploads and removals. Daily episodes (floorExempt) do not count.
+ */
+export function planRotationRestore(records, now, min = ROTATION_MIN) {
+  const floor = Math.max(1, Number(min) || ROTATION_MIN);
+  const rows = records || [];
+  const onAir = rows.filter((row) => isRotationRecord(row) && !row.floorExempt && !row.explicitRemove);
+  const need = Math.max(0, floor - onAir.length);
+  const candidates = rows
+    .filter(isRestorableMusic)
+    .sort((a, b) => recencyOf(b) - recencyOf(a));
+  return { need, onAir: onAir.length, candidateIds: candidates.map((row) => row.id), floor };
 }
