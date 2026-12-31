@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:00:38.400Z",
+  "updatedAt": "2026-12-31T14:15:14.744Z",
   "items": [
     {
       "id": "270a08820c75",
@@ -213,6 +213,21 @@
       "durationIso": "PT2M26S"
     },
     {
+      "id": "bc6861c19f0f",
+      "feed": "music",
+      "title": "מוטי \"The Rapping Rabbi\" בסינגל בכורה: \"I’m So Blessed\"",
+      "link": "https://www.kikar.co.il/singles-clips/motti-rapping-rabbi-im-so-blessed",
+      "guid": "https://www.kikar.co.il/singles-clips/motti-rapping-rabbi-im-so-blessed",
+      "pubDate": "2026-12-28T14:05:40.000Z",
+      "description": "בצעירותו, חבריו לכיתה בחרו בו כ\"זה שהכי פחות סביר שיהיה רב\". היום הוא שליח חב\"ד בדלאוור, עם מיקרופון ועם מסר שהעולם צריך לשמוע.",
+      "poster": "https://i.kikar.co.il/2026/12/28/c0fc4660-02c8-11f2-b9b2-29be3fdbb1d9__h720_w1280.jpg",
+      "seriesSlug": "singles-clips",
+      "seriesName": "סינגלים וקליפים",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/28/e6528870-02c8-11f2-b9b2-29be3fdbb1d9__d185.mp3",
+      "durationSec": 185,
+      "durationIso": "PT185S"
+    },
+    {
       "id": "b42b6f8beed0",
       "feed": "vod",
       "title": "המג\"ד שהפר את הפקודה וכבש את מבצר חמאס: \"אמרו לי לא לעלות - נשבעתי שתוך יממה אני תוקע דגל\"",
@@ -271,6 +286,21 @@
       "mediaUrl": "https://stream.kikar.co.il/c9a2bc87-ec02-4d32-9963-ca809b52fb9f/play_480p.mp4",
       "durationSec": 478,
       "durationIso": "PT7M58S"
+    },
+    {
+      "id": "fb4279a504fb",
+      "feed": "music",
+      "title": "הזמר שמאחורי 'טאטע תציל' מגיש לראשונה טעימה מהאלבום החדש שבדרך",
+      "link": "https://www.kikar.co.il/music/yosef-haim-janach-arayot-album",
+      "guid": "https://www.kikar.co.il/music/yosef-haim-janach-arayot-album",
+      "pubDate": "2026-12-27T00:25:10.000Z",
+      "description": "הזמר יוסף חיים ג'נח מגלה אילו שירים נוספים יכללו באלבומו החדש • 'מתנות', 'שבת', 'ירושלים' ו'כמו יין' בכתיבתו ובלחנו | אמונה, חיפוש וקרבה לבורא עולם (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/27/c8918a90-018b-11f2-828f-7504fbb5e0f0__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/27/d0683980-018b-11f2-9f8f-f7039755ffb7__d181.mp3",
+      "durationSec": 181,
+      "durationIso": "PT181S"
     },
     {
       "id": "076f86a2f520",
@@ -348,6 +378,21 @@
       "durationIso": "PT3M8S"
     },
     {
+      "id": "b9daf2b8a766",
+      "feed": "music",
+      "title": "נחמן בוימל במחרוזת חדשה: מסע מוזיקלי אל שולחנו של דוד המלך",
+      "link": "https://www.kikar.co.il/music/nachman-boimel-malchut-beit-david",
+      "guid": "https://www.kikar.co.il/music/nachman-boimel-malchut-beit-david",
+      "pubDate": "2026-12-26T17:08:25.000Z",
+      "description": "הזמר נחמן בוימל ומקהלת מלכות במחרוזת חדשה משירי דוד המלך • עיבוד והפקה של יענקי לנדאו ושרולי קלצקין | צפו בקליפ (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/26/c2be1260-014e-11f2-828f-7504fbb5e0f0__h360_w640.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/26/cc795fd0-014e-11f2-828f-7504fbb5e0f0__d713.mp3",
+      "durationSec": 756,
+      "durationIso": "PT12M36S"
+    },
+    {
       "id": "b57c8c3ec583",
       "feed": "music",
       "title": "יעקב שוואקי בקליפ חדש מישיבת מערבא: מי הצטרף אליו למצלמות",
@@ -423,6 +468,21 @@
       "durationIso": "PT33M11S"
     },
     {
+      "id": "70eaf502de43",
+      "feed": "music",
+      "title": "משה אליעזר סאקס בסינגל בכורה נרגש: 'ביז אהער' - שיר של הודיה",
+      "link": "https://www.kikar.co.il/music/moshe-eliezer-sachs-biz-aher-debut-single",
+      "guid": "https://www.kikar.co.il/music/moshe-eliezer-sachs-biz-aher-debut-single",
+      "pubDate": "2026-12-24T13:14:47.000Z",
+      "description": "הזמר משה אליעזר סאקס משיק את סינגל הבכורה שלו • השיר עוסק בהודיה לה' על החסד גם בימים קשים | לחן נותי לנדאו, הפקה יענקי שטיינמץ (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/24/a9ce9d60-ff9b-11f1-828f-7504fbb5e0f0__h810_w1440.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/24/b4786980-ff9b-11f1-9f8f-f7039755ffb7__d195.mp3",
+      "durationSec": 195,
+      "durationIso": "PT195S"
+    },
+    {
       "id": "bf1913b3629a",
       "feed": "vod",
       "title": "\"דרוש שילוב של סוס פרא ולורד אנגלי\" | מודעת הדרושים המוזרה ביותר",
@@ -436,6 +496,21 @@
       "mediaUrl": "https://stream.kikar.co.il/2602ba6e-79fe-4db1-ac57-87cdf483ccb7/play_480p.mp4",
       "durationSec": 3274,
       "durationIso": "PT54M34S"
+    },
+    {
+      "id": "e23d57eb0f4b",
+      "feed": "music",
+      "title": "משה צבי הגדול בסינגל חדש: הכרכרה, רבי נחמן והסוד שהתורה לא תישכח",
+      "link": "https://www.kikar.co.il/music/moshe-tzvi-hagadol-ish-pele-single",
+      "guid": "https://www.kikar.co.il/music/moshe-tzvi-hagadol-ish-pele-single",
+      "pubDate": "2026-12-23T20:10:26.000Z",
+      "description": "הזמר הברסלבי בסינגל ושיר הנושא של אלבום חדש • השיר מספר על נסיעה בכרכרה בדרכו של רבי נחמן לאומן | מה הקשר לייחוד של כל אדם (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/24/3282c970-ff73-11f1-828f-7504fbb5e0f0__h900_w1600.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/23/b3630ee0-ff0c-11f1-828f-7504fbb5e0f0__d211.mp3",
+      "durationSec": 211,
+      "durationIso": "PT211S"
     },
     {
       "id": "aca345b8ffc0",
@@ -453,6 +528,21 @@
       "durationIso": "PT36M15S"
     },
     {
+      "id": "040bc7ae929d",
+      "feed": "music",
+      "title": "אבי בריז בסינגל חדש: למי הקדיש הזמר את היצירה הנוגעת ללב",
+      "link": "https://www.kikar.co.il/music/avi-breeze-vehayu-einai-single",
+      "guid": "https://www.kikar.co.il/music/avi-breeze-vehayu-einai-single",
+      "pubDate": "2026-12-23T17:19:33.000Z",
+      "description": "הזמר והיוצר אבי בריז משיק סינגל חדש • \"והיו עיני\" משלב פסוק ממלכים עם מילות שירת הים | מוקדש לאחיו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/23/ce153e10-fef4-11f1-828f-7504fbb5e0f0__h900_w1600.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/23/d2b971c0-fef4-11f1-828f-7504fbb5e0f0__d196.mp3",
+      "durationSec": 196,
+      "durationIso": "PT196S"
+    },
+    {
       "id": "c8ab4cc3cff2",
       "feed": "vod",
       "title": "הורים שימו לב: חשד להתעללות בבית שמש | איזנקוט נפגש עם טראמפ",
@@ -466,6 +556,21 @@
       "mediaUrl": "https://stream.kikar.co.il/dbc16d24-de57-4bc3-9c63-122ec5d64041/play_480p.mp4",
       "durationSec": 310,
       "durationIso": "PT5M10S"
+    },
+    {
+      "id": "06f40f070d02",
+      "feed": "music",
+      "title": "זמר החתונות מניו יורק והשיר שנולד מיום החתונה של עצמו",
+      "link": "https://www.kikar.co.il/music/mendy-shapiro-binyan-adei-ad",
+      "guid": "https://www.kikar.co.il/music/mendy-shapiro-binyan-adei-ad",
+      "pubDate": "2026-12-23T13:55:13.000Z",
+      "description": "מנדי שפירא, מזמרי החתונות המוכרים בניו יורק, מגיע עם סינגל מקורי שני בשם \"בניין עדי עד\" - שנכתב בהשראת יום חתונתו שלו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/23/572af4a0-fed8-11f1-9f8f-f7039755ffb7__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/23/cac53fd0-fee0-11f1-828f-7504fbb5e0f0__d174.mp3",
+      "durationSec": 174,
+      "durationIso": "PT174S"
     },
     {
       "id": "46c0d635aad6",
@@ -586,6 +691,36 @@
       "mediaUrl": "https://stream.kikar.co.il/48249b66-0c1a-42c8-b763-9deb35de1d6a/play_480p.mp4",
       "durationSec": 297,
       "durationIso": "PT4M57S"
+    },
+    {
+      "id": "c44e66198833",
+      "feed": "music",
+      "title": "יקיר יהודה יאיר בסינגל חדש: הביצוע שמנסה לבטא את מה שאין לו מילים",
+      "link": "https://www.kikar.co.il/music/yakir-yehuda-yair-lelo-milim-single",
+      "guid": "https://www.kikar.co.il/music/yakir-yehuda-yair-lelo-milim-single",
+      "pubDate": "2026-12-22T10:09:39.000Z",
+      "description": "יקיר יהודה יאיר משיק סינגל חדש בשם \"ללא מילים\" • בנימין נימני חתום על הלחן, המילים וההפקה | שיר על אמונה, כאב והודיה (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/22/989504b0-fdef-11f1-828f-7504fbb5e0f0__h1080_w1920.jpeg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/22/9d659f90-fdef-11f1-828f-7504fbb5e0f0__d221.mp3",
+      "durationSec": 221,
+      "durationIso": "PT221S"
+    },
+    {
+      "id": "db058d9e3489",
+      "feed": "music",
+      "title": "הראל טל חושף: \"זה התחיל מזעקה אמיתית מול הקב״ה\"",
+      "link": "https://www.kikar.co.il/music/harel-tal-chaneinu-hashem-single",
+      "guid": "https://www.kikar.co.il/music/harel-tal-chaneinu-hashem-single",
+      "pubDate": "2026-12-22T09:30:03.000Z",
+      "description": "הראל טל משיק סינגל חדש בשם \"חננו השם\" על מילות תהילים קכ״ג • העבודה על השיר החלה בימים שאחרי ה-7 באוקטובר | \"עד מתי\" (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/22/1415bea0-fdea-11f1-a338-db5b8b4c3dc1__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/22/18f77080-fdea-11f1-a338-db5b8b4c3dc1__d200.mp3",
+      "durationSec": 200,
+      "durationIso": "PT200S"
     },
     {
       "id": "a1f737b176f9",
@@ -723,6 +858,21 @@
       "durationIso": "PT3M36S"
     },
     {
+      "id": "fb8bdd253973",
+      "feed": "music",
+      "title": "מתי שריקי חושף: השיר שנולד מתיעוד מצמרר של נרצח 7 באוקטובר",
+      "link": "https://www.kikar.co.il/music/maty-shriki-kol-zman-single",
+      "guid": "https://www.kikar.co.il/music/maty-shriki-kol-zman-single",
+      "pubDate": "2026-12-21T09:47:21.000Z",
+      "description": "הזמר מתי שריקי משיק סינגל חדש \"כל זמן\" על נשמה שמבקשת לשוב אל האור • ההשראה המרכזית הגיעה מתיעוד של נרצח 7 באוקטובר ששר את מילות התפילה | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/21/4d2ddcd0-fd23-11f1-890a-c7461d165916__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/21/52a8c170-fd23-11f1-890a-c7461d165916__d183.mp3",
+      "durationSec": 183,
+      "durationIso": "PT183S"
+    },
+    {
       "id": "f214361cf173",
       "feed": "music",
       "title": "ירושלים של שעון: חיים גרין בסינגל קליפ חדש",
@@ -768,6 +918,21 @@
       "durationIso": "PT1H20M17S"
     },
     {
+      "id": "67bbc0039e2c",
+      "feed": "music",
+      "title": "ישיבה חסידית בביתר עילית חוגגת 13 שנה: ענקי הזמר יוצאים לקליפ מיוחד עם בחורי הישיבה",
+      "link": "https://www.kikar.co.il/music/yeshiva-chasidit-beitar-illit-13-years-clip",
+      "guid": "https://www.kikar.co.il/music/yeshiva-chasidit-beitar-illit-13-years-clip",
+      "pubDate": "2026-12-20T17:51:04.000Z",
+      "description": "הישיבה החסידית לצעירים בביתר עילית חוגגת 13 שנה להיווסדה • יואלי דוידוביץ ומנדי וייס בקליפ מרגש לצד תלמידי הישיבה | מחרוזת תפילה סוחפת (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/20/b8022790-fc9d-11f1-890a-c7461d165916__h360_w640.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/20/bb113c50-fc9d-11f1-890a-c7461d165916__d424.mp3",
+      "durationSec": 429,
+      "durationIso": "PT7M9S"
+    },
+    {
       "id": "c58792570762",
       "feed": "vod",
       "title": "טירוף: המפגין היהודי נדרס והערבים מחאו כפיים | המעצרים לא יבוטלו",
@@ -811,6 +976,36 @@
       "mediaUrl": "https://stream.kikar.co.il/3d19586b-32e4-4554-8b74-aff2fc653da1/play_480p.mp4",
       "durationSec": 1118,
       "durationIso": "PT18M38S"
+    },
+    {
+      "id": "6d8f0fd045af",
+      "feed": "music",
+      "title": "ארי פרייזר חושף: 'את הנחת רוח שלי אני מקבלת כשאתם שרים'",
+      "link": "https://www.kikar.co.il/music/ari-frazer-gabriel-dror-yikra-duet",
+      "guid": "https://www.kikar.co.il/music/ari-frazer-gabriel-dror-yikra-duet",
+      "pubDate": "2026-12-20T09:51:47.000Z",
+      "description": "הזמר ארי פרייזר ובנו גבריאל בדואט ראשון לקראת הבר מצווה • השניים הגיעו לארץ לצילומים בירושלים ובמערת המכפלה | הסיפור מאחורי השיר (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/20/a7f2cf00-fc5a-11f1-af53-e5754abe472d__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/20/b2cf6af0-fc5a-11f1-baa5-9b45f55f1fa6__d241.mp3",
+      "durationSec": 241,
+      "durationIso": "PT241S"
+    },
+    {
+      "id": "7248d4ad51e8",
+      "feed": "music",
+      "title": "ניגון בן 600 שנה חוזר לחיים: הבדחן יואלי לעבאוויטש בביצוע שמרטיט",
+      "link": "https://www.kikar.co.il/music/yoely-lebowitz-vaani-niggun-vayechi",
+      "guid": "https://www.kikar.co.il/music/yoely-lebowitz-vaani-niggun-vayechi",
+      "pubDate": "2026-12-20T05:20:48.000Z",
+      "description": "הבדחן ומגיד השיעור יואלי לעבאוויטש מבצע את הניגון העתיק 'ואני' • המסורת בת 600 השנה מיוחסת למהרי\"ל | הביצוע המלא מתוך 'חק לרבי יואל' (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/20/b23b84a0-fc34-11f1-af53-e5754abe472d__h360_w640.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/20/bc835aa0-fc34-11f1-af53-e5754abe472d__d921.mp3",
+      "durationSec": 921,
+      "durationIso": "PT15M21S"
     },
     {
       "id": "5526b56062d1",
@@ -1068,6 +1263,21 @@
       "durationIso": "PT3M48S"
     },
     {
+      "id": "1f494cedddc4",
+      "feed": "music",
+      "title": "מילה אחת ששינתה את ההיסטוריה: יששכר דרור בסינגל חדש בעקבות יוסף הצדיק",
+      "link": "https://www.kikar.co.il/music/yissachar-dror-vayman-single",
+      "guid": "https://www.kikar.co.il/music/yissachar-dror-vayman-single",
+      "pubDate": "2026-12-16T00:43:06.000Z",
+      "description": "הזמר יששכר דרור משיק סינגל חדש בשם \"וימאן\" • השיר מחבר בין יוסף הצדיק להתמודדויות היום-יום | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/16/5ef3f230-f8e9-11f1-baa5-9b45f55f1fa6__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/16/6aba78f0-f8e9-11f1-af53-e5754abe472d__d255.mp3",
+      "durationSec": 255,
+      "durationIso": "PT255S"
+    },
+    {
       "id": "8a845a55d0a2",
       "feed": "vod",
       "title": "\"נתניהו הפסיד את הבחירות בגלל החיבוק לחרדים\" | האמירה שגרמה לפיצוץ בפאנל ב'כיפות שחורות'",
@@ -1098,6 +1308,21 @@
       "durationIso": "PT4M51S"
     },
     {
+      "id": "b723255a4fcc",
+      "feed": "music",
+      "title": "יומי לואי חוזר עם סינגל חדש: \"כי לא אעזבך\" מקפיץ וקצבי",
+      "link": "https://www.kikar.co.il/music/yomi-lewis-ki-lo-eezovcha-single",
+      "guid": "https://www.kikar.co.il/music/yomi-lewis-ki-lo-eezovcha-single",
+      "pubDate": "2026-12-15T16:23:01.000Z",
+      "description": "הזמר יומי לואי משיק סינגל קצבי ועוצמתי בשם \"כי לא אעזבך\" • ההפקה המוזיקלית בידי הגיטריסט חיים בוקצ'ין | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/15/84a4da30-f8a3-11f1-baa5-9b45f55f1fa6__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/15/96b46b00-f8a3-11f1-af53-e5754abe472d__d254.mp3",
+      "durationSec": 254,
+      "durationIso": "PT254S"
+    },
+    {
       "id": "1f8100b63ea8",
       "feed": "vod",
       "title": "בועז ביסמוט באולפן: חטפתי יריקות ליד הילדים ונכנסו לקלל אותנו בבת מצווה, היום מביאים חוק רך יותר",
@@ -1113,6 +1338,36 @@
       "durationIso": "PT17M34S"
     },
     {
+      "id": "f9fb61658f46",
+      "feed": "music",
+      "title": "מאיר גרין מביא את ירושלים לניו יורק: \"Found You\"",
+      "link": "https://www.kikar.co.il/singles-clips/meir-green-found-you-single-december-2026",
+      "guid": "https://www.kikar.co.il/singles-clips/meir-green-found-you-single-december-2026",
+      "pubDate": "2026-12-15T14:35:04.000Z",
+      "description": "הזמר מאיר גרין משיק סינגל חדש \"Found You\" • השיר עובר בין אנגלית לעברית ומגיע עד \"אם אשכחך ירושלים\" | הפקה עם 15 נגנים וזמרים מרחבי העולם (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/11/25/8804c1d0-e8af-11f1-a6bd-67c8e77c571b__h1080_w1920.jpg",
+      "seriesSlug": "singles-clips",
+      "seriesName": "סינגלים וקליפים",
+      "mediaUrl": "https://audios.kikar.co.il/2026/11/25/b6177ef0-e8af-11f1-a6bd-67c8e77c571b__d200.mp3",
+      "durationSec": 200,
+      "durationIso": "PT200S"
+    },
+    {
+      "id": "ab1642991eb3",
+      "feed": "music",
+      "title": "להקת זושא עם סינגל חדש ומרגש: השיר שמספר איך קמים אחרי נפילה",
+      "link": "https://www.kikar.co.il/music/zusha-get-back-up-single",
+      "guid": "https://www.kikar.co.il/music/zusha-get-back-up-single",
+      "pubDate": "2026-12-15T14:22:17.000Z",
+      "description": "הלהקה האמריקאית זושא משחררת סינגל חדש בשם 'Get Back Up' • האלבום הבא 'Big Dreams' יראה אור בהילולת ר' זושא מאניפולי | הפרטים המלאים (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/15/a2928120-f892-11f1-af53-e5754abe472d__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/15/ae6081f0-f892-11f1-baa5-9b45f55f1fa6__d144.mp3",
+      "durationSec": 144,
+      "durationIso": "PT144S"
+    },
+    {
       "id": "b2ef22799f50",
       "feed": "vod",
       "title": "ראש הישיבה מסביר באולפן: \"החרדים אף פעם לא היו ימין או שמאל\"; ומה עם הדת\"ל?",
@@ -1126,6 +1381,36 @@
       "mediaUrl": "https://stream.kikar.co.il/dd53f10b-725c-47da-83d3-38ec1799e0d5/play_480p.mp4",
       "durationSec": 1660,
       "durationIso": "PT27M40S"
+    },
+    {
+      "id": "aa759334e89e",
+      "feed": "music",
+      "title": "יאיר משענייה חוזר עם שיר חדש: כך נשמעת הברכה שסוגרת את \"מי אדיר\"",
+      "link": "https://www.kikar.co.il/music/yair-mesheniyah-mi-adir-single",
+      "guid": "https://www.kikar.co.il/music/yair-mesheniyah-mi-adir-single",
+      "pubDate": "2026-12-15T11:13:08.000Z",
+      "description": "הזמר יאיר משענייה משחרר סינגל חדש בשם \"מי אדיר\" • המילים לקוחות מהמקורות והשיר מסתיים בברכה לחתן ולכלה | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/15/505137e0-f878-11f1-baa5-9b45f55f1fa6__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/15/5bd33b90-f878-11f1-af53-e5754abe472d__d232.mp3",
+      "durationSec": 232,
+      "durationIso": "PT232S"
+    },
+    {
+      "id": "7ae3f69523cd",
+      "feed": "music",
+      "title": "בן 24, כבר עבד עם הגדולים - וכעת יוצא בסינגל ראשון: מי הוא סני?",
+      "link": "https://www.kikar.co.il/music/sani-vedavaknu-debut-single",
+      "guid": "https://www.kikar.co.il/music/sani-vedavaknu-debut-single",
+      "pubDate": "2026-12-14T23:11:00.000Z",
+      "description": "הזמר הצעיר כבר עבד עם אלי קליין, איצי ברי ושי קלר • בסינגל הבכורה \"ודבקנו\" הוא חושף סאונד אישי ואותנטי | האזינו (סינגלים וקליפים)",
+      "poster": "https://i.kikar.co.il/2026/12/14/6d5f3860-f813-11f1-9b6a-a390352f4e4a__h1080_w1920.jpg",
+      "seriesSlug": "music",
+      "seriesName": "מוזיקה",
+      "mediaUrl": "https://audios.kikar.co.il/2026/12/14/75c11050-f813-11f1-9e0a-fb1498edb8df__d216.mp3",
+      "durationSec": 216,
+      "durationIso": "PT216S"
     },
     {
       "id": "6c0d87a4445f",
