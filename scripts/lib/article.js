@@ -41,7 +41,35 @@ export function extractMedia(html) {
     const found = html.match(/https:\/\/stream\.kikar\.co\.il\/[0-9a-fA-F-]{36}\/play_480p\.mp4/);
     if (found) acc.mediaUrl = found[0];
   }
+  // No stream video: use the article's own MP3 player (audios.kikar.co.il), not related audio.
+  if (!acc.mediaUrl) {
+    const audio = extractArticleAudio(html);
+    if (audio.mediaUrl) {
+      acc.mediaUrl = audio.mediaUrl;
+      if (!acc.durationIso && audio.durationIso) acc.durationIso = audio.durationIso;
+    }
+  }
   if (acc.mediaUrl) acc.mediaUrl = decode(acc.mediaUrl);
   if (typeof acc.poster === "string") acc.poster = decode(acc.poster);
   return acc;
+}
+
+/**
+ * The article body runs from the <h1> to the article-end marker. Audio players
+ * outside it (related / recommended blocks) are ignored. The first player in the
+ * body is the article's own; later ones are extra tracks embedded in the text.
+ */
+export function extractArticleAudio(html) {
+  const text = String(html || "");
+  const h1 = text.search(/<h1[\s>]/i);
+  const from = h1 >= 0 ? h1 : 0;
+  const endMarker = text.indexOf("data-ga-article-end", from);
+  const body = text.slice(from, endMarker > from ? endMarker : text.length);
+  const re = /<audio\b[^>]*>[\s\S]*?<source\b[^>]*\bsrc=["'](https:\/\/audios\.kikar\.co\.il\/[^"'\s]+\.mp3)["']/i;
+  const m = body.match(re);
+  if (!m) return { mediaUrl: null, durationIso: null };
+  const mediaUrl = decode(m[1]);
+  const d = mediaUrl.match(/__d(\d+)\.mp3$/i);
+  const secs = d ? Number(d[1]) : 0;
+  return { mediaUrl, durationIso: secs > 0 ? `PT${secs}S` : null };
 }
