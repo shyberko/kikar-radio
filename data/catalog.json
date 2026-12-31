@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:15:27.289Z",
+  "updatedAt": "2026-12-31T15:30:20.766Z",
   "items": [
+    {
+      "id": "4d7131916434",
+      "feed": "vod",
+      "title": "קולות מלחמה: סיכוי סביר לקידוש במקלט | התינוק ניצל בזכות ה-AI",
+      "link": "https://www.kikar.co.il/ayom-bakikar/idf-iran-readiness-briefing-liberman",
+      "guid": "https://www.kikar.co.il/ayom-bakikar/idf-iran-readiness-briefing-liberman",
+      "pubDate": "2026-12-31T15:14:01.000Z",
+      "description": "דריכות שיא מול איראן: בכירי צה\"ל מציגים לשר הביטחון ליברמן סקירת מוכנות בצל בחינת החלופות של טראמפ ואיומי טהרן | רמת גן פותחת מקלטים לסופ\"ש ופיקוד העורף מרגיע | ניסוי מוצלח ביכולות חדשות של כיפת ברזל ושלושה מג\"דים נחקרו בפרשת \"נוהל יתוש\" | וגם: בינה מלאכותית שהצילה תינוק, מחאת הימין הערב וחקירת הרב אקסלרוד | וכמובן התיעוד הקיצוני אחרי התחזית • צפו (היום בכיכר)",
+      "poster": "https://i.kikar.co.il/2026/12/31/46bdcb10-052c-11f2-adba-7fc1d945a281__h1080_w1920.png",
+      "seriesSlug": "ayom-bakikar",
+      "seriesName": "היום בכיכר",
+      "mediaUrl": "https://stream.kikar.co.il/c8d95ae4-d120-4f1b-9d82-6a44cbdea2cd/play_480p.mp4",
+      "durationSec": 324,
+      "durationIso": "PT5M24S"
+    },
     {
       "id": "270a08820c75",
       "feed": "vod",
