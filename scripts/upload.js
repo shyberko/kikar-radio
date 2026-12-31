@@ -194,7 +194,9 @@ async function main() {
       rec.state = "uploading";
       const work = path.join(TMP, id);
       fs.mkdirSync(work, { recursive: true });
-      const src = path.join(work, "source.mp4");
+      // Keep the source extension: an MP3 with an ID3 tag saved as .mp4 can be misread as MP4 by ffmpeg.
+      const srcExt = /\.mp3(?:[?#]|$)/i.test(String(item.mediaUrl)) ? "mp3" : "mp4";
+      const src = path.join(work, `source.${srcExt}`);
       const mp3 = path.join(work, "audio.mp3");
       log("download", { id, title: item.title });
       await downloadTo(item.mediaUrl, src);
