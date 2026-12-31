@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:20:41.401Z",
+  "updatedAt": "2026-12-31T14:22:57.208Z",
   "lastRun": {
-    "startedAt": "2026-12-31T14:20:35.007Z",
-    "finishedAt": "2026-12-31T14:20:41.401Z",
-    "ok": false,
-    "uploaded": 0,
-    "failed": 1,
+    "startedAt": "2026-12-31T14:22:43.790Z",
+    "finishedAt": "2026-12-31T14:22:57.208Z",
+    "ok": true,
+    "uploaded": 1,
+    "failed": 0,
     "removed": 0,
     "held": 0,
     "reassigned": 19,
     "itemId": null,
-    "runId": "52980580120",
-    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52980580120"
+    "runId": "52980933629",
+    "runUrl": "https://github.com/shyberko/kikar-radio/actions/runs/52980933629"
   },
   "items": {
     "bd340631d488": {
@@ -3871,15 +3871,22 @@
       "removedAt": null
     },
     "06f40f070d02": {
-      "state": "failed",
-      "attempts": 2,
-      "azuraFileId": null,
-      "azuraPath": null,
-      "playlistKey": null,
-      "playlistId": null,
-      "errorCode": "conversion",
-      "errorMessage": "ffmpeg יצא עם קוד 183: .100\n  libswscale      9.  1.100 /  9.  1.100\n  libswresample   6.  1.100 /  6.  1.100\n[mov,mp4,m4a,3gp,3g2,mj2 @ 0x560d0e7e9fc0] moov atom not found\n[in#0 @ 0x560d0e7e9d00] Error opening input: Invalid data found when processing input\nError opening input file /home/runner/wor",
-      "failedAt": "2026-12-31T14:20:37.794Z"
+      "state": "active",
+      "attempts": 3,
+      "azuraFileId": 334,
+      "azuraPath": "kikar-auto/music/06f40f070d02.mp3",
+      "playlistKey": "music",
+      "playlistId": 8,
+      "errorCode": null,
+      "errorMessage": null,
+      "failedAt": "2026-12-31T14:20:37.794Z",
+      "uploadedAt": "2026-12-31T14:22:52.767Z",
+      "durationSec": 173,
+      "title": "זמר החתונות מניו יורק והשיר שנולד מיום החתונה של עצמו",
+      "seriesSlug": "music",
+      "feed": "music",
+      "windowEnd": "2027-01-01T21:59:59.000Z",
+      "removedAt": null
     },
     "c44e66198833": {
       "state": "active",
